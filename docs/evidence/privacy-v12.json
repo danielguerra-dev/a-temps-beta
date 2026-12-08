@@ -1,0 +1,17 @@
+{
+  "oldRepositoryVisibility": "PRIVATE",
+  "oldReleases": 0,
+  "oldArtifacts": 0,
+  "oldWorkflows": 0,
+  "oldUnreachableCommitRetained": true,
+  "resolution": "New independent distribution repository; only sanitized reachable history pushed",
+  "sanitizedHistoricalCommitsScanned": 2,
+  "apkKnownPersonalMarkerMatches": 0,
+  "apkCredentialPatternMatches": 0,
+  "physicalAndroidTest": false,
+  "tests": {
+    "demo": 13,
+    "backendAndConfiguration": 45,
+    "failures": 0
+  }
+}

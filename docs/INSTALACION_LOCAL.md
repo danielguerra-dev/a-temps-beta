@@ -148,35 +148,10 @@ Si aparece «conexión rechazada», falta arrancar el servicio o la dirección/p
 
 
 
-## 4. Android y red local
+## 4. Android portable y red local
+Descarga el APK 0.8.0 de la Release. Ya no necesitas Android Studio ni recompilar para usar otro PC: abre **Servidor local**, introduce `http://TU_IP_LOCAL:3001`, comprueba conexión y guarda. La dirección permanece solo en ese dispositivo. Móvil/PC en la misma Wi-Fi, backend `API_HOST=0.0.0.0`, firewall solo red privada. [Guía breve](GUIA_BETA_LOCAL.md).
 
-El APK anterior se ha retirado de la distribución pública. Compila el tuyo indicando la dirección del ordenador donde ejecutarás Node y OTP. Para otro PC, averigua su IPv4 con `ipconfig`; cambia `API_HOST=0.0.0.0` en `.env` y reinicia Node. Usa la misma Wi-Fi en móvil y PC. Permite TCP 3001/Node en el firewall únicamente para red privada; no abras puertos del router. Una red de invitados puede aislar dispositivos.
-
-
-
-Para compilar un APK con tu IP necesitas [Android Studio](https://developer.android.com/studio), SDK Android API 36 y JDK 21. Acepta personalmente las licencias del SDK. El JDK 25 de OTP y JDK 21 de Gradle tienen funciones distintas; no intercambiarlos. En una terminal dedicada, adapta la ruta real de JDK 21 y la IP:
-
-
-
-```powershell
-
-$env:JAVA_HOME='C:/RUTA/AL/JDK21'
-
-$env:ANDROID_HOME="$env:LOCALAPPDATA/Android/Sdk"
-
-powershell -ExecutionPolicy Bypass -File scripts/build-android.ps1 -ApiUrl http://IP_DE_TU_PC:3001
-
-```
-
-
-
-Produce `delivery/A-temps-debug.apk`. En el ordenador original el script reutiliza las herramientas portátiles ya instaladas. No se distribuye la clave debug original: al compilar en otro equipo Android podría requerir desinstalar la beta anterior por firma distinta (se perderían rutas guardadas). La APK no incluye el backend ni mapas offline.
-
-
-
-Instalación y permiso temporal de APK externo: [GITHUB.md](GITHUB.md). Probar con el PC apagado debe mostrar indisponibilidad: no se promete acceso autónomo ni desde cualquier red.
-
-
+Solo desarrolladores que quieran compilar: Android Studio, SDK API 36 y JDK 21 (OTP utiliza Java 25 por separado). Ejecutar `powershell -ExecutionPolicy Bypass -File scripts/build-android.ps1 -Portable`. Genera APK debug sin dirección embebida. Configura JAVA_HOME/ANDROID_HOME si no usas las herramientas portátiles locales. No distribuir claves de firma ni configuraciones personales.
 
 ## 5. Comprobaciones
 

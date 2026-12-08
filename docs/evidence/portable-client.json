@@ -1,0 +1,11 @@
+{
+  "client": "Chrome mobile viewport 390px",
+  "endpoint": "loopback local server (not a phone test)",
+  "validation": "invalid HTTP rejected",
+  "health": "OTP available",
+  "persistence": "saved endpoint survives reload",
+  "route": "real API module returns R2S + L5; rendered with map",
+  "javascriptErrors": [],
+  "overflow": false,
+  "physicalAndroid": false
+}

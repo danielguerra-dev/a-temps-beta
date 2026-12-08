@@ -1,4 +1,5 @@
 import JourneyMap from './JourneyMap';
+import ServerSettings from './ServerSettings';
 import PointPicker from './PointPicker';
 import { routeLabels, queryTravelMinutes } from './routeComparison';
 import { useEffect, useRef, useState } from 'react';
@@ -301,6 +302,7 @@ export default function RealApp() {
   return <div className="real-app">
     <header className="header"><div className="header-inner"><a className="brand" href="#" onClick={event => { event.preventDefault(); navigate('home'); }}><img className="app-logo" src="/brand/app.webp" alt="A temps"/></a><span className="prototype">{localBetaBuild ? "BETA LOCAL · AMB" : "MOBILITAT · AMB"}</span></div></header>
     <main>
+      <ServerSettings/>
       <div className={`real-mode ${badgeOkay ? 'real-mode-healthy' : 'real-mode-unknown'}`} role="status"><span className="real-mode-dot"/>{badgeText}</div>
       {offline && <div className="real-message real-error" role="status">Sense connexió. Pots consultar les rutes desades; no podem actualitzar horaris ni incidències.</div>}
       {storageWarning && <p className="real-message real-warning" role="status">{storageWarning}</p>}

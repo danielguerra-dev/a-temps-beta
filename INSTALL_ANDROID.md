@@ -1,10 +1,6 @@
-# Android: compilar para tu ordenador
-El APK anterior se ha retirado de GitHub por contener una dirección particular del equipo. No hay un APK genérico publicado.
+# Instalar A temps 0.8.0
+[Descargar APK](https://github.com/danielguerra-dev/a-temps-beta/releases/download/v12-local/A-temps-0.8.0-portable.apk). Android 7+, beta debug. Copiar a Descargas, abrir y autorizar temporalmente la instalación desde esa aplicación; revocar después.
 
-Cada usuario debe preparar Node/OTP y compilar indicando su propia IP local:
+El APK no contiene ninguna IP de ordenador. En **Servidor local** se introduce la dirección del PC de cada usuario y se guarda en el móvil, sin recompilar. Se requiere Node/OTP funcionando en el PC y misma Wi-Fi.
 
-```powershell
-powershell -ExecutionPolicy Bypass -File scripts/build-android.ps1 -ApiUrl http://IP_DEL_PC:3001
-```
-
-Sustituye `IP_DEL_PC` por la dirección de tu ordenador. Instrucciones completas y requisitos: [docs/INSTALACION_LOCAL.md](docs/INSTALACION_LOCAL.md). GitHub no ejecuta el backend; ordenador encendido y misma red.
+[Guía breve para preparar el ordenador y conectar el móvil](docs/GUIA_BETA_LOCAL.md). Firma y formato verificados, instalación física no probada en esta entrega.

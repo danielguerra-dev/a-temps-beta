@@ -1,0 +1,14 @@
+{
+  "artifact": "A-temps-0.8.0-portable.apk",
+  "bytes": 5076765,
+  "sha256": "67420cd5e593e8c3fd638cc266b50537aa861a1fb20dbf4c9470d646a3f5d02c",
+  "zipCrc": "pass",
+  "embeddedPersonalPathOrAddressMatches": 0,
+  "credentialPatternMatches": 0,
+  "serverUrlEmbedded": false,
+  "mixedContentForLocalHttp": true,
+  "signature": "apksigner verified",
+  "versionName": "0.8.0",
+  "versionCode": 8,
+  "physicalInstall": "not tested; no device connected"
+}

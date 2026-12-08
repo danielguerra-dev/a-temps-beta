@@ -1,20 +1,27 @@
+import { Capacitor } from '@capacitor/core';
+import { readServerUrl } from './serverEndpoint';
 export class ApiError extends Error {
   constructor(message: string, public code = 'NETWORK_ERROR') { super(message); }
 }
 
 const env = (import.meta as ImportMeta & { env?: Record<string, string> }).env;
 const base = (env?.VITE_API_BASE_URL ?? '').replace(/\/$/, '');
+export function serverBase() {
+  try { return readServerUrl(localStorage) || base; } catch { return base; }
+}
 // A public channel requires an explicitly approved HTTPS deployment, not just an IP or a local proxy.
 export const localBetaBuild = env?.VITE_RELEASE_CHANNEL !== 'public' || !base.startsWith('https://');
 
 export async function api<T>(path: string, body?: unknown, signal?: AbortSignal): Promise<T> {
+  const endpoint = serverBase();
+  if (!endpoint && Capacitor.isNativePlatform()) throw new ApiError('Configura el servidor del teu ordinador a Servidor local.', 'SERVER_NOT_CONFIGURED');
   const timeout = new AbortController();
   const abort = () => timeout.abort(signal?.reason);
   signal?.addEventListener('abort', abort, { once: true });
   if (signal?.aborted) abort();
   const timer = setTimeout(() => timeout.abort(), 20000);
   try {
-    const response = await fetch(`${base}${path}`, {
+    const response = await fetch(`${endpoint}${path}`, {
       method: body === undefined ? 'GET' : 'POST',
       headers: body === undefined ? { Accept: 'application/json' } : { Accept: 'application/json', 'Content-Type': 'application/json' },
       body: body === undefined ? undefined : JSON.stringify(body), signal: timeout.signal,

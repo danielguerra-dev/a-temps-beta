@@ -1,4 +1,7 @@
-# A temps — fuentes saneadas
-Código fuente con Rodalies y documentación para ejecutar Node/OTP en el ordenador de cada usuario. Direcciones del equipo original y rutas personales eliminadas; historial público sustituido.
-
-No se adjunta APK: el anterior contenía una dirección específica y se ha retirado. Para instalar en Android, compilar desde el código indicando la dirección de tu propio backend. Ver README e INSTALL_ANDROID.md. Sin cambios en el código funcional de rutas ni nuevas pruebas Android.
+# A temps 0.8.0 — APK portable, servidor local
+- Descargar A-temps-0.8.0-portable.apk (Android 7+, firma debug).
+- En «Servidor local», introducir la dirección del PC, comprobar conexión y guardar. Sin IP preconfigurada ni recompilación para cambiar de ordenador.
+- Node + OTP deben funcionar en ese PC, encendido y misma Wi-Fi. GitHub solo distribuye archivos. Guía: docs/GUIA_BETA_LOCAL.md.
+- Conserva rutas/operadores existentes. Sin servidor público ni nuevas alertas.
+- Firma, formato/configuración y contenido del APK comprobados. Cliente Chrome probado contra OTP real; sin instalación física ni segundo ordenador verificados.
+- APK anterior retirado. Repositorio antiguo privado por retención histórica; esta distribución usa únicamente fuentes saneadas.

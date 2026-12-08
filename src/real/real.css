@@ -148,3 +148,5 @@
 .route-labels{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.route-labels span{padding:5px 9px;border-radius:8px;background:#edf3df;color:#30462b;font-size:.8rem}
 
 .real-place-fields .real-suggestions{position:static;margin-top:8px}
+
+.server-settings{margin:12px 0;padding:14px;border:1px solid #ccd7da;border-radius:12px;background:#fff}.server-settings summary{min-height:44px;display:list-item;cursor:pointer;font-weight:600}.server-settings label{display:block;margin:10px 0}.server-settings input{width:100%;box-sizing:border-box;min-height:44px;font:inherit;padding:10px;border:1px solid #748a96;border-radius:8px}.server-settings p{font-size:.9rem;overflow-wrap:anywhere}

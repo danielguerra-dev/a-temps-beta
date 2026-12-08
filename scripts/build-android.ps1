@@ -1,7 +1,8 @@
-param([Parameter(Mandatory=$true)][string]$ApiUrl, [switch]$Public)
+param([string]$ApiUrl='', [switch]$Public, [switch]$Portable)
 $ErrorActionPreference = 'Stop'
 Set-Location (Split-Path $PSScriptRoot -Parent)
-if ($ApiUrl -notmatch '^https?://[a-zA-Z0-9.:-]+$') { throw 'Indica la URL del backend sin rutas ni parametros.' }
+if ($Portable) { $ApiUrl = ''; $Public = $false }
+if (!$Portable -and $ApiUrl -notmatch '^https?://[a-zA-Z0-9.:-]+$') { throw 'Indica la URL del backend sin rutas ni parametros.' }
 if ($Public) {
   if (!$ApiUrl.StartsWith('https://')) { throw 'El APK publico requiere HTTPS.' }
   $health = Invoke-RestMethod -Uri "$ApiUrl/api/health" -TimeoutSec 15
@@ -9,7 +10,7 @@ if ($Public) {
 }
 $env:VITE_RELEASE_CHANNEL = if ($Public) { 'public' } else { 'beta-local' }
 $env:VITE_API_BASE_URL = $ApiUrl
-$env:MOBILE_LAN = if ($ApiUrl.StartsWith('http:')) { '1' } else { '0' }
+$env:MOBILE_LAN = if ($Portable -or $ApiUrl.StartsWith('http:')) { '1' } else { '0' }
 $portableJava = Get-ChildItem '.qa/runtime/java21' -Directory -ErrorAction SilentlyContinue | Select-Object -First 1
 if ($portableJava) { $env:JAVA_HOME = $portableJava.FullName }
 if (!$env:JAVA_HOME -or !(Test-Path "$env:JAVA_HOME/bin/java.exe")) { throw 'Configura JAVA_HOME con un JDK 21 para compilar Android.' }
@@ -26,6 +27,6 @@ if ($LASTEXITCODE) { throw 'Capacitor failed' }
 & ./android/gradlew.bat -p android assembleDebug --no-daemon
 if ($LASTEXITCODE) { throw 'Android build failed' }
 New-Item -ItemType Directory -Force delivery | Out-Null
-$output = if ($Public) { 'delivery/A-temps-public-debug.apk' } else { 'delivery/A-temps-debug.apk' }
+$output = if ($Portable) { 'delivery/A-temps-0.8.0-portable.apk' } elseif ($Public) { 'delivery/A-temps-public-debug.apk' } else { 'delivery/A-temps-debug.apk' }
 Copy-Item android/app/build/outputs/apk/debug/app-debug.apk $output -Force
 Write-Output "APK: $output"
