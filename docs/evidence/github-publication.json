@@ -3,5 +3,9 @@
   "priorRelease": "withdrawn for privacy cleanup",
   "apkPubliclyDistributed": false,
   "publicHistory": "replaced with sanitized source snapshot",
-  "limitations": "Previously downloaded copies and server caches cannot be guaranteed erased"
+  "limitations": "Previously downloaded copies and server caches cannot be guaranteed erased",
+  "currentVisibility": "PRIVATE",
+  "anonymousOldCommitStatus": 404,
+  "anonymousReleaseListStatus": 404,
+  "verificationCaveat": "404 is consistent with private visibility; it does not prove cache erasure"
 }

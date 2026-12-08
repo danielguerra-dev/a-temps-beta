@@ -1,4 +1,6 @@
 # Distribución y privacidad
+Estado comprobado: **PRIVADO**. Se mantiene privado para proteger la información previamente publicada. No se declara borrado definitivo de cachés del proveedor.
+
 Repositorio: https://github.com/danielguerra-dev/a-temps
 
 La Release anterior se retiró porque incluía un APK con una dirección específica del ordenador. Ahora se distribuye únicamente código fuente saneado. El historial público se ha sustituido para eliminar las referencias personales anteriores; no reutilices clones antiguos para hacer push, vuelve a clonar.

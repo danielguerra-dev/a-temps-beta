@@ -1,5 +1,5 @@
 # Limpieza de privacidad completada
-La Release anterior (APK y ZIP) se ha retirado. Se han sustituido direcciones específicas del equipo por `IP_DEL_PC` y eliminado rutas con el nombre de usuario de Windows de los archivos publicados. Se publica un historial nuevo saneado, sin conservar ramas/tags que apunten al historial anterior. El código funcional de rutas no cambia.
+GitHub confirma que el repositorio está actualmente PRIVADO; no se ha vuelto a publicar. Las consultas anónimas al repositorio/Release/historial no permiten acceder. La Release anterior (APK y ZIP) se ha retirado. Se han sustituido direcciones específicas del equipo por `IP_DEL_PC` y eliminado rutas con el nombre de usuario de Windows de los archivos publicados. Se publica un historial nuevo saneado, sin conservar ramas/tags que apunten al historial anterior. El código funcional de rutas no cambia.
 
 El APK anterior **no se distribuye**: contiene una configuración específica del equipo. Cada usuario debe preparar su propio backend y compilar con su dirección, según `docs/INSTALACION_LOCAL.md`. No se ha generado ni probado un APK nuevo en esta limpieza.
 

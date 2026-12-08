@@ -8,7 +8,7 @@ PMV universitario Lean Startup de Empresa (EETAC, UPC) para ayudar a usuarios de
 
 
 
-**Código público:** https://github.com/danielguerra-dev/a-temps. El APK anterior se ha retirado por contener una dirección específica del equipo. Cada usuario debe compilar con la dirección de su propio servidor local.
+**Repositorio actualmente privado:** https://github.com/danielguerra-dev/a-temps. El APK anterior se ha retirado por contener una dirección específica del equipo. Cada usuario debe compilar con la dirección de su propio servidor local.
 
 
 
