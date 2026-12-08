@@ -1,5 +1,5 @@
 # Distribución saneada
-Destino de esta entrega: [https://github.com/danielguerra-dev/a-temps-beta](https://github.com/danielguerra-dev/a-temps-beta), [Release v12-local](https://github.com/danielguerra-dev/a-temps-beta/releases/tag/v12-local). La publicación efectiva y sus pruebas se registran en STATUS.md.
+Publicación verificada con descarga anónima: [https://github.com/danielguerra-dev/a-temps-beta](https://github.com/danielguerra-dev/a-temps-beta), [Release v12-local](https://github.com/danielguerra-dev/a-temps-beta/releases/tag/v12-local). La descarga del APK coincide por SHA256 con el binario verificado. Pruebas y límites en STATUS.md.
 
 El repositorio anterior se mantiene PRIVADO: GitHub aún retiene un commit antiguo con configuración personal, aunque ya no esté en ramas/tags. Por ese bloqueo se utiliza un repositorio nuevo con únicamente historial saneado. No se hace público el anterior, no se borran repositorios ni se fuerza más historial.
 

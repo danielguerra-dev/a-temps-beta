@@ -21,4 +21,6 @@ Revisión de los dos commits saneados anteriores, archivos actuales e interior d
 
 Guía para principiantes: `docs/GUIA_BETA_LOCAL.md`; preparación ampliada: `docs/INSTALACION_LOCAL.md`. Firma debug para pruebas, no Play Store. Los calendarios son finitos; renovar fuentes cuando caduquen.
 
-Publicación y descarga anónima: pendiente de ejecutar al cerrar; se actualizará con resultado real. No se implementan tareas adicionales.
+**Publicado y comprobado sin autenticación:** repositorio https://github.com/danielguerra-dev/a-temps-beta y Release https://github.com/danielguerra-dev/a-temps-beta/releases/tag/v12-local. APK descargado realmente, tamaño y SHA256 idénticos al binario local verificado. Evidencia: `docs/evidence/public-delivery-v12.json`. El nuevo repositorio contiene solo la rama saneada y tag v12-local; su API no encuentra el commit antiguo y tiene 0 artefactos Actions. El anterior sigue privado. La reescritura/borrado permanente del almacenamiento antiguo no se ha intentado ni se declara realizada.
+
+No se implementan tareas adicionales. Pendiente manual: instalar en Android físico y probar en el segundo ordenador con sus propios feeds/servidor. No hace falta recompilar el APK para cambiar de IP.

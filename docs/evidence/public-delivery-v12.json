@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/danielguerra-dev/a-temps-beta",
+  "release": "https://github.com/danielguerra-dev/a-temps-beta/releases/tag/v12-local",
+  "apk": "https://github.com/danielguerra-dev/a-temps-beta/releases/download/v12-local/A-temps-0.8.0-portable.apk",
+  "bytes": 5076765,
+  "sha256": "67420cd5e593e8c3fd638cc266b50537aa861a1fb20dbf4c9470d646a3f5d02c",
+  "anonymousDownload": true,
+  "oldRepository": "private",
+  "previousCommitInNewRepository": "API reports no commit for SHA",
+  "publicBranches": [
+    "codex/final-portable-v12"
+  ],
+  "publicTags": [
+    "v12-local"
+  ]
+}
