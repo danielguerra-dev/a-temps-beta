@@ -1,6 +1,6 @@
 param([string]$RepositoryName='a-temps', [switch]$MakePublic)
 $ErrorActionPreference='Stop'
-throw 'Publicacion anterior retirada por privacidad. No reutilices este script ni publiques APK antiguos; consulta docs/GITHUB.md.'
+throw 'Script historico de primera publicacion. Para actualizar la Release existente, consulta docs/GITHUB.md.'
 Set-Location (Split-Path $PSScriptRoot -Parent)
 if ($RepositoryName -notmatch '^[A-Za-z0-9_.-]+$') { throw 'Nombre de repositorio no valido' }
 $gh = if (Test-Path '.qa/github/cli/bin/gh.exe') { "$PWD/.qa/github/cli/bin/gh.exe" } else { (Get-Command gh -ErrorAction Stop).Source }

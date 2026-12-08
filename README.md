@@ -25,6 +25,6 @@ npm run build
 
 Para calcular rutas también se necesitan los feeds autorizados y el grafo: [guía breve](docs/GUIA_BETA_LOCAL.md), [preparación detallada](docs/INSTALACION_LOCAL.md), [fuentes/licencias](docs/SOURCES.md). No se redistribuyen GTFS, grafo ni credenciales.
 
-React/Vite/TypeScript en `src/`, Node en `server/`, contratos en `shared/`, OTP en `infra/otp/`, Android en `android/`. [STATUS.md](STATUS.md) distingue pruebas reales y pendientes. El antiguo repositorio permanece privado por retención de objetos históricos; esta distribución usa únicamente historial saneado. Las notas históricas que dicen que no existe APK se refieren a la retirada del anterior, no a esta versión.
+React/Vite/TypeScript en `src/`, Node en `server/`, contratos en `shared/`, OTP en `infra/otp/`, Android en `android/`. [STATUS.md](STATUS.md) distingue pruebas reales y pendientes.
 
 El código no tiene licencia de software libre asignada; las licencias de datos/dependencias son independientes. No se promete puntualidad, servicio universal ni operación comercial.
