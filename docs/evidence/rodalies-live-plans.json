@@ -1,0 +1,1973 @@
+{
+  "observedAt": "2026-12-08T11:48:18.102Z",
+  "cases": [
+    {
+      "request": {
+        "from": {
+          "id": "rodalies:72301",
+          "name": "Sant Feliu de Llobregat",
+          "lat": 41.3830018,
+          "lon": 2.0479197
+        },
+        "to": {
+          "id": "rodalies:71801",
+          "name": "Barcelona-Sants",
+          "lat": 41.3798632,
+          "lon": 2.14101688
+        },
+        "dateTime": "2026-12-09T10:00:00+01:00"
+      },
+      "status": 200,
+      "result": {
+        "itineraries": [
+          {
+            "id": "34a1c5bdb437d2b4b9b2d9bd",
+            "from": {
+              "id": "rodalies:72301",
+              "name": "Sant Feliu de Llobregat",
+              "lat": 41.3830018,
+              "lon": 2.0479197
+            },
+            "to": {
+              "id": "rodalies:71801",
+              "name": "Barcelona-Sants",
+              "lat": 41.3798632,
+              "lon": 2.14101688
+            },
+            "startTime": "2026-12-09T10:11:00+01:00",
+            "endTime": "2026-12-09T10:27:00+01:00",
+            "durationSeconds": 960,
+            "walkSeconds": 0,
+            "transfers": 0,
+            "legs": [
+              {
+                "id": "rO0ABXdnABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFXJvZGFsaWVzOjUxNDJYNzc0MTZSNAAKMjAyNi0xMi0wOQAAAA0AAAARAA5yb2RhbGllczo3MjMwMQAOcm9kYWxpZXM6NzE4MDEAAA==",
+                "mode": "RAIL",
+                "from": {
+                  "id": "rodalies:72301",
+                  "name": "Sant Feliu de Llobregat",
+                  "lat": 41.3830018,
+                  "lon": 2.0479197,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:71801",
+                  "name": "Barcelona-Sants",
+                  "lat": 41.3798632,
+                  "lon": 2.1410169,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T10:11:00+01:00",
+                "endTime": "2026-12-09T10:27:00+01:00",
+                "durationSeconds": 960,
+                "distanceMeters": 10151,
+                "routeName": "R4",
+                "operator": "Renfe Cercanias",
+                "agencyId": "rodalies:1071VC",
+                "routeId": "rodalies:51T0019R4",
+                "tripId": "rodalies:5142X77416R4",
+                "serviceDate": "2026-12-09",
+                "stopIds": [
+                  "rodalies:72301",
+                  "rodalies:72302",
+                  "rodalies:72303",
+                  "rodalies:72305",
+                  "rodalies:71801"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "csq{F__oKzByC~BwCvC_DbDsCdYiTfCcBfGyDnTkPhKaIrB_B~OwL`HuF`VwQ|AoAjAiAhAsAbB}Bn@eA~@iBx@sBFSTq@d@mBh@qCp@kFf@qER{CF_DCaDMyC]mD_@mCa@wBm@mCk@mBw@yBcOia@y@gCs@cCqA_GmJmf@}AsIiC}R{@kGq@{Fq@gIo@uL_@cEm@yEe@qCq@aDoGmWu@sDg@wDOuBE_AGcETe\\CkEMsCa@kEu@eFu@sDa@uAe@qAk@qAcAoBkAkBeAwAy@aAmEcE_RePeBgBcBiBkByBoA_ByB{C{BmDsD_HwAsC[u@KW",
+                "instructions": []
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · Renfe · GTFS Rodalies (subconjunt), 08/12/2026 · CC BY 4.0",
+            "fetchedAt": "2026-12-08T11:48:16.958Z",
+            "realtime": false
+          },
+          {
+            "id": "70a50688e1ab1270e1a5863e",
+            "from": {
+              "id": "rodalies:72301",
+              "name": "Sant Feliu de Llobregat",
+              "lat": 41.3830018,
+              "lon": 2.0479197
+            },
+            "to": {
+              "id": "rodalies:71801",
+              "name": "Barcelona-Sants",
+              "lat": 41.3798632,
+              "lon": 2.14101688
+            },
+            "startTime": "2026-12-09T10:26:00+01:00",
+            "endTime": "2026-12-09T10:42:00+01:00",
+            "durationSeconds": 960,
+            "walkSeconds": 0,
+            "transfers": 0,
+            "legs": [
+              {
+                "id": "rO0ABXdnABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFXJvZGFsaWVzOjUxNDJYNzc2MThSNAAKMjAyNi0xMi0wOQAAAAQAAAAIAA5yb2RhbGllczo3MjMwMQAOcm9kYWxpZXM6NzE4MDEAAA==",
+                "mode": "RAIL",
+                "from": {
+                  "id": "rodalies:72301",
+                  "name": "Sant Feliu de Llobregat",
+                  "lat": 41.3830018,
+                  "lon": 2.0479197,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:71801",
+                  "name": "Barcelona-Sants",
+                  "lat": 41.3798632,
+                  "lon": 2.1410169,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T10:26:00+01:00",
+                "endTime": "2026-12-09T10:42:00+01:00",
+                "durationSeconds": 960,
+                "distanceMeters": 10152,
+                "routeName": "R4",
+                "operator": "Renfe Cercanias",
+                "agencyId": "rodalies:1071VC",
+                "routeId": "rodalies:51T0019R4",
+                "tripId": "rodalies:5142X77618R4",
+                "serviceDate": "2026-12-09",
+                "stopIds": [
+                  "rodalies:72301",
+                  "rodalies:72302",
+                  "rodalies:72303",
+                  "rodalies:72305",
+                  "rodalies:71801"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "csq{F__oKzByC~BwCvC_DbDsCdYiTfCcBfGyDnTkPhKaIrB_B~OwL`HuF`VwQ|AoAjAiAhAsAbB}Bn@eA~@iBx@sBFSTq@d@mBh@qCp@kFf@qER{CF_DCaDMyC]mD_@mCa@wBm@mCk@mBw@yBcOia@y@gCs@cCqA_GmJmf@}AsIiC}R{@kGq@{Fq@gIo@uL_@cEm@yEe@qCq@aDoGmWu@sDg@wDOuBE_AGcETe\\CkEMsCa@kEu@eFu@sDa@uAe@qAk@qAcAoBkAkBeAwAy@aAmEcE_RePeBgBcBiBkByBoA_ByB{C{BmDsD_HwAsC[u@KW",
+                "instructions": []
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · Renfe · GTFS Rodalies (subconjunt), 08/12/2026 · CC BY 4.0",
+            "fetchedAt": "2026-12-08T11:48:16.958Z",
+            "realtime": false
+          },
+          {
+            "id": "a1c3e5bb171de5a8190073ec",
+            "from": {
+              "id": "rodalies:72301",
+              "name": "Sant Feliu de Llobregat",
+              "lat": 41.3830018,
+              "lon": 2.0479197
+            },
+            "to": {
+              "id": "rodalies:71801",
+              "name": "Barcelona-Sants",
+              "lat": 41.3798632,
+              "lon": 2.14101688
+            },
+            "startTime": "2026-12-09T10:41:00+01:00",
+            "endTime": "2026-12-09T10:57:00+01:00",
+            "durationSeconds": 960,
+            "walkSeconds": 0,
+            "transfers": 0,
+            "legs": [
+              {
+                "id": "rO0ABXdnABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFXJvZGFsaWVzOjUxNDJYNzc0MThSNAAKMjAyNi0xMi0wOQAAAAkAAAANAA5yb2RhbGllczo3MjMwMQAOcm9kYWxpZXM6NzE4MDEAAA==",
+                "mode": "RAIL",
+                "from": {
+                  "id": "rodalies:72301",
+                  "name": "Sant Feliu de Llobregat",
+                  "lat": 41.3830018,
+                  "lon": 2.0479197,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:71801",
+                  "name": "Barcelona-Sants",
+                  "lat": 41.3798632,
+                  "lon": 2.1410169,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T10:41:00+01:00",
+                "endTime": "2026-12-09T10:57:00+01:00",
+                "durationSeconds": 960,
+                "distanceMeters": 10151,
+                "routeName": "R4",
+                "operator": "Renfe Cercanias",
+                "agencyId": "rodalies:1071VC",
+                "routeId": "rodalies:51T0019R4",
+                "tripId": "rodalies:5142X77418R4",
+                "serviceDate": "2026-12-09",
+                "stopIds": [
+                  "rodalies:72301",
+                  "rodalies:72302",
+                  "rodalies:72303",
+                  "rodalies:72305",
+                  "rodalies:71801"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "csq{F__oKzByC~BwCvC_DbDsCdYiTfCcBfGyDnTkPhKaIrB_B~OwL`HuF`VwQ|AoAjAiAhAsAbB}Bn@eA~@iBx@sBFSTq@d@mBh@qCp@kFf@qER{CF_DCaDMyC]mD_@mCa@wBm@mCk@mBw@yBcOia@y@gCs@cCqA_GmJmf@}AsIiC}R{@kGq@{Fq@gIo@uL_@cEm@yEe@qCq@aDoGmWu@sDg@wDOuBE_AGcETe\\CkEMsCa@kEu@eFu@sDa@uAe@qAk@qAcAoBkAkBeAwAy@aAmEcE_RePeBgBcBiBkByBoA_ByB{C{BmDsD_HwAsC[u@KW",
+                "instructions": []
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · Renfe · GTFS Rodalies (subconjunt), 08/12/2026 · CC BY 4.0",
+            "fetchedAt": "2026-12-08T11:48:16.958Z",
+            "realtime": false
+          },
+          {
+            "id": "c0866b896b7ed8c87ca48347",
+            "from": {
+              "id": "rodalies:72301",
+              "name": "Sant Feliu de Llobregat",
+              "lat": 41.3830018,
+              "lon": 2.0479197
+            },
+            "to": {
+              "id": "rodalies:71801",
+              "name": "Barcelona-Sants",
+              "lat": 41.3798632,
+              "lon": 2.14101688
+            },
+            "startTime": "2026-12-09T10:56:00+01:00",
+            "endTime": "2026-12-09T11:12:00+01:00",
+            "durationSeconds": 960,
+            "walkSeconds": 0,
+            "transfers": 0,
+            "legs": [
+              {
+                "id": "rO0ABXdnABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFXJvZGFsaWVzOjUxNDJYNzc2MjBSNAAKMjAyNi0xMi0wOQAAAAQAAAAIAA5yb2RhbGllczo3MjMwMQAOcm9kYWxpZXM6NzE4MDEAAA==",
+                "mode": "RAIL",
+                "from": {
+                  "id": "rodalies:72301",
+                  "name": "Sant Feliu de Llobregat",
+                  "lat": 41.3830018,
+                  "lon": 2.0479197,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:71801",
+                  "name": "Barcelona-Sants",
+                  "lat": 41.3798632,
+                  "lon": 2.1410169,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T10:56:00+01:00",
+                "endTime": "2026-12-09T11:12:00+01:00",
+                "durationSeconds": 960,
+                "distanceMeters": 10152,
+                "routeName": "R4",
+                "operator": "Renfe Cercanias",
+                "agencyId": "rodalies:1071VC",
+                "routeId": "rodalies:51T0019R4",
+                "tripId": "rodalies:5142X77620R4",
+                "serviceDate": "2026-12-09",
+                "stopIds": [
+                  "rodalies:72301",
+                  "rodalies:72302",
+                  "rodalies:72303",
+                  "rodalies:72305",
+                  "rodalies:71801"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "csq{F__oKzByC~BwCvC_DbDsCdYiTfCcBfGyDnTkPhKaIrB_B~OwL`HuF`VwQ|AoAjAiAhAsAbB}Bn@eA~@iBx@sBFSTq@d@mBh@qCp@kFf@qER{CF_DCaDMyC]mD_@mCa@wBm@mCk@mBw@yBcOia@y@gCs@cCqA_GmJmf@}AsIiC}R{@kGq@{Fq@gIo@uL_@cEm@yEe@qCq@aDoGmWu@sDg@wDOuBE_AGcETe\\CkEMsCa@kEu@eFu@sDa@uAe@qAk@qAcAoBkAkBeAwAy@aAmEcE_RePeBgBcBiBkByBoA_ByB{C{BmDsD_HwAsC[u@KW",
+                "instructions": []
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · Renfe · GTFS Rodalies (subconjunt), 08/12/2026 · CC BY 4.0",
+            "fetchedAt": "2026-12-08T11:48:16.958Z",
+            "realtime": false
+          }
+        ],
+        "fetchedAt": "2026-12-08T11:48:16.958Z",
+        "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · Renfe · GTFS Rodalies (subconjunt), 08/12/2026 · CC BY 4.0",
+        "message": "Actualitzacions FGC consultades: 2026-12-08T11:47:02.000Z. Només els trams amb una estimació retornada pel motor s’indiquen en temps real."
+      }
+    },
+    {
+      "request": {
+        "from": {
+          "id": "rodalies:71705",
+          "name": "Castelldefels",
+          "lat": 41.2790474,
+          "lon": 1.97915126
+        },
+        "to": {
+          "id": "rodalies:71801",
+          "name": "Barcelona-Sants",
+          "lat": 41.3798632,
+          "lon": 2.14101688
+        },
+        "dateTime": "2026-12-09T10:00:00+01:00"
+      },
+      "status": 200,
+      "result": {
+        "itineraries": [
+          {
+            "id": "a0f06698665ff24086e276e6",
+            "from": {
+              "id": "rodalies:71705",
+              "name": "Castelldefels",
+              "lat": 41.2790474,
+              "lon": 1.97915126
+            },
+            "to": {
+              "id": "rodalies:71801",
+              "name": "Barcelona-Sants",
+              "lat": 41.3798632,
+              "lon": 2.14101688
+            },
+            "startTime": "2026-12-09T10:02:00+01:00",
+            "endTime": "2026-12-09T10:25:00+01:00",
+            "durationSeconds": 1380,
+            "walkSeconds": 0,
+            "transfers": 0,
+            "legs": [
+              {
+                "id": "rO0ABXdoABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFnJvZGFsaWVzOjUxNDJYMjgyODBSMlMACjIwMjYtMTItMDkAAAAEAAAACQAOcm9kYWxpZXM6NzE3MDUADnJvZGFsaWVzOjcxODAxAAA=",
+                "mode": "RAIL",
+                "from": {
+                  "id": "rodalies:71705",
+                  "name": "Castelldefels",
+                  "lat": 41.2790474,
+                  "lon": 1.9791513,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:71801",
+                  "name": "Barcelona-Sants",
+                  "lat": 41.3798632,
+                  "lon": 2.1410169,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T10:02:00+01:00",
+                "endTime": "2026-12-09T10:25:00+01:00",
+                "durationSeconds": 1380,
+                "distanceMeters": 17974,
+                "routeName": "R2S",
+                "operator": "Renfe Cercanias",
+                "agencyId": "rodalies:1071VC",
+                "routeId": "rodalies:51T0007R2S",
+                "tripId": "rodalies:5142X28280R2S",
+                "serviceDate": "2026-12-09",
+                "stopIds": [
+                  "rodalies:71705",
+                  "rodalies:71706",
+                  "rodalies:71709",
+                  "rodalies:71707",
+                  "rodalies:71708",
+                  "rodalies:71801"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "_i}zFupaKuwCccEud@ohB_eCabK{tCaaD{zC{_D",
+                "instructions": []
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · Renfe · GTFS Rodalies (subconjunt), 08/12/2026 · CC BY 4.0",
+            "fetchedAt": "2026-12-08T11:48:17.460Z",
+            "realtime": false
+          },
+          {
+            "id": "dfc09fb16d6609acd13b04a3",
+            "from": {
+              "id": "rodalies:71705",
+              "name": "Castelldefels",
+              "lat": 41.2790474,
+              "lon": 1.97915126
+            },
+            "to": {
+              "id": "rodalies:71801",
+              "name": "Barcelona-Sants",
+              "lat": 41.3798632,
+              "lon": 2.14101688
+            },
+            "startTime": "2026-12-09T10:13:00+01:00",
+            "endTime": "2026-12-09T10:34:00+01:00",
+            "durationSeconds": 1260,
+            "walkSeconds": 0,
+            "transfers": 0,
+            "legs": [
+              {
+                "id": "rO0ABXdoABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFnJvZGFsaWVzOjUxNDJYMjU1MTRSMlMACjIwMjYtMTItMDkAAAAHAAAACgAOcm9kYWxpZXM6NzE3MDUADnJvZGFsaWVzOjcxODAxAAA=",
+                "mode": "RAIL",
+                "from": {
+                  "id": "rodalies:71705",
+                  "name": "Castelldefels",
+                  "lat": 41.2790474,
+                  "lon": 1.9791513,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:71801",
+                  "name": "Barcelona-Sants",
+                  "lat": 41.3798632,
+                  "lon": 2.1410169,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T10:13:00+01:00",
+                "endTime": "2026-12-09T10:34:00+01:00",
+                "durationSeconds": 1260,
+                "distanceMeters": 17631,
+                "routeName": "R2S",
+                "operator": "Renfe Cercanias",
+                "agencyId": "rodalies:1071VC",
+                "routeId": "rodalies:51T0007R2S",
+                "tripId": "rodalies:5142X25514R2S",
+                "serviceDate": "2026-12-09",
+                "stopIds": [
+                  "rodalies:71705",
+                  "rodalies:71706",
+                  "rodalies:71709",
+                  "rodalies:71801"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "_i}zFupaKuwCccEud@ohBwvL_eU",
+                "instructions": []
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · Renfe · GTFS Rodalies (subconjunt), 08/12/2026 · CC BY 4.0",
+            "fetchedAt": "2026-12-08T11:48:17.460Z",
+            "realtime": false
+          },
+          {
+            "id": "6eef07a003e5ae7753bb1490",
+            "from": {
+              "id": "rodalies:71705",
+              "name": "Castelldefels",
+              "lat": 41.2790474,
+              "lon": 1.97915126
+            },
+            "to": {
+              "id": "rodalies:71801",
+              "name": "Barcelona-Sants",
+              "lat": 41.3798632,
+              "lon": 2.14101688
+            },
+            "startTime": "2026-12-09T10:32:00+01:00",
+            "endTime": "2026-12-09T10:55:00+01:00",
+            "durationSeconds": 1380,
+            "walkSeconds": 0,
+            "transfers": 0,
+            "legs": [
+              {
+                "id": "rO0ABXdoABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFnJvZGFsaWVzOjUxNDJYMjgyODJSMlMACjIwMjYtMTItMDkAAAAEAAAACQAOcm9kYWxpZXM6NzE3MDUADnJvZGFsaWVzOjcxODAxAAA=",
+                "mode": "RAIL",
+                "from": {
+                  "id": "rodalies:71705",
+                  "name": "Castelldefels",
+                  "lat": 41.2790474,
+                  "lon": 1.9791513,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:71801",
+                  "name": "Barcelona-Sants",
+                  "lat": 41.3798632,
+                  "lon": 2.1410169,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T10:32:00+01:00",
+                "endTime": "2026-12-09T10:55:00+01:00",
+                "durationSeconds": 1380,
+                "distanceMeters": 17974,
+                "routeName": "R2S",
+                "operator": "Renfe Cercanias",
+                "agencyId": "rodalies:1071VC",
+                "routeId": "rodalies:51T0007R2S",
+                "tripId": "rodalies:5142X28282R2S",
+                "serviceDate": "2026-12-09",
+                "stopIds": [
+                  "rodalies:71705",
+                  "rodalies:71706",
+                  "rodalies:71709",
+                  "rodalies:71707",
+                  "rodalies:71708",
+                  "rodalies:71801"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "_i}zFupaKuwCccEud@ohB_eCabK{tCaaD{zC{_D",
+                "instructions": []
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · Renfe · GTFS Rodalies (subconjunt), 08/12/2026 · CC BY 4.0",
+            "fetchedAt": "2026-12-08T11:48:17.460Z",
+            "realtime": false
+          },
+          {
+            "id": "054c338b7bcf70f59f23ed5d",
+            "from": {
+              "id": "rodalies:71705",
+              "name": "Castelldefels",
+              "lat": 41.2790474,
+              "lon": 1.97915126
+            },
+            "to": {
+              "id": "rodalies:71801",
+              "name": "Barcelona-Sants",
+              "lat": 41.3798632,
+              "lon": 2.14101688
+            },
+            "startTime": "2026-12-09T10:43:00+01:00",
+            "endTime": "2026-12-09T11:04:00+01:00",
+            "durationSeconds": 1260,
+            "walkSeconds": 0,
+            "transfers": 0,
+            "legs": [
+              {
+                "id": "rO0ABXdoABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFnJvZGFsaWVzOjUxNDJYMjU1MTZSMlMACjIwMjYtMTItMDkAAAAHAAAACgAOcm9kYWxpZXM6NzE3MDUADnJvZGFsaWVzOjcxODAxAAA=",
+                "mode": "RAIL",
+                "from": {
+                  "id": "rodalies:71705",
+                  "name": "Castelldefels",
+                  "lat": 41.2790474,
+                  "lon": 1.9791513,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:71801",
+                  "name": "Barcelona-Sants",
+                  "lat": 41.3798632,
+                  "lon": 2.1410169,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T10:43:00+01:00",
+                "endTime": "2026-12-09T11:04:00+01:00",
+                "durationSeconds": 1260,
+                "distanceMeters": 17631,
+                "routeName": "R2S",
+                "operator": "Renfe Cercanias",
+                "agencyId": "rodalies:1071VC",
+                "routeId": "rodalies:51T0007R2S",
+                "tripId": "rodalies:5142X25516R2S",
+                "serviceDate": "2026-12-09",
+                "stopIds": [
+                  "rodalies:71705",
+                  "rodalies:71706",
+                  "rodalies:71709",
+                  "rodalies:71801"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "_i}zFupaKuwCccEud@ohBwvL_eU",
+                "instructions": []
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · Renfe · GTFS Rodalies (subconjunt), 08/12/2026 · CC BY 4.0",
+            "fetchedAt": "2026-12-08T11:48:17.460Z",
+            "realtime": false
+          }
+        ],
+        "fetchedAt": "2026-12-08T11:48:17.460Z",
+        "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · Renfe · GTFS Rodalies (subconjunt), 08/12/2026 · CC BY 4.0",
+        "message": "Actualitzacions FGC consultades: 2026-12-08T11:47:02.000Z. Només els trams amb una estimació retornada pel motor s’indiquen en temps real."
+      }
+    },
+    {
+      "request": {
+        "from": {
+          "id": "rodalies:79404",
+          "name": "Badalona",
+          "lat": 41.4458838,
+          "lon": 2.24892096
+        },
+        "to": {
+          "id": "rodalies:71801",
+          "name": "Barcelona-Sants",
+          "lat": 41.3798632,
+          "lon": 2.14101688
+        },
+        "dateTime": "2026-12-09T10:00:00+01:00"
+      },
+      "status": 200,
+      "result": {
+        "itineraries": [
+          {
+            "id": "6ba35effd5eef9faf9923db3",
+            "from": {
+              "id": "rodalies:79404",
+              "name": "Badalona",
+              "lat": 41.4458838,
+              "lon": 2.24892096
+            },
+            "to": {
+              "id": "rodalies:71801",
+              "name": "Barcelona-Sants",
+              "lat": 41.3798632,
+              "lon": 2.14101688
+            },
+            "startTime": "2026-12-09T10:09:00+01:00",
+            "endTime": "2026-12-09T10:33:00+01:00",
+            "durationSeconds": 1440,
+            "walkSeconds": 0,
+            "transfers": 0,
+            "legs": [
+              {
+                "id": "rO0ABXdnABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFXJvZGFsaWVzOjUxNDJYMjU3MjRSMQAKMjAyNi0xMi0wOQAAAAgAAAANAA5yb2RhbGllczo3OTQwNAAOcm9kYWxpZXM6NzE4MDEAAA==",
+                "mode": "RAIL",
+                "from": {
+                  "id": "rodalies:79404",
+                  "name": "Badalona",
+                  "lat": 41.4458838,
+                  "lon": 2.248921,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:71801",
+                  "name": "Barcelona-Sants",
+                  "lat": 41.3798632,
+                  "lon": 2.1410169,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T10:09:00+01:00",
+                "endTime": "2026-12-09T10:33:00+01:00",
+                "durationSeconds": 1440,
+                "distanceMeters": 14479,
+                "routeName": "R1",
+                "operator": "Renfe Cercanias",
+                "agencyId": "rodalies:1071VC",
+                "routeId": "rodalies:51T0002R1",
+                "tripId": "rodalies:5142X25724R1",
+                "serviceDate": "2026-12-09",
+                "stopIds": [
+                  "rodalies:79404",
+                  "rodalies:79403",
+                  "rodalies:79009",
+                  "rodalies:78804",
+                  "rodalies:78805",
+                  "rodalies:71801"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "}z}{FahvLlHfIrCzClChCtCdC|IbHd~AjnAfCxB~FfFfLfJf@j@d@l@^t@\\x@ZbAXvAPbBDlA?~AIhBOjAWhAy@hCuv@|sB{@lCmAxE]lBUjBE~@CrA@lARtBTlAZdAx@fBf@v@j@p@n@j@d@XxAp@~HpC|Ct@rGtAzATdFd@lBVjObDrBl@fHhChBl@lMdDzPfEx@Xz@j@h@h@`M|QRX`@b@VPj@Vp@HZ@n~@Cx@@h@Dn@Jp@Ph@Pn@Zl@^d@\\n@l@rAfB`Q`Wh@`Ad@bA^bA@Dl@rBrVj_A|It\\RfAHbADhAEjBSdBc@jCYfA_@nAgAtCSx@Mt@KpACrAHjBTxAVz@pBbElAbD|[fbAhE~M`B|Fj@bB",
+                "instructions": []
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · Renfe · GTFS Rodalies (subconjunt), 08/12/2026 · CC BY 4.0",
+            "fetchedAt": "2026-12-08T11:48:17.841Z",
+            "realtime": false
+          },
+          {
+            "id": "71c5ac554fd61af7349ad65a",
+            "from": {
+              "id": "rodalies:79404",
+              "name": "Badalona",
+              "lat": 41.4458838,
+              "lon": 2.24892096
+            },
+            "to": {
+              "id": "rodalies:71801",
+              "name": "Barcelona-Sants",
+              "lat": 41.3798632,
+              "lon": 2.14101688
+            },
+            "startTime": "2026-12-09T10:24:00+01:00",
+            "endTime": "2026-12-09T10:48:00+01:00",
+            "durationSeconds": 1440,
+            "walkSeconds": 0,
+            "transfers": 0,
+            "legs": [
+              {
+                "id": "rO0ABXdnABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFXJvZGFsaWVzOjUxNDJYMjU2MzBSMQAKMjAyNi0xMi0wOQAAABQAAAAZAA5yb2RhbGllczo3OTQwNAAOcm9kYWxpZXM6NzE4MDEAAA==",
+                "mode": "RAIL",
+                "from": {
+                  "id": "rodalies:79404",
+                  "name": "Badalona",
+                  "lat": 41.4458838,
+                  "lon": 2.248921,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:71801",
+                  "name": "Barcelona-Sants",
+                  "lat": 41.3798632,
+                  "lon": 2.1410169,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T10:24:00+01:00",
+                "endTime": "2026-12-09T10:48:00+01:00",
+                "durationSeconds": 1440,
+                "distanceMeters": 14479,
+                "routeName": "R1",
+                "operator": "Renfe Cercanias",
+                "agencyId": "rodalies:1071VC",
+                "routeId": "rodalies:51T0002R1",
+                "tripId": "rodalies:5142X25630R1",
+                "serviceDate": "2026-12-09",
+                "stopIds": [
+                  "rodalies:79404",
+                  "rodalies:79403",
+                  "rodalies:79009",
+                  "rodalies:78804",
+                  "rodalies:78805",
+                  "rodalies:71801"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "}z}{FahvLlHfIrCzClChCtCdC|IbHd~AjnAfCxB~FfFfLfJf@j@d@l@^t@\\x@ZbAXvAPbBDlA?~AIhBOjAWhAy@hCuv@|sB{@lCmAxE]lBUjBE~@CrA@lARtBTlAZdAx@fBf@v@j@p@n@j@d@XxAp@~HpC|Ct@rGtAzATdFd@lBVjObDrBl@fHhChBl@lMdDzPfEx@Xz@j@h@h@`M|QRX`@b@VPj@Vp@HZ@n~@Cx@@h@Dn@Jp@Ph@Pn@Zl@^d@\\n@l@rAfB`Q`Wh@`Ad@bA^bA@Dl@rBrVj_A|It\\RfAHbADhAEjBSdBc@jCYfA_@nAgAtCSx@Mt@KpACrAHjBTxAVz@pBbElAbD|[fbAhE~M`B|Fj@bB",
+                "instructions": []
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · Renfe · GTFS Rodalies (subconjunt), 08/12/2026 · CC BY 4.0",
+            "fetchedAt": "2026-12-08T11:48:17.841Z",
+            "realtime": false
+          },
+          {
+            "id": "68fe260485437a910b43e340",
+            "from": {
+              "id": "rodalies:79404",
+              "name": "Badalona",
+              "lat": 41.4458838,
+              "lon": 2.24892096
+            },
+            "to": {
+              "id": "rodalies:71801",
+              "name": "Barcelona-Sants",
+              "lat": 41.3798632,
+              "lon": 2.14101688
+            },
+            "startTime": "2026-12-09T10:39:00+01:00",
+            "endTime": "2026-12-09T11:03:00+01:00",
+            "durationSeconds": 1440,
+            "walkSeconds": 0,
+            "transfers": 0,
+            "legs": [
+              {
+                "id": "rO0ABXdnABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFXJvZGFsaWVzOjUxNDJYMjU3MjZSMQAKMjAyNi0xMi0wOQAAAAgAAAANAA5yb2RhbGllczo3OTQwNAAOcm9kYWxpZXM6NzE4MDEAAA==",
+                "mode": "RAIL",
+                "from": {
+                  "id": "rodalies:79404",
+                  "name": "Badalona",
+                  "lat": 41.4458838,
+                  "lon": 2.248921,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:71801",
+                  "name": "Barcelona-Sants",
+                  "lat": 41.3798632,
+                  "lon": 2.1410169,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T10:39:00+01:00",
+                "endTime": "2026-12-09T11:03:00+01:00",
+                "durationSeconds": 1440,
+                "distanceMeters": 14479,
+                "routeName": "R1",
+                "operator": "Renfe Cercanias",
+                "agencyId": "rodalies:1071VC",
+                "routeId": "rodalies:51T0002R1",
+                "tripId": "rodalies:5142X25726R1",
+                "serviceDate": "2026-12-09",
+                "stopIds": [
+                  "rodalies:79404",
+                  "rodalies:79403",
+                  "rodalies:79009",
+                  "rodalies:78804",
+                  "rodalies:78805",
+                  "rodalies:71801"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "}z}{FahvLlHfIrCzClChCtCdC|IbHd~AjnAfCxB~FfFfLfJf@j@d@l@^t@\\x@ZbAXvAPbBDlA?~AIhBOjAWhAy@hCuv@|sB{@lCmAxE]lBUjBE~@CrA@lARtBTlAZdAx@fBf@v@j@p@n@j@d@XxAp@~HpC|Ct@rGtAzATdFd@lBVjObDrBl@fHhChBl@lMdDzPfEx@Xz@j@h@h@`M|QRX`@b@VPj@Vp@HZ@n~@Cx@@h@Dn@Jp@Ph@Pn@Zl@^d@\\n@l@rAfB`Q`Wh@`Ad@bA^bA@Dl@rBrVj_A|It\\RfAHbADhAEjBSdBc@jCYfA_@nAgAtCSx@Mt@KpACrAHjBTxAVz@pBbElAbD|[fbAhE~M`B|Fj@bB",
+                "instructions": []
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · Renfe · GTFS Rodalies (subconjunt), 08/12/2026 · CC BY 4.0",
+            "fetchedAt": "2026-12-08T11:48:17.841Z",
+            "realtime": false
+          },
+          {
+            "id": "d6a11e656540a64abc044ac7",
+            "from": {
+              "id": "rodalies:79404",
+              "name": "Badalona",
+              "lat": 41.4458838,
+              "lon": 2.24892096
+            },
+            "to": {
+              "id": "rodalies:71801",
+              "name": "Barcelona-Sants",
+              "lat": 41.3798632,
+              "lon": 2.14101688
+            },
+            "startTime": "2026-12-09T10:54:00+01:00",
+            "endTime": "2026-12-09T11:18:00+01:00",
+            "durationSeconds": 1440,
+            "walkSeconds": 0,
+            "transfers": 0,
+            "legs": [
+              {
+                "id": "rO0ABXdnABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFXJvZGFsaWVzOjUxNDJYMjU2MzJSMQAKMjAyNi0xMi0wOQAAABIAAAAXAA5yb2RhbGllczo3OTQwNAAOcm9kYWxpZXM6NzE4MDEAAA==",
+                "mode": "RAIL",
+                "from": {
+                  "id": "rodalies:79404",
+                  "name": "Badalona",
+                  "lat": 41.4458838,
+                  "lon": 2.248921,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:71801",
+                  "name": "Barcelona-Sants",
+                  "lat": 41.3798632,
+                  "lon": 2.1410169,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T10:54:00+01:00",
+                "endTime": "2026-12-09T11:18:00+01:00",
+                "durationSeconds": 1440,
+                "distanceMeters": 14479,
+                "routeName": "R1",
+                "operator": "Renfe Cercanias",
+                "agencyId": "rodalies:1071VC",
+                "routeId": "rodalies:51T0002R1",
+                "tripId": "rodalies:5142X25632R1",
+                "serviceDate": "2026-12-09",
+                "stopIds": [
+                  "rodalies:79404",
+                  "rodalies:79403",
+                  "rodalies:79009",
+                  "rodalies:78804",
+                  "rodalies:78805",
+                  "rodalies:71801"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "}z}{FahvLlHfIrCzClChCtCdC|IbHd~AjnAfCxB~FfFfLfJf@j@d@l@^t@\\x@ZbAXvAPbBDlA?~AIhBOjAWhAy@hCuv@|sB{@lCmAxE]lBUjBE~@CrA@lARtBTlAZdAx@fBf@v@j@p@n@j@d@XxAp@~HpC|Ct@rGtAzATdFd@lBVjObDrBl@fHhChBl@lMdDzPfEx@Xz@j@h@h@`M|QRX`@b@VPj@Vp@HZ@n~@Cx@@h@Dn@Jp@Ph@Pn@Zl@^d@\\n@l@rAfB`Q`Wh@`Ad@bA^bA@Dl@rBrVj_A|It\\RfAHbADhAEjBSdBc@jCYfA_@nAgAtCSx@Mt@KpACrAHjBTxAVz@pBbElAbD|[fbAhE~M`B|Fj@bB",
+                "instructions": []
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · Renfe · GTFS Rodalies (subconjunt), 08/12/2026 · CC BY 4.0",
+            "fetchedAt": "2026-12-08T11:48:17.841Z",
+            "realtime": false
+          },
+          {
+            "id": "ebc203f4e7c8d805a940a1dd",
+            "from": {
+              "id": "rodalies:79404",
+              "name": "Badalona",
+              "lat": 41.4458838,
+              "lon": 2.24892096
+            },
+            "to": {
+              "id": "rodalies:71801",
+              "name": "Barcelona-Sants",
+              "lat": 41.3798632,
+              "lon": 2.14101688
+            },
+            "startTime": "2026-12-09T11:09:00+01:00",
+            "endTime": "2026-12-09T11:33:00+01:00",
+            "durationSeconds": 1440,
+            "walkSeconds": 0,
+            "transfers": 0,
+            "legs": [
+              {
+                "id": "rO0ABXdnABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFXJvZGFsaWVzOjUxNDJYMjU3MjhSMQAKMjAyNi0xMi0wOQAAAAsAAAAQAA5yb2RhbGllczo3OTQwNAAOcm9kYWxpZXM6NzE4MDEAAA==",
+                "mode": "RAIL",
+                "from": {
+                  "id": "rodalies:79404",
+                  "name": "Badalona",
+                  "lat": 41.4458838,
+                  "lon": 2.248921,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:71801",
+                  "name": "Barcelona-Sants",
+                  "lat": 41.3798632,
+                  "lon": 2.1410169,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T11:09:00+01:00",
+                "endTime": "2026-12-09T11:33:00+01:00",
+                "durationSeconds": 1440,
+                "distanceMeters": 14479,
+                "routeName": "R1",
+                "operator": "Renfe Cercanias",
+                "agencyId": "rodalies:1071VC",
+                "routeId": "rodalies:51T0002R1",
+                "tripId": "rodalies:5142X25728R1",
+                "serviceDate": "2026-12-09",
+                "stopIds": [
+                  "rodalies:79404",
+                  "rodalies:79403",
+                  "rodalies:79009",
+                  "rodalies:78804",
+                  "rodalies:78805",
+                  "rodalies:71801"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "}z}{FahvLlHfIrCzClChCtCdC|IbHd~AjnAfCxB~FfFfLfJf@j@d@l@^t@\\x@ZbAXvAPbBDlA?~AIhBOjAWhAy@hCuv@|sB{@lCmAxE]lBUjBE~@CrA@lARtBTlAZdAx@fBf@v@j@p@n@j@d@XxAp@~HpC|Ct@rGtAzATdFd@lBVjObDrBl@fHhChBl@lMdDzPfEx@Xz@j@h@h@`M|QRX`@b@VPj@Vp@HZ@n~@Cx@@h@Dn@Jp@Ph@Pn@Zl@^d@\\n@l@rAfB`Q`Wh@`Ad@bA^bA@Dl@rBrVj_A|It\\RfAHbADhAEjBSdBc@jCYfA_@nAgAtCSx@Mt@KpACrAHjBTxAVz@pBbElAbD|[fbAhE~M`B|Fj@bB",
+                "instructions": []
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · Renfe · GTFS Rodalies (subconjunt), 08/12/2026 · CC BY 4.0",
+            "fetchedAt": "2026-12-08T11:48:17.841Z",
+            "realtime": false
+          }
+        ],
+        "fetchedAt": "2026-12-08T11:48:17.841Z",
+        "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · Renfe · GTFS Rodalies (subconjunt), 08/12/2026 · CC BY 4.0",
+        "message": "Actualitzacions FGC consultades: 2026-12-08T11:47:02.000Z. Només els trams amb una estimació retornada pel motor s’indiquen en temps real."
+      }
+    },
+    {
+      "request": {
+        "from": {
+          "id": "rodalies:71705",
+          "name": "Castelldefels",
+          "lat": 41.2790474,
+          "lon": 1.97915126
+        },
+        "to": {
+          "id": "sagrada-familia",
+          "name": "Sagrada Família",
+          "lat": 41.4036,
+          "lon": 2.1744
+        },
+        "dateTime": "2026-12-09T10:00:00+01:00"
+      },
+      "status": 200,
+      "result": {
+        "itineraries": [
+          {
+            "id": "d07c5c2a7b689512b7bc9810",
+            "from": {
+              "id": "rodalies:71705",
+              "name": "Castelldefels",
+              "lat": 41.2790474,
+              "lon": 1.97915126
+            },
+            "to": {
+              "id": "sagrada-familia",
+              "name": "Sagrada Família",
+              "lat": 41.4036,
+              "lon": 2.1744
+            },
+            "startTime": "2026-12-09T10:02:00+01:00",
+            "endTime": "2026-12-09T10:43:55+01:00",
+            "durationSeconds": 2515,
+            "walkSeconds": 534,
+            "transfers": 1,
+            "legs": [
+              {
+                "id": "rO0ABXdoABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFnJvZGFsaWVzOjUxNDJYMjgyODBSMlMACjIwMjYtMTItMDkAAAAEAAAACQAOcm9kYWxpZXM6NzE3MDUADnJvZGFsaWVzOjcxODAxAAA=",
+                "mode": "RAIL",
+                "from": {
+                  "id": "rodalies:71705",
+                  "name": "Castelldefels",
+                  "lat": 41.2790474,
+                  "lon": 1.9791513,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:71801",
+                  "name": "Barcelona-Sants",
+                  "lat": 41.3798632,
+                  "lon": 2.1410169,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T10:02:00+01:00",
+                "endTime": "2026-12-09T10:25:00+01:00",
+                "durationSeconds": 1380,
+                "distanceMeters": 17974,
+                "routeName": "R2S",
+                "operator": "Renfe Cercanias",
+                "agencyId": "rodalies:1071VC",
+                "routeId": "rodalies:51T0007R2S",
+                "tripId": "rodalies:5142X28280R2S",
+                "serviceDate": "2026-12-09",
+                "stopIds": [
+                  "rodalies:71705",
+                  "rodalies:71706",
+                  "rodalies:71709",
+                  "rodalies:71707",
+                  "rodalies:71708",
+                  "rodalies:71801"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "_i}zFupaKuwCccEud@ohB_eCabK{tCaaD{zC{_D",
+                "instructions": []
+              },
+              {
+                "id": "1:2026-12-09T10:25:00+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "rodalies:71801",
+                  "name": "Barcelona-Sants",
+                  "lat": 41.3798632,
+                  "lon": 2.1410169,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:1.518",
+                  "name": "Sants Estació",
+                  "lat": 41.379955,
+                  "lon": 2.140398,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T10:25:00+01:00",
+                "endTime": "2026-12-09T10:30:26+01:00",
+                "durationSeconds": 326,
+                "distanceMeters": 496.24,
+                "serviceDate": null,
+                "stopIds": [
+                  "rodalies:71801",
+                  "tmb:1.518"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "c_q{FidaL@@]^QLYVG@CIEEEAG?G@MDE@C@CI?CBKAOAGAGGs@E]EWIa@EQGKKNINCECB??aCdCfIvB",
+                "instructions": [
+                  "Comença per Plaça dels Països Catalans · 51 m",
+                  "Gira lleugerament a la dreta · 4 m",
+                  "Gira a la dreta · 29 m",
+                  "Continua per Carrer de Dolors Batlle i Sunyer · 17 m",
+                  "Gira a l’esquerra per Carrer de Viriat · 36 m",
+                  "Continua per Plaça dels Països Catalans · 53 m",
+                  "Gira a l’esquerra per Carrer de Numància · 18 m",
+                  "Gira a la dreta · 3 m",
+                  "Continua · 3 m",
+                  "Continua per Pl. Països Catalans / Numància / Ambulatori · 0 m",
+                  "Continua per Accés per Pl. Països Catalans / Numància / Ambulatori · 92 m",
+                  "Continua per Correspondència L3 - L5 · 189 m"
+                ]
+              },
+              {
+                "id": "rO0ABXdYABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAEHRtYjoxLjUuMTE5NTA4NDIACjIwMjYtMTItMDkAAAAKAAAADwAJdG1iOjEuNTE4AAl0bWI6MS41MjMAAA==",
+                "mode": "SUBWAY",
+                "from": {
+                  "id": "tmb:1.518",
+                  "name": "Sants Estació",
+                  "lat": 41.379955,
+                  "lon": 2.140398,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:1.523",
+                  "name": "Sagrada Família",
+                  "lat": 41.403835,
+                  "lon": 2.173618,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T10:32:30+01:00",
+                "endTime": "2026-12-09T10:40:27+01:00",
+                "durationSeconds": 477,
+                "distanceMeters": 3879,
+                "routeName": "L5",
+                "operator": "TMB",
+                "agencyId": "tmb:tmb",
+                "routeId": "tmb:1.5.1",
+                "tripId": "tmb:1.5.11950842",
+                "directionId": 0,
+                "serviceDate": "2026-12-09",
+                "stopIds": [
+                  "tmb:1.518",
+                  "tmb:1.519",
+                  "tmb:1.520",
+                  "tmb:1.521",
+                  "tmb:1.522",
+                  "tmb:1.523"
+                ],
+                "realtime": false,
+                "headsign": "Vall d'Hebron",
+                "platform": null,
+                "geometry": "u_q{Fm`aLsB}EQ]IQGIQUSSCCWQ[OOIcCy@QG[QGEKGSSOMGKmKqOsEyGi@w@aCcDQUW]qK{OoO}TcEeGgDaF}@oAsEwG_DoEi@w@o@eAWa@k@u@_@g@_@g@wAsB]i@_@s@]u@[y@Yy@U{@S}@Mo@EUoAcIKi@IWM_@GMKSIOoAgBo]yg@",
+                "instructions": []
+              },
+              {
+                "id": "3:2026-12-09T10:40:27+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "tmb:1.523",
+                  "name": "Sagrada Família",
+                  "lat": 41.403835,
+                  "lon": 2.173618,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "Destinació 4",
+                  "name": "Sagrada Família",
+                  "lat": 41.4036,
+                  "lon": 2.1744,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T10:40:27+01:00",
+                "endTime": "2026-12-09T10:43:55+01:00",
+                "durationSeconds": 208,
+                "distanceMeters": 254.38,
+                "serviceDate": null,
+                "stopIds": [
+                  "tmb:1.523"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "}tu{FapgL]iHRqA@?HLIBGBIDGF@F@N?@DV?BFT?@D?DR@NDV",
+                "instructions": [
+                  "Continua per Correspondència L5 - L2 · 125 m",
+                  "Continua per Sortida per Mallorca - Marina · 36 m",
+                  "Continua per Ascensor - Mallorca - Marina · 0 m",
+                  "Gira a la dreta · 67 m",
+                  "Continua · 26 m"
+                ]
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · Renfe · GTFS Rodalies (subconjunt), 08/12/2026 · CC BY 4.0",
+            "fetchedAt": "2026-12-08T11:48:18.098Z",
+            "realtime": false
+          },
+          {
+            "id": "41ced89f7893075c3c20e950",
+            "from": {
+              "id": "rodalies:71705",
+              "name": "Castelldefels",
+              "lat": 41.2790474,
+              "lon": 1.97915126
+            },
+            "to": {
+              "id": "sagrada-familia",
+              "name": "Sagrada Família",
+              "lat": 41.4036,
+              "lon": 2.1744
+            },
+            "startTime": "2026-12-09T10:13:00+01:00",
+            "endTime": "2026-12-09T10:54:40+01:00",
+            "durationSeconds": 2500,
+            "walkSeconds": 534,
+            "transfers": 1,
+            "legs": [
+              {
+                "id": "rO0ABXdoABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFnJvZGFsaWVzOjUxNDJYMjU1MTRSMlMACjIwMjYtMTItMDkAAAAHAAAACgAOcm9kYWxpZXM6NzE3MDUADnJvZGFsaWVzOjcxODAxAAA=",
+                "mode": "RAIL",
+                "from": {
+                  "id": "rodalies:71705",
+                  "name": "Castelldefels",
+                  "lat": 41.2790474,
+                  "lon": 1.9791513,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:71801",
+                  "name": "Barcelona-Sants",
+                  "lat": 41.3798632,
+                  "lon": 2.1410169,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T10:13:00+01:00",
+                "endTime": "2026-12-09T10:34:00+01:00",
+                "durationSeconds": 1260,
+                "distanceMeters": 17631,
+                "routeName": "R2S",
+                "operator": "Renfe Cercanias",
+                "agencyId": "rodalies:1071VC",
+                "routeId": "rodalies:51T0007R2S",
+                "tripId": "rodalies:5142X25514R2S",
+                "serviceDate": "2026-12-09",
+                "stopIds": [
+                  "rodalies:71705",
+                  "rodalies:71706",
+                  "rodalies:71709",
+                  "rodalies:71801"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "_i}zFupaKuwCccEud@ohBwvL_eU",
+                "instructions": []
+              },
+              {
+                "id": "1:2026-12-09T10:34:00+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "rodalies:71801",
+                  "name": "Barcelona-Sants",
+                  "lat": 41.3798632,
+                  "lon": 2.1410169,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:1.518",
+                  "name": "Sants Estació",
+                  "lat": 41.379955,
+                  "lon": 2.140398,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T10:34:00+01:00",
+                "endTime": "2026-12-09T10:39:26+01:00",
+                "durationSeconds": 326,
+                "distanceMeters": 496.24,
+                "serviceDate": null,
+                "stopIds": [
+                  "rodalies:71801",
+                  "tmb:1.518"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "c_q{FidaL@@]^QLYVG@CIEEEAG?G@MDE@C@CI?CBKAOAGAGGs@E]EWIa@EQGKKNINCECB??aCdCfIvB",
+                "instructions": [
+                  "Comença per Plaça dels Països Catalans · 51 m",
+                  "Gira lleugerament a la dreta · 4 m",
+                  "Gira a la dreta · 29 m",
+                  "Continua per Carrer de Dolors Batlle i Sunyer · 17 m",
+                  "Gira a l’esquerra per Carrer de Viriat · 36 m",
+                  "Continua per Plaça dels Països Catalans · 53 m",
+                  "Gira a l’esquerra per Carrer de Numància · 18 m",
+                  "Gira a la dreta · 3 m",
+                  "Continua · 3 m",
+                  "Continua per Pl. Països Catalans / Numància / Ambulatori · 0 m",
+                  "Continua per Accés per Pl. Països Catalans / Numància / Ambulatori · 92 m",
+                  "Continua per Correspondència L3 - L5 · 189 m"
+                ]
+              },
+              {
+                "id": "rO0ABXdYABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAEHRtYjoxLjUuMTE5NTA5MDYACjIwMjYtMTItMDkAAAAKAAAADwAJdG1iOjEuNTE4AAl0bWI6MS41MjMAAA==",
+                "mode": "SUBWAY",
+                "from": {
+                  "id": "tmb:1.518",
+                  "name": "Sants Estació",
+                  "lat": 41.379955,
+                  "lon": 2.140398,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:1.523",
+                  "name": "Sagrada Família",
+                  "lat": 41.403835,
+                  "lon": 2.173618,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T10:43:15+01:00",
+                "endTime": "2026-12-09T10:51:12+01:00",
+                "durationSeconds": 477,
+                "distanceMeters": 3879,
+                "routeName": "L5",
+                "operator": "TMB",
+                "agencyId": "tmb:tmb",
+                "routeId": "tmb:1.5.1",
+                "tripId": "tmb:1.5.11950906",
+                "directionId": 0,
+                "serviceDate": "2026-12-09",
+                "stopIds": [
+                  "tmb:1.518",
+                  "tmb:1.519",
+                  "tmb:1.520",
+                  "tmb:1.521",
+                  "tmb:1.522",
+                  "tmb:1.523"
+                ],
+                "realtime": false,
+                "headsign": "Vall d'Hebron",
+                "platform": null,
+                "geometry": "u_q{Fm`aLsB}EQ]IQGIQUSSCCWQ[OOIcCy@QG[QGEKGSSOMGKmKqOsEyGi@w@aCcDQUW]qK{OoO}TcEeGgDaF}@oAsEwG_DoEi@w@o@eAWa@k@u@_@g@_@g@wAsB]i@_@s@]u@[y@Yy@U{@S}@Mo@EUoAcIKi@IWM_@GMKSIOoAgBo]yg@",
+                "instructions": []
+              },
+              {
+                "id": "3:2026-12-09T10:51:12+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "tmb:1.523",
+                  "name": "Sagrada Família",
+                  "lat": 41.403835,
+                  "lon": 2.173618,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "Destinació 4",
+                  "name": "Sagrada Família",
+                  "lat": 41.4036,
+                  "lon": 2.1744,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T10:51:12+01:00",
+                "endTime": "2026-12-09T10:54:40+01:00",
+                "durationSeconds": 208,
+                "distanceMeters": 254.38,
+                "serviceDate": null,
+                "stopIds": [
+                  "tmb:1.523"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "}tu{FapgL]iHRqA@?HLIBGBIDGF@F@N?@DV?BFT?@D?DR@NDV",
+                "instructions": [
+                  "Continua per Correspondència L5 - L2 · 125 m",
+                  "Continua per Sortida per Mallorca - Marina · 36 m",
+                  "Continua per Ascensor - Mallorca - Marina · 0 m",
+                  "Gira a la dreta · 67 m",
+                  "Continua · 26 m"
+                ]
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · Renfe · GTFS Rodalies (subconjunt), 08/12/2026 · CC BY 4.0",
+            "fetchedAt": "2026-12-08T11:48:18.098Z",
+            "realtime": false
+          },
+          {
+            "id": "c038037dbf128c74270b9c3a",
+            "from": {
+              "id": "rodalies:71705",
+              "name": "Castelldefels",
+              "lat": 41.2790474,
+              "lon": 1.97915126
+            },
+            "to": {
+              "id": "sagrada-familia",
+              "name": "Sagrada Família",
+              "lat": 41.4036,
+              "lon": 2.1744
+            },
+            "startTime": "2026-12-09T10:02:00+01:00",
+            "endTime": "2026-12-09T11:02:26+01:00",
+            "durationSeconds": 3626,
+            "walkSeconds": 1886,
+            "transfers": 0,
+            "legs": [
+              {
+                "id": "rO0ABXdoABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFnJvZGFsaWVzOjUxNDJYMjgyODBSMlMACjIwMjYtMTItMDkAAAAEAAAACgAOcm9kYWxpZXM6NzE3MDUADnJvZGFsaWVzOjcxODAyAAA=",
+                "mode": "RAIL",
+                "from": {
+                  "id": "rodalies:71705",
+                  "name": "Castelldefels",
+                  "lat": 41.2790474,
+                  "lon": 1.9791513,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:71802",
+                  "name": "Barcelona-Passeig de Gràcia",
+                  "lat": 41.3920862,
+                  "lon": 2.1653386,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T10:02:00+01:00",
+                "endTime": "2026-12-09T10:31:00+01:00",
+                "durationSeconds": 1740,
+                "distanceMeters": 20416,
+                "routeName": "R2S",
+                "operator": "Renfe Cercanias",
+                "agencyId": "rodalies:1071VC",
+                "routeId": "rodalies:51T0007R2S",
+                "tripId": "rodalies:5142X28280R2S",
+                "serviceDate": "2026-12-09",
+                "stopIds": [
+                  "rodalies:71705",
+                  "rodalies:71706",
+                  "rodalies:71709",
+                  "rodalies:71707",
+                  "rodalies:71708",
+                  "rodalies:71801",
+                  "rodalies:71802"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "_i}zFupaKuwCccEud@ohB_eCabK{tCaaD{zC{_DkkA_wC",
+                "instructions": []
+              },
+              {
+                "id": "1:2026-12-09T10:31:00+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "rodalies:71802",
+                  "name": "Barcelona-Passeig de Gràcia",
+                  "lat": 41.3920862,
+                  "lon": 2.1653386,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "Destinació 2",
+                  "name": "Sagrada Família",
+                  "lat": 41.4036,
+                  "lon": 2.1744,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T10:31:00+01:00",
+                "endTime": "2026-12-09T11:02:26+01:00",
+                "durationSeconds": 1886,
+                "distanceMeters": 1999.55,
+                "serviceDate": null,
+                "stopIds": [
+                  "rodalies:71802"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "oks{Fi|eL????FG?ABE?@EKILS\\GASIaBeCk@{@GJIJMNi@?GIEGCG?q@wBcDGFS?CBGIACGIAs@ACo@cAy@iAACg@?IJIMGGk@x@q@~@CDi@AYa@AAACW_@Yc@Yc@MOGJEFE@QUQYKQg@s@cAyACEg@BMOEE@y@CCwAuBQWKLQWCGEEGIACACMUHOS[m@{@u@iAKIE?QVCBAEAICM?ECIA@EFABABKNEDABEHIHCDEFCD@FCFo@z@CBe@BEImAeB]k@CB??EFGFAB]?CEEEEGAAAC?k@OMMS_@k@u@gAAAg@@AA?AGGEGCE?y@e@o@aAyACEe@@A@EECEEGAE@C@q@CEi@u@uAsBCBCCa@?e@n@BPGB?@D?DR@NDV",
+                "instructions": [
+                  "Comença · 5 m",
+                  "Gira a l’esquerra · 1 m",
+                  "Continua per escalator · 3 m",
+                  "Gira a la dreta · 1 m",
+                  "Gira a l’esquerra · 6 m",
+                  "Gira a l’esquerra per Passeig de Gràcia · 24 m",
+                  "Gira a la dreta per Carrer d'Aragó · 177 m",
+                  "Gira a la dreta per Carrer de Pau Claris · 15 m",
+                  "Gira a la dreta per Carrer d'Aragó · 136 m",
+                  "Gira a la dreta per Carrer de Roger de Llúria · 15 m",
+                  "Gira a la dreta per Carrer d'Aragó · 139 m",
+                  "Gira a la dreta per Carrer del Bruc · 14 m",
+                  "Gira a l’esquerra per Carrer del Bruc · 100 m",
+                  "Gira a la dreta per Carrer de València · 257 m",
+                  "Gira a la dreta per Carrer de Bailèn · 15 m",
+                  "Gira a la dreta per Carrer de València · 111 m",
+                  "Gira a l’esquerra per Passeig de Sant Joan · 63 m",
+                  "Gira a l’esquerra per Carrer de València · 95 m",
+                  "Gira lleugerament a l’esquerra per Carrer de Roger de Flor · 28 m",
+                  "Gira a la dreta per Carrer de Roger de Flor · 21 m",
+                  "Gira a l’esquerra per Avinguda Diagonal · 53 m",
+                  "Gira a la dreta per Carrer de Roger de Flor · 69 m",
+                  "Gira lleugerament a la dreta per Carrer de Mallorca · 60 m",
+                  "Continua per Carrer de Nàpols · 26 m",
+                  "Gira a l’esquerra · 14 m",
+                  "Gira a la dreta per Carrer de Mallorca · 17 m",
+                  "Gira a la dreta per Carrer de Nàpols · 34 m",
+                  "Gira a l’esquerra per Carrer de Nàpols · 47 m",
+                  "Continua per Carrer de Mallorca · 66 m",
+                  "Continua per Carrer de Mallorca · 290 m",
+                  "Gira a l’esquerra per Carrer de la Marina · 67 m",
+                  "Gira a l’esquerra · 4 m",
+                  "Continua · 26 m"
+                ]
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · Renfe · GTFS Rodalies (subconjunt), 08/12/2026 · CC BY 4.0",
+            "fetchedAt": "2026-12-08T11:48:18.098Z",
+            "realtime": false
+          },
+          {
+            "id": "fc63ee1fc742336f96dde137",
+            "from": {
+              "id": "rodalies:71705",
+              "name": "Castelldefels",
+              "lat": 41.2790474,
+              "lon": 1.97915126
+            },
+            "to": {
+              "id": "sagrada-familia",
+              "name": "Sagrada Família",
+              "lat": 41.4036,
+              "lon": 2.1744
+            },
+            "startTime": "2026-12-09T10:13:00+01:00",
+            "endTime": "2026-12-09T11:11:26+01:00",
+            "durationSeconds": 3506,
+            "walkSeconds": 1886,
+            "transfers": 0,
+            "legs": [
+              {
+                "id": "rO0ABXdoABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFnJvZGFsaWVzOjUxNDJYMjU1MTRSMlMACjIwMjYtMTItMDkAAAAHAAAACwAOcm9kYWxpZXM6NzE3MDUADnJvZGFsaWVzOjcxODAyAAA=",
+                "mode": "RAIL",
+                "from": {
+                  "id": "rodalies:71705",
+                  "name": "Castelldefels",
+                  "lat": 41.2790474,
+                  "lon": 1.9791513,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:71802",
+                  "name": "Barcelona-Passeig de Gràcia",
+                  "lat": 41.3920862,
+                  "lon": 2.1653386,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T10:13:00+01:00",
+                "endTime": "2026-12-09T10:40:00+01:00",
+                "durationSeconds": 1620,
+                "distanceMeters": 20073,
+                "routeName": "R2S",
+                "operator": "Renfe Cercanias",
+                "agencyId": "rodalies:1071VC",
+                "routeId": "rodalies:51T0007R2S",
+                "tripId": "rodalies:5142X25514R2S",
+                "serviceDate": "2026-12-09",
+                "stopIds": [
+                  "rodalies:71705",
+                  "rodalies:71706",
+                  "rodalies:71709",
+                  "rodalies:71801",
+                  "rodalies:71802"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "_i}zFupaKuwCccEud@ohBwvL_eUkkA_wC",
+                "instructions": []
+              },
+              {
+                "id": "1:2026-12-09T10:40:00+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "rodalies:71802",
+                  "name": "Barcelona-Passeig de Gràcia",
+                  "lat": 41.3920862,
+                  "lon": 2.1653386,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "Destinació 2",
+                  "name": "Sagrada Família",
+                  "lat": 41.4036,
+                  "lon": 2.1744,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T10:40:00+01:00",
+                "endTime": "2026-12-09T11:11:26+01:00",
+                "durationSeconds": 1886,
+                "distanceMeters": 1999.55,
+                "serviceDate": null,
+                "stopIds": [
+                  "rodalies:71802"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "oks{Fi|eL????FG?ABE?@EKILS\\GASIaBeCk@{@GJIJMNi@?GIEGCG?q@wBcDGFS?CBGIACGIAs@ACo@cAy@iAACg@?IJIMGGk@x@q@~@CDi@AYa@AAACW_@Yc@Yc@MOGJEFE@QUQYKQg@s@cAyACEg@BMOEE@y@CCwAuBQWKLQWCGEEGIACACMUHOS[m@{@u@iAKIE?QVCBAEAICM?ECIA@EFABABKNEDABEHIHCDEFCD@FCFo@z@CBe@BEImAeB]k@CB??EFGFAB]?CEEEEGAAAC?k@OMMS_@k@u@gAAAg@@AA?AGGEGCE?y@e@o@aAyACEe@@A@EECEEGAE@C@q@CEi@u@uAsBCBCCa@?e@n@BPGB?@D?DR@NDV",
+                "instructions": [
+                  "Comença · 5 m",
+                  "Gira a l’esquerra · 1 m",
+                  "Continua per escalator · 3 m",
+                  "Gira a la dreta · 1 m",
+                  "Gira a l’esquerra · 6 m",
+                  "Gira a l’esquerra per Passeig de Gràcia · 24 m",
+                  "Gira a la dreta per Carrer d'Aragó · 177 m",
+                  "Gira a la dreta per Carrer de Pau Claris · 15 m",
+                  "Gira a la dreta per Carrer d'Aragó · 136 m",
+                  "Gira a la dreta per Carrer de Roger de Llúria · 15 m",
+                  "Gira a la dreta per Carrer d'Aragó · 139 m",
+                  "Gira a la dreta per Carrer del Bruc · 14 m",
+                  "Gira a l’esquerra per Carrer del Bruc · 100 m",
+                  "Gira a la dreta per Carrer de València · 257 m",
+                  "Gira a la dreta per Carrer de Bailèn · 15 m",
+                  "Gira a la dreta per Carrer de València · 111 m",
+                  "Gira a l’esquerra per Passeig de Sant Joan · 63 m",
+                  "Gira a l’esquerra per Carrer de València · 95 m",
+                  "Gira lleugerament a l’esquerra per Carrer de Roger de Flor · 28 m",
+                  "Gira a la dreta per Carrer de Roger de Flor · 21 m",
+                  "Gira a l’esquerra per Avinguda Diagonal · 53 m",
+                  "Gira a la dreta per Carrer de Roger de Flor · 69 m",
+                  "Gira lleugerament a la dreta per Carrer de Mallorca · 60 m",
+                  "Continua per Carrer de Nàpols · 26 m",
+                  "Gira a l’esquerra · 14 m",
+                  "Gira a la dreta per Carrer de Mallorca · 17 m",
+                  "Gira a la dreta per Carrer de Nàpols · 34 m",
+                  "Gira a l’esquerra per Carrer de Nàpols · 47 m",
+                  "Continua per Carrer de Mallorca · 66 m",
+                  "Continua per Carrer de Mallorca · 290 m",
+                  "Gira a l’esquerra per Carrer de la Marina · 67 m",
+                  "Gira a l’esquerra · 4 m",
+                  "Continua · 26 m"
+                ]
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · Renfe · GTFS Rodalies (subconjunt), 08/12/2026 · CC BY 4.0",
+            "fetchedAt": "2026-12-08T11:48:18.098Z",
+            "realtime": false
+          },
+          {
+            "id": "cf7d1599e7d6412aa1c7dc71",
+            "from": {
+              "id": "rodalies:71705",
+              "name": "Castelldefels",
+              "lat": 41.2790474,
+              "lon": 1.97915126
+            },
+            "to": {
+              "id": "sagrada-familia",
+              "name": "Sagrada Família",
+              "lat": 41.4036,
+              "lon": 2.1744
+            },
+            "startTime": "2026-12-09T10:32:00+01:00",
+            "endTime": "2026-12-09T11:16:10+01:00",
+            "durationSeconds": 2650,
+            "walkSeconds": 534,
+            "transfers": 1,
+            "legs": [
+              {
+                "id": "rO0ABXdoABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFnJvZGFsaWVzOjUxNDJYMjgyODJSMlMACjIwMjYtMTItMDkAAAAEAAAACQAOcm9kYWxpZXM6NzE3MDUADnJvZGFsaWVzOjcxODAxAAA=",
+                "mode": "RAIL",
+                "from": {
+                  "id": "rodalies:71705",
+                  "name": "Castelldefels",
+                  "lat": 41.2790474,
+                  "lon": 1.9791513,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:71801",
+                  "name": "Barcelona-Sants",
+                  "lat": 41.3798632,
+                  "lon": 2.1410169,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T10:32:00+01:00",
+                "endTime": "2026-12-09T10:55:00+01:00",
+                "durationSeconds": 1380,
+                "distanceMeters": 17974,
+                "routeName": "R2S",
+                "operator": "Renfe Cercanias",
+                "agencyId": "rodalies:1071VC",
+                "routeId": "rodalies:51T0007R2S",
+                "tripId": "rodalies:5142X28282R2S",
+                "serviceDate": "2026-12-09",
+                "stopIds": [
+                  "rodalies:71705",
+                  "rodalies:71706",
+                  "rodalies:71709",
+                  "rodalies:71707",
+                  "rodalies:71708",
+                  "rodalies:71801"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "_i}zFupaKuwCccEud@ohB_eCabK{tCaaD{zC{_D",
+                "instructions": []
+              },
+              {
+                "id": "1:2026-12-09T10:55:00+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "rodalies:71801",
+                  "name": "Barcelona-Sants",
+                  "lat": 41.3798632,
+                  "lon": 2.1410169,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:1.518",
+                  "name": "Sants Estació",
+                  "lat": 41.379955,
+                  "lon": 2.140398,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T10:55:00+01:00",
+                "endTime": "2026-12-09T11:00:26+01:00",
+                "durationSeconds": 326,
+                "distanceMeters": 496.24,
+                "serviceDate": null,
+                "stopIds": [
+                  "rodalies:71801",
+                  "tmb:1.518"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "c_q{FidaL@@]^QLYVG@CIEEEAG?G@MDE@C@CI?CBKAOAGAGGs@E]EWIa@EQGKKNINCECB??aCdCfIvB",
+                "instructions": [
+                  "Comença per Plaça dels Països Catalans · 51 m",
+                  "Gira lleugerament a la dreta · 4 m",
+                  "Gira a la dreta · 29 m",
+                  "Continua per Carrer de Dolors Batlle i Sunyer · 17 m",
+                  "Gira a l’esquerra per Carrer de Viriat · 36 m",
+                  "Continua per Plaça dels Països Catalans · 53 m",
+                  "Gira a l’esquerra per Carrer de Numància · 18 m",
+                  "Gira a la dreta · 3 m",
+                  "Continua · 3 m",
+                  "Continua per Pl. Països Catalans / Numància / Ambulatori · 0 m",
+                  "Continua per Accés per Pl. Països Catalans / Numància / Ambulatori · 92 m",
+                  "Continua per Correspondència L3 - L5 · 189 m"
+                ]
+              },
+              {
+                "id": "rO0ABXdYABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAEHRtYjoxLjUuMTE5NTEwNDcACjIwMjYtMTItMDkAAAAKAAAADwAJdG1iOjEuNTE4AAl0bWI6MS41MjMAAA==",
+                "mode": "SUBWAY",
+                "from": {
+                  "id": "tmb:1.518",
+                  "name": "Sants Estació",
+                  "lat": 41.379955,
+                  "lon": 2.140398,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:1.523",
+                  "name": "Sagrada Família",
+                  "lat": 41.403835,
+                  "lon": 2.173618,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T11:04:45+01:00",
+                "endTime": "2026-12-09T11:12:42+01:00",
+                "durationSeconds": 477,
+                "distanceMeters": 3879,
+                "routeName": "L5",
+                "operator": "TMB",
+                "agencyId": "tmb:tmb",
+                "routeId": "tmb:1.5.1",
+                "tripId": "tmb:1.5.11951047",
+                "directionId": 0,
+                "serviceDate": "2026-12-09",
+                "stopIds": [
+                  "tmb:1.518",
+                  "tmb:1.519",
+                  "tmb:1.520",
+                  "tmb:1.521",
+                  "tmb:1.522",
+                  "tmb:1.523"
+                ],
+                "realtime": false,
+                "headsign": "Vall d'Hebron",
+                "platform": null,
+                "geometry": "u_q{Fm`aLsB}EQ]IQGIQUSSCCWQ[OOIcCy@QG[QGEKGSSOMGKmKqOsEyGi@w@aCcDQUW]qK{OoO}TcEeGgDaF}@oAsEwG_DoEi@w@o@eAWa@k@u@_@g@_@g@wAsB]i@_@s@]u@[y@Yy@U{@S}@Mo@EUoAcIKi@IWM_@GMKSIOoAgBo]yg@",
+                "instructions": []
+              },
+              {
+                "id": "3:2026-12-09T11:12:42+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "tmb:1.523",
+                  "name": "Sagrada Família",
+                  "lat": 41.403835,
+                  "lon": 2.173618,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "Destinació 4",
+                  "name": "Sagrada Família",
+                  "lat": 41.4036,
+                  "lon": 2.1744,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T11:12:42+01:00",
+                "endTime": "2026-12-09T11:16:10+01:00",
+                "durationSeconds": 208,
+                "distanceMeters": 254.38,
+                "serviceDate": null,
+                "stopIds": [
+                  "tmb:1.523"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "}tu{FapgL]iHRqA@?HLIBGBIDGF@F@N?@DV?BFT?@D?DR@NDV",
+                "instructions": [
+                  "Continua per Correspondència L5 - L2 · 125 m",
+                  "Continua per Sortida per Mallorca - Marina · 36 m",
+                  "Continua per Ascensor - Mallorca - Marina · 0 m",
+                  "Gira a la dreta · 67 m",
+                  "Continua · 26 m"
+                ]
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · Renfe · GTFS Rodalies (subconjunt), 08/12/2026 · CC BY 4.0",
+            "fetchedAt": "2026-12-08T11:48:18.098Z",
+            "realtime": false
+          },
+          {
+            "id": "931f9dad12c29eceec7778b7",
+            "from": {
+              "id": "rodalies:71705",
+              "name": "Castelldefels",
+              "lat": 41.2790474,
+              "lon": 1.97915126
+            },
+            "to": {
+              "id": "sagrada-familia",
+              "name": "Sagrada Família",
+              "lat": 41.4036,
+              "lon": 2.1744
+            },
+            "startTime": "2026-12-09T10:43:00+01:00",
+            "endTime": "2026-12-09T11:23:20+01:00",
+            "durationSeconds": 2420,
+            "walkSeconds": 534,
+            "transfers": 1,
+            "legs": [
+              {
+                "id": "rO0ABXdoABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFnJvZGFsaWVzOjUxNDJYMjU1MTZSMlMACjIwMjYtMTItMDkAAAAHAAAACgAOcm9kYWxpZXM6NzE3MDUADnJvZGFsaWVzOjcxODAxAAA=",
+                "mode": "RAIL",
+                "from": {
+                  "id": "rodalies:71705",
+                  "name": "Castelldefels",
+                  "lat": 41.2790474,
+                  "lon": 1.9791513,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:71801",
+                  "name": "Barcelona-Sants",
+                  "lat": 41.3798632,
+                  "lon": 2.1410169,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T10:43:00+01:00",
+                "endTime": "2026-12-09T11:04:00+01:00",
+                "durationSeconds": 1260,
+                "distanceMeters": 17631,
+                "routeName": "R2S",
+                "operator": "Renfe Cercanias",
+                "agencyId": "rodalies:1071VC",
+                "routeId": "rodalies:51T0007R2S",
+                "tripId": "rodalies:5142X25516R2S",
+                "serviceDate": "2026-12-09",
+                "stopIds": [
+                  "rodalies:71705",
+                  "rodalies:71706",
+                  "rodalies:71709",
+                  "rodalies:71801"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "_i}zFupaKuwCccEud@ohBwvL_eU",
+                "instructions": []
+              },
+              {
+                "id": "1:2026-12-09T11:04:00+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "rodalies:71801",
+                  "name": "Barcelona-Sants",
+                  "lat": 41.3798632,
+                  "lon": 2.1410169,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:1.518",
+                  "name": "Sants Estació",
+                  "lat": 41.379955,
+                  "lon": 2.140398,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T11:04:00+01:00",
+                "endTime": "2026-12-09T11:09:26+01:00",
+                "durationSeconds": 326,
+                "distanceMeters": 496.24,
+                "serviceDate": null,
+                "stopIds": [
+                  "rodalies:71801",
+                  "tmb:1.518"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "c_q{FidaL@@]^QLYVG@CIEEEAG?G@MDE@C@CI?CBKAOAGAGGs@E]EWIa@EQGKKNINCECB??aCdCfIvB",
+                "instructions": [
+                  "Comença per Plaça dels Països Catalans · 51 m",
+                  "Gira lleugerament a la dreta · 4 m",
+                  "Gira a la dreta · 29 m",
+                  "Continua per Carrer de Dolors Batlle i Sunyer · 17 m",
+                  "Gira a l’esquerra per Carrer de Viriat · 36 m",
+                  "Continua per Plaça dels Països Catalans · 53 m",
+                  "Gira a l’esquerra per Carrer de Numància · 18 m",
+                  "Gira a la dreta · 3 m",
+                  "Continua · 3 m",
+                  "Continua per Pl. Països Catalans / Numància / Ambulatori · 0 m",
+                  "Continua per Accés per Pl. Països Catalans / Numància / Ambulatori · 92 m",
+                  "Continua per Correspondència L3 - L5 · 189 m"
+                ]
+              },
+              {
+                "id": "rO0ABXdYABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAEHRtYjoxLjUuMTE5NTEwOTUACjIwMjYtMTItMDkAAAAKAAAADwAJdG1iOjEuNTE4AAl0bWI6MS41MjMAAA==",
+                "mode": "SUBWAY",
+                "from": {
+                  "id": "tmb:1.518",
+                  "name": "Sants Estació",
+                  "lat": 41.379955,
+                  "lon": 2.140398,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:1.523",
+                  "name": "Sagrada Família",
+                  "lat": 41.403835,
+                  "lon": 2.173618,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T11:11:55+01:00",
+                "endTime": "2026-12-09T11:19:52+01:00",
+                "durationSeconds": 477,
+                "distanceMeters": 3879,
+                "routeName": "L5",
+                "operator": "TMB",
+                "agencyId": "tmb:tmb",
+                "routeId": "tmb:1.5.1",
+                "tripId": "tmb:1.5.11951095",
+                "directionId": 0,
+                "serviceDate": "2026-12-09",
+                "stopIds": [
+                  "tmb:1.518",
+                  "tmb:1.519",
+                  "tmb:1.520",
+                  "tmb:1.521",
+                  "tmb:1.522",
+                  "tmb:1.523"
+                ],
+                "realtime": false,
+                "headsign": "Vall d'Hebron",
+                "platform": null,
+                "geometry": "u_q{Fm`aLsB}EQ]IQGIQUSSCCWQ[OOIcCy@QG[QGEKGSSOMGKmKqOsEyGi@w@aCcDQUW]qK{OoO}TcEeGgDaF}@oAsEwG_DoEi@w@o@eAWa@k@u@_@g@_@g@wAsB]i@_@s@]u@[y@Yy@U{@S}@Mo@EUoAcIKi@IWM_@GMKSIOoAgBo]yg@",
+                "instructions": []
+              },
+              {
+                "id": "3:2026-12-09T11:19:52+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "tmb:1.523",
+                  "name": "Sagrada Família",
+                  "lat": 41.403835,
+                  "lon": 2.173618,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "Destinació 4",
+                  "name": "Sagrada Família",
+                  "lat": 41.4036,
+                  "lon": 2.1744,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-09T11:19:52+01:00",
+                "endTime": "2026-12-09T11:23:20+01:00",
+                "durationSeconds": 208,
+                "distanceMeters": 254.38,
+                "serviceDate": null,
+                "stopIds": [
+                  "tmb:1.523"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "}tu{FapgL]iHRqA@?HLIBGBIDGF@F@N?@DV?BFT?@D?DR@NDV",
+                "instructions": [
+                  "Continua per Correspondència L5 - L2 · 125 m",
+                  "Continua per Sortida per Mallorca - Marina · 36 m",
+                  "Continua per Ascensor - Mallorca - Marina · 0 m",
+                  "Gira a la dreta · 67 m",
+                  "Continua · 26 m"
+                ]
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · Renfe · GTFS Rodalies (subconjunt), 08/12/2026 · CC BY 4.0",
+            "fetchedAt": "2026-12-08T11:48:18.098Z",
+            "realtime": false
+          }
+        ],
+        "fetchedAt": "2026-12-08T11:48:18.098Z",
+        "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · Renfe · GTFS Rodalies (subconjunt), 08/12/2026 · CC BY 4.0",
+        "message": "Actualitzacions FGC consultades: 2026-12-08T11:47:02.000Z. Només els trams amb una estimació retornada pel motor s’indiquen en temps real."
+      }
+    }
+  ]
+}

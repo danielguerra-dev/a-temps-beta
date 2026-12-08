@@ -1,0 +1,113 @@
+{
+  "feedId": "ambbus",
+  "source": "https://nap.transportes.gob.es/ConjuntoDato/Detail/1295",
+  "publishedAt": "2026-12-02",
+  "sha256": "0bcec3d4cb8d18db28ddfa899e164c3e870b4e5556449553b91318c2c5a901f7",
+  "agencies": [
+    {
+      "agency_id": "34",
+      "agency_name": "Soler i Sauret",
+      "agency_url": "http://www.ambmobilitat.cat",
+      "agency_timezone": "Europe/Madrid",
+      "agency_lang": "ca",
+      "agency_phone": "936325133"
+    },
+    {
+      "agency_id": "37",
+      "agency_name": "DIREXIS TGO",
+      "agency_url": "http://www.ambmobilitat.cat",
+      "agency_timezone": "Europe/Madrid",
+      "agency_lang": "ca",
+      "agency_phone": "937780088"
+    },
+    {
+      "agency_id": "44",
+      "agency_name": "DIREXIS TUSGSAL",
+      "agency_url": "http://www.ambmobilitat.cat",
+      "agency_timezone": "Europe/Madrid",
+      "agency_lang": "ca",
+      "agency_phone": "900909061"
+    },
+    {
+      "agency_id": "56",
+      "agency_name": "Avanza",
+      "agency_url": "http://www.ambmobilitat.cat",
+      "agency_timezone": "Europe/Madrid",
+      "agency_lang": "ca",
+      "agency_phone": ""
+    },
+    {
+      "agency_id": "62",
+      "agency_name": "Monbus i Julià",
+      "agency_url": "http://www.ambmobilitat.cat",
+      "agency_timezone": "Europe/Madrid",
+      "agency_lang": "ca",
+      "agency_phone": ""
+    },
+    {
+      "agency_id": "69",
+      "agency_name": "Moventis",
+      "agency_url": "http://www.ambmobilitat.cat",
+      "agency_timezone": "Europe/Madrid",
+      "agency_lang": "ca",
+      "agency_phone": ""
+    },
+    {
+      "agency_id": "71",
+      "agency_name": "Monbus (Papiol)",
+      "agency_url": "http://www.ambmobilitat.cat",
+      "agency_timezone": "Europe/Madrid",
+      "agency_lang": "ca",
+      "agency_phone": ""
+    },
+    {
+      "agency_id": "72",
+      "agency_name": "Monbus (Aerobús)",
+      "agency_url": "http://www.ambmobilitat.cat",
+      "agency_timezone": "Europe/Madrid",
+      "agency_lang": "ca",
+      "agency_phone": ""
+    },
+    {
+      "agency_id": "73",
+      "agency_name": "Monbus (Horta)",
+      "agency_url": "http://www.ambmobilitat.cat",
+      "agency_timezone": "Europe/Madrid",
+      "agency_lang": "ca",
+      "agency_phone": ""
+    },
+    {
+      "agency_id": "74",
+      "agency_name": "Moventis (Port)",
+      "agency_url": "http://www.ambmobilitat.cat",
+      "agency_timezone": "Europe/Madrid",
+      "agency_lang": "ca",
+      "agency_phone": ""
+    },
+    {
+      "agency_id": "79",
+      "agency_name": "Moventis (Cerdanyola)",
+      "agency_url": "http://www.ambmobilitat.cat",
+      "agency_timezone": "Europe/Madrid",
+      "agency_lang": "ca",
+      "agency_phone": ""
+    }
+  ],
+  "routes": 140,
+  "routeTypes": {
+    "3": 140
+  },
+  "trips": 32401,
+  "activeTripsOn20261208": 6344,
+  "stops": 4972,
+  "calendar": {
+    "rows": 446,
+    "from": "20210714",
+    "to": "20281231"
+  },
+  "exceptions": {
+    "rows": 10966,
+    "from": "20250101",
+    "to": "20270912"
+  }
+}

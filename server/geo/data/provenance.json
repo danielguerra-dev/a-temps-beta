@@ -1,0 +1,155 @@
+{
+  "retrievedAt": "2026-12-06T20:02:50.339Z",
+  "source": "https://geoserveis.icgc.cat/vector01/rest/services/divisions_administratives_wfs/MapServer/3/query?where=CODIMUNI+LIKE+%2708015%25%27+OR+CODIMUNI+LIKE+%2708904%25%27+OR+CODIMUNI+LIKE+%2708252%25%27+OR+CODIMUNI+LIKE+%2708019%25%27+OR+CODIMUNI+LIKE+%2708020%25%27+OR+CODIMUNI+LIKE+%2708054%25%27+OR+CODIMUNI+LIKE+%2708056%25%27+OR+CODIMUNI+LIKE+%2708266%25%27+OR+CODIMUNI+LIKE+%2708068%25%27+OR+CODIMUNI+LIKE+%2708072%25%27+OR+CODIMUNI+LIKE+%2708073%25%27+OR+CODIMUNI+LIKE+%2708158%25%27+OR+CODIMUNI+LIKE+%2708169%25%27+OR+CODIMUNI+LIKE+%2708077%25%27+OR+CODIMUNI+LIKE+%2708089%25%27+OR+CODIMUNI+LIKE+%2708101%25%27+OR+CODIMUNI+LIKE+%2708905%25%27+OR+CODIMUNI+LIKE+%2708123%25%27+OR+CODIMUNI+LIKE+%2708125%25%27+OR+CODIMUNI+LIKE+%2708126%25%27+OR+CODIMUNI+LIKE+%2708157%25%27+OR+CODIMUNI+LIKE+%2708180%25%27+OR+CODIMUNI+LIKE+%2708194%25%27+OR+CODIMUNI+LIKE+%2708196%25%27+OR+CODIMUNI+LIKE+%2708200%25%27+OR+CODIMUNI+LIKE+%2708204%25%27+OR+CODIMUNI+LIKE+%2708205%25%27+OR+CODIMUNI+LIKE+%2708211%25%27+OR+CODIMUNI+LIKE+%2708217%25%27+OR+CODIMUNI+LIKE+%2708221%25%27+OR+CODIMUNI+LIKE+%2708263%25%27+OR+CODIMUNI+LIKE+%2708244%25%27+OR+CODIMUNI+LIKE+%2708245%25%27+OR+CODIMUNI+LIKE+%2708282%25%27+OR+CODIMUNI+LIKE+%2708289%25%27+OR+CODIMUNI+LIKE+%2708301%25%27&outFields=CODIMUNI%2CNOMMUNI&outSR=4326&f=geojson&returnGeometry=true",
+  "documentation": "https://www.icgc.cat/en/Geoinformation-and-Maps/Online-services-Geoservices/WMS-and-WFS-Administrative-Boundaries/WMS-and-WFS-Administrative-divisions",
+  "publishedDataDate": "2026-01-20",
+  "scale": "1:50000",
+  "attribution": "Divisions administratives de Catalunya de l’Institut Cartogràfic i Geològic de Catalunya (ICGC), CC BY 4.0. Selecció dels 36 municipis de l’AMB.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "municipalities": [
+    {
+      "CODIMUNI": "080155",
+      "NOMMUNI": "Badalona"
+    },
+    {
+      "CODIMUNI": "089045",
+      "NOMMUNI": "Badia del Vallès"
+    },
+    {
+      "CODIMUNI": "082520",
+      "NOMMUNI": "Barberà del Vallès"
+    },
+    {
+      "CODIMUNI": "080193",
+      "NOMMUNI": "Barcelona"
+    },
+    {
+      "CODIMUNI": "080207",
+      "NOMMUNI": "Begues"
+    },
+    {
+      "CODIMUNI": "080543",
+      "NOMMUNI": "Castellbisbal"
+    },
+    {
+      "CODIMUNI": "080569",
+      "NOMMUNI": "Castelldefels"
+    },
+    {
+      "CODIMUNI": "082665",
+      "NOMMUNI": "Cerdanyola del Vallès"
+    },
+    {
+      "CODIMUNI": "080689",
+      "NOMMUNI": "Cervelló"
+    },
+    {
+      "CODIMUNI": "080728",
+      "NOMMUNI": "Corbera de Llobregat"
+    },
+    {
+      "CODIMUNI": "080734",
+      "NOMMUNI": "Cornellà de Llobregat"
+    },
+    {
+      "CODIMUNI": "081580",
+      "NOMMUNI": "el Papiol"
+    },
+    {
+      "CODIMUNI": "081691",
+      "NOMMUNI": "el Prat de Llobregat"
+    },
+    {
+      "CODIMUNI": "080771",
+      "NOMMUNI": "Esplugues de Llobregat"
+    },
+    {
+      "CODIMUNI": "080898",
+      "NOMMUNI": "Gavà"
+    },
+    {
+      "CODIMUNI": "081017",
+      "NOMMUNI": "l'Hospitalet de Llobregat"
+    },
+    {
+      "CODIMUNI": "089058",
+      "NOMMUNI": "la Palma de Cervelló"
+    },
+    {
+      "CODIMUNI": "081234",
+      "NOMMUNI": "Molins de Rei"
+    },
+    {
+      "CODIMUNI": "081252",
+      "NOMMUNI": "Montcada i Reixac"
+    },
+    {
+      "CODIMUNI": "081265",
+      "NOMMUNI": "Montgat"
+    },
+    {
+      "CODIMUNI": "081574",
+      "NOMMUNI": "Pallejà"
+    },
+    {
+      "CODIMUNI": "081803",
+      "NOMMUNI": "Ripollet"
+    },
+    {
+      "CODIMUNI": "081944",
+      "NOMMUNI": "Sant Adrià de Besòs"
+    },
+    {
+      "CODIMUNI": "081960",
+      "NOMMUNI": "Sant Andreu de la Barca"
+    },
+    {
+      "CODIMUNI": "082009",
+      "NOMMUNI": "Sant Boi de Llobregat"
+    },
+    {
+      "CODIMUNI": "082042",
+      "NOMMUNI": "Sant Climent de Llobregat"
+    },
+    {
+      "CODIMUNI": "082055",
+      "NOMMUNI": "Sant Cugat del Vallès"
+    },
+    {
+      "CODIMUNI": "082114",
+      "NOMMUNI": "Sant Feliu de Llobregat"
+    },
+    {
+      "CODIMUNI": "082172",
+      "NOMMUNI": "Sant Joan Despí"
+    },
+    {
+      "CODIMUNI": "082212",
+      "NOMMUNI": "Sant Just Desvern"
+    },
+    {
+      "CODIMUNI": "082634",
+      "NOMMUNI": "Sant Vicenç dels Horts"
+    },
+    {
+      "CODIMUNI": "082444",
+      "NOMMUNI": "Santa Coloma de Cervelló"
+    },
+    {
+      "CODIMUNI": "082457",
+      "NOMMUNI": "Santa Coloma de Gramenet"
+    },
+    {
+      "CODIMUNI": "082824",
+      "NOMMUNI": "Tiana"
+    },
+    {
+      "CODIMUNI": "082896",
+      "NOMMUNI": "Torrelles de Llobregat"
+    },
+    {
+      "CODIMUNI": "083015",
+      "NOMMUNI": "Viladecans"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "observedAt": "2026-12-08T11:47:44.327Z",
+  "cases": [
+    {
+      "request": {
+        "from": {
+          "id": "rodalies:72301",
+          "name": "Sant Feliu de Llobregat",
+          "lat": 41.3830018,
+          "lon": 2.0479197
+        },
+        "to": {
+          "id": "rodalies:71801",
+          "name": "Barcelona-Sants",
+          "lat": 41.3798632,
+          "lon": 2.14101688
+        },
+        "dateTime": "2026-12-09T10:00:00+01:00"
+      },
+      "status": 503,
+      "result": {
+        "error": {
+          "code": "PLANNER_UNAVAILABLE",
+          "message": "No s’ha pogut connectar amb el planificador. No s’han generat rutes alternatives."
+        }
+      }
+    },
+    {
+      "request": {
+        "from": {
+          "id": "rodalies:71705",
+          "name": "Castelldefels",
+          "lat": 41.2790474,
+          "lon": 1.97915126
+        },
+        "to": {
+          "id": "rodalies:71801",
+          "name": "Barcelona-Sants",
+          "lat": 41.3798632,
+          "lon": 2.14101688
+        },
+        "dateTime": "2026-12-09T10:00:00+01:00"
+      },
+      "status": 503,
+      "result": {
+        "error": {
+          "code": "PLANNER_UNAVAILABLE",
+          "message": "No s’ha pogut connectar amb el planificador. No s’han generat rutes alternatives."
+        }
+      }
+    },
+    {
+      "request": {
+        "from": {
+          "id": "rodalies:79404",
+          "name": "Badalona",
+          "lat": 41.4458838,
+          "lon": 2.24892096
+        },
+        "to": {
+          "id": "rodalies:71801",
+          "name": "Barcelona-Sants",
+          "lat": 41.3798632,
+          "lon": 2.14101688
+        },
+        "dateTime": "2026-12-09T10:00:00+01:00"
+      },
+      "status": 503,
+      "result": {
+        "error": {
+          "code": "PLANNER_UNAVAILABLE",
+          "message": "No s’ha pogut connectar amb el planificador. No s’han generat rutes alternatives."
+        }
+      }
+    },
+    {
+      "request": {
+        "from": {
+          "id": "rodalies:71705",
+          "name": "Castelldefels",
+          "lat": 41.2790474,
+          "lon": 1.97915126
+        },
+        "to": {
+          "id": "sagrada-familia",
+          "name": "Sagrada Família",
+          "lat": 41.4036,
+          "lon": 2.1744
+        },
+        "dateTime": "2026-12-09T10:00:00+01:00"
+      },
+      "status": 503,
+      "result": {
+        "error": {
+          "code": "PLANNER_UNAVAILABLE",
+          "message": "No s’ha pogut connectar amb el planificador. No s’han generat rutes alternatives."
+        }
+      }
+    }
+  ]
+}

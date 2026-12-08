@@ -1,0 +1,1724 @@
+{
+  "observedAt": "2026-12-08T11:48:49.085Z",
+  "cases": [
+    {
+      "name": "Corredor AMB L96",
+      "request": {
+        "from": {
+          "id": "ambbus:110506",
+          "name": "Av. Eucaliptus - Av. Bellamar",
+          "lat": 41.26802611,
+          "lon": 1.95230972
+        },
+        "to": {
+          "id": "ambbus:100774",
+          "name": "Av. Maria Girona - Hospital",
+          "lat": 41.34702255,
+          "lon": 2.04691556
+        },
+        "dateTime": "2026-12-08T10:00:00+01:00"
+      },
+      "status": 200,
+      "result": {
+        "itineraries": [
+          {
+            "id": "d6932e0d80861eb3edc737b6",
+            "from": {
+              "id": "ambbus:110506",
+              "name": "Av. Eucaliptus - Av. Bellamar",
+              "lat": 41.26802611,
+              "lon": 1.95230972
+            },
+            "to": {
+              "id": "ambbus:100774",
+              "name": "Av. Maria Girona - Hospital",
+              "lat": 41.34702255,
+              "lon": 2.04691556
+            },
+            "startTime": "2026-12-08T10:28:32+01:00",
+            "endTime": "2026-12-08T11:05:21+01:00",
+            "durationSeconds": 2209,
+            "walkSeconds": 92,
+            "transfers": 1,
+            "legs": [
+              {
+                "id": "0:2026-12-08T10:28:32+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "Origen 1",
+                  "name": "Av. Eucaliptus - Av. Bellamar",
+                  "lat": 41.2680261,
+                  "lon": 1.9523097,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "ambbus:100516",
+                  "name": "Av. dels Eucaliptus - Av. Bellamar",
+                  "lat": 41.2683881,
+                  "lon": 1.9523813,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T10:28:32+01:00",
+                "endTime": "2026-12-08T10:29:02+01:00",
+                "durationSeconds": 30,
+                "distanceMeters": 38.96,
+                "serviceDate": null,
+                "stopIds": [
+                  "ambbus:100516"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "geometry": "cd{zFgi|JC?SCIAMEICICCN",
+                "instructions": [
+                  "Comença per Avinguda dels Eucaliptus · 39 m"
+                ]
+              },
+              {
+                "id": "rO0ABXdkABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFGFtYmJ1czoyMTAuMTkuMi4yLjE0AAoyMDI2LTEyLTA4AAAAAwAAABkADWFtYmJ1czoxMDA1MTYADWFtYmJ1czoxMDQ3NTYAAA==",
+                "mode": "BUS",
+                "from": {
+                  "id": "ambbus:100516",
+                  "name": "Av. dels Eucaliptus - Av. Bellamar",
+                  "lat": 41.2683881,
+                  "lon": 1.9523813,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "ambbus:104756",
+                  "name": "Mas Blau",
+                  "lat": 41.3137936,
+                  "lon": 2.0688297,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T10:29:02+01:00",
+                "endTime": "2026-12-08T10:49:57+01:00",
+                "durationSeconds": 1255,
+                "distanceMeters": 14015,
+                "routeName": "L94",
+                "operator": "Avanza",
+                "agencyId": "ambbus:56",
+                "routeId": "ambbus:210",
+                "tripId": "ambbus:210.19.2.2.14",
+                "directionId": 1,
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "ambbus:100516",
+                  "ambbus:107001",
+                  "ambbus:103289",
+                  "ambbus:103299",
+                  "ambbus:105218",
+                  "ambbus:101480",
+                  "ambbus:105557",
+                  "ambbus:105217",
+                  "ambbus:110075",
+                  "ambbus:110076",
+                  "ambbus:109561",
+                  "ambbus:109563",
+                  "ambbus:109580",
+                  "ambbus:109564",
+                  "ambbus:109565",
+                  "ambbus:109566",
+                  "ambbus:109567",
+                  "ambbus:100523",
+                  "ambbus:100199",
+                  "ambbus:100520",
+                  "ambbus:109360",
+                  "ambbus:107137",
+                  "ambbus:104756"
+                ],
+                "realtime": false,
+                "headsign": "Barcelona",
+                "platform": null,
+                "geometry": "qf{zFsi|JC@BGn@RbAFjCIl@Rh@d@`A~@d@Rl@DVAXGrB_AKsKBGCEOwRI[c@o@Oo@AmCAE??AGKiKM{T?G???GIeG@wPEc@F_@EkBUqCAAAI@?Y}ASkCAsBBaB~A}MDiF?[?RB]DsHiE?IQ?P_EAOUCkOEE??BEBoIRa@Sc@?oACCBECaXVk@Uq@?y@CMB@BqWT_ASw@AmEAQ@FDuRVQ@i@WYUB{CaHAsIAC??@EDuF?ACID?BoCEa@FkJCMD@?wGBsMMeGIsBAA@Cc@yKS}Ea@qLACEI@@eAkV?ECEIyBFg@Oc@g@mLAGAE_C{f@?CAI@?_AmT?CCI@@]iJ?_BEE??DGAoBFYKUSJkAFYKOc@EmB?GAI@?SqAUwCy@gOq@{GqAkIgBeHiCuHuCeG_DeFmDgE}C{CyCaCgEiCoEkBoC}@}Ck@_Ea@sEQmGD_CJkE`@sEr@ea@hIaDd@cBJ}CDqDU}B_@cCo@sAe@eBw@yBsA_BmA{BuBmB_CkAkByC}GkBkFiB{EgB_E}AuCwCoE{CsD}ByBiWoT_O}KmBaBkAyAgByACE",
+                "instructions": []
+              },
+              {
+                "id": "rO0ABXdkABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFGFtYmJ1czoxOTkuMzQuMi4xLjEwAAoyMDI2LTEyLTA4AAAACgAAABEADWFtYmJ1czoxMDQ3NTYADWFtYmJ1czoxMDA3NzMAAA==",
+                "mode": "BUS",
+                "from": {
+                  "id": "ambbus:104756",
+                  "name": "Mas Blau",
+                  "lat": 41.3137936,
+                  "lon": 2.0688297,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "ambbus:100773",
+                  "name": "Av. Maria Girona - Sta. Creu de Calafell",
+                  "lat": 41.3475545,
+                  "lon": 2.0464821,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T10:52:16+01:00",
+                "endTime": "2026-12-08T11:04:19+01:00",
+                "durationSeconds": 723,
+                "distanceMeters": 7320,
+                "routeName": "L77",
+                "operator": "Monbus i Julià",
+                "agencyId": "ambbus:62",
+                "routeId": "ambbus:199",
+                "tripId": "ambbus:199.34.2.1.10",
+                "directionId": 1,
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "ambbus:104756",
+                  "ambbus:101749",
+                  "ambbus:106069",
+                  "ambbus:106067",
+                  "ambbus:107964",
+                  "ambbus:106872",
+                  "ambbus:106953",
+                  "ambbus:100773"
+                ],
+                "realtime": false,
+                "headsign": "St. Feliu L.",
+                "platform": null,
+                "geometry": "gbd{FaasKEIADmCqBo@OeD{BsCiB_D}BaD_CyCqBaD}BeE_DcCiB_D_CoCsB{C{BwEmD_EaD_CeBqCsBeBsAkCeCsBwBcAmAgBeCo@kA_@}@i@aBi@gD]_B]cAe@oAA[F[TMV?LPtAzElChKRnA@l@KjDMt@Yz@a@f@sA|@eDa@[PM^?d@Th@Bf@e@pHY~E_A`N_@`FQ~BQ|@K@JDBh@mAfQs@pKEzA?vL?`GInDOrC_@|C_A~EmAzFe@fDc@`Ec@lGg@dHUtCo@t@Sr@Jx@Jn@Gl@M@JDShDQN[@gBSqAC{AHiBb@sAt@oBzAY^aC`FIE??DHc@`Ae@f@G`AWp@oCvDIEBJUZoG{@c@u@k@\\k@?qBYAAGGAFsDc@w@@mG_AEGEI?LsEm@IWO_@SCc@VQn@gArA_@r@MGFD",
+                "instructions": []
+              },
+              {
+                "id": "3:2026-12-08T11:04:19+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "ambbus:100773",
+                  "name": "Av. Maria Girona - Sta. Creu de Calafell",
+                  "lat": 41.3475545,
+                  "lon": 2.0464821,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "Destinació 4",
+                  "name": "Av. Maria Girona - Hospital",
+                  "lat": 41.3470226,
+                  "lon": 2.0469156,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T11:04:19+01:00",
+                "endTime": "2026-12-08T11:05:21+01:00",
+                "durationSeconds": 62,
+                "distanceMeters": 73.15,
+                "serviceDate": null,
+                "stopIds": [
+                  "ambbus:100773"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "euj{FounKBBHQBGBGFDBGFIJIn@c@BA",
+                "instructions": [
+                  "Comença per Avinguda de Maria Girona · 73 m"
+                ]
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · AMB Informació · NAP, 02/12/2026",
+            "fetchedAt": "2026-12-08T11:48:48.808Z",
+            "realtime": false
+          },
+          {
+            "id": "5404c3eefe9c6c49a72b3738",
+            "from": {
+              "id": "ambbus:110506",
+              "name": "Av. Eucaliptus - Av. Bellamar",
+              "lat": 41.26802611,
+              "lon": 1.95230972
+            },
+            "to": {
+              "id": "ambbus:100774",
+              "name": "Av. Maria Girona - Hospital",
+              "lat": 41.34702255,
+              "lon": 2.04691556
+            },
+            "startTime": "2026-12-08T10:05:00+01:00",
+            "endTime": "2026-12-08T11:06:00+01:00",
+            "durationSeconds": 3660,
+            "walkSeconds": 0,
+            "transfers": 0,
+            "legs": [
+              {
+                "id": "rO0ABXdjABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAE2FtYmJ1czoyMTIuMzkuMS4xLjkACjIwMjYtMTItMDgAAAAAAAAAMAANYW1iYnVzOjExMDUwNgANYW1iYnVzOjEwMDc3NAAA",
+                "mode": "BUS",
+                "from": {
+                  "id": "ambbus:110506",
+                  "name": "Av. Eucaliptus - Av. Bellamar",
+                  "lat": 41.2680261,
+                  "lon": 1.9523097,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "ambbus:100774",
+                  "name": "Av. Maria Girona - Hospital",
+                  "lat": 41.3470226,
+                  "lon": 2.0469156,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T10:05:00+01:00",
+                "endTime": "2026-12-08T11:06:00+01:00",
+                "durationSeconds": 3660,
+                "distanceMeters": 18032,
+                "routeName": "L96",
+                "operator": "Avanza",
+                "agencyId": "ambbus:56",
+                "routeId": "ambbus:212",
+                "tripId": "ambbus:212.39.1.1.9",
+                "directionId": 0,
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "ambbus:110506",
+                  "ambbus:107001",
+                  "ambbus:103289",
+                  "ambbus:103299",
+                  "ambbus:105218",
+                  "ambbus:101480",
+                  "ambbus:105557",
+                  "ambbus:105217",
+                  "ambbus:105211",
+                  "ambbus:108779",
+                  "ambbus:100425",
+                  "ambbus:100420",
+                  "ambbus:107090",
+                  "ambbus:105703",
+                  "ambbus:105704",
+                  "ambbus:107128",
+                  "ambbus:106770",
+                  "ambbus:107483",
+                  "ambbus:107484",
+                  "ambbus:106972",
+                  "ambbus:109291",
+                  "ambbus:101767",
+                  "ambbus:101658",
+                  "ambbus:104747",
+                  "ambbus:101656",
+                  "ambbus:100567",
+                  "ambbus:100565",
+                  "ambbus:108665",
+                  "ambbus:100574",
+                  "ambbus:101676",
+                  "ambbus:101675",
+                  "ambbus:110037",
+                  "ambbus:101661",
+                  "ambbus:112201",
+                  "ambbus:101660",
+                  "ambbus:101670",
+                  "ambbus:112216",
+                  "ambbus:101910",
+                  "ambbus:107130",
+                  "ambbus:106405",
+                  "ambbus:103606",
+                  "ambbus:106892",
+                  "ambbus:102286",
+                  "ambbus:102734",
+                  "ambbus:105180",
+                  "ambbus:105181",
+                  "ambbus:105156",
+                  "ambbus:107965",
+                  "ambbus:100774"
+                ],
+                "realtime": false,
+                "headsign": "Sant Boi",
+                "platform": null,
+                "geometry": "cd{zF}h|JH?zCI^Bb@V|AzA\\P`@Hh@At@Q|Au@KsKBGCEOwRI[c@o@Oo@AmCAE??AGKiKM{T?G???GIeG@wPEc@F_@EkBUqCAAAI@?Y}ASkCAsB@cBbBuMHiFAACKD@BsIiE?IQAHyD@USEmOAA??BC@kITo@Y_@]XkH?{@Jo@PqEvB}DzAK@??CBWT[KKf@T^`AdGvAfJn@rIIRqACk@Bm@JEI??AJgBb@wBz@a@BWd@}CbBa@Xm@z@OA{B}B[ASIe@e@ACECeIuIACEGABkCsCkDtGGEDHe@bAq@`@kC`@o@KqB{BU]EIR\\aAeAB]X{@_I{KAE??ECeFgH{EOAW?R[AQ}@c@Wu@HUf@?hAoCnDo@jBuAw@c@w@Kk@CI??@IAs@Vm@V[fAYkAoDkBeDqCiBAC??CC}BuAEOBKjB_C?GDBbBwBPGL]fB{BAEB@Z_@L?LO?MbAmArBgCNAREJ]Ka@YIuEaHGEGGD?Yc@YkA{@a@_LoP?IGCiEuGmEwGsE{GcD}EsDwFgCuEOq@k@_@iEaGiD}EgAiA_@w@s@KaC_CAECI?B_KaKCEEG?BwC_DUIaJiJCGEG@DwMyM_@SmGqGg@{@e@SyAwAAEEI?DeOgOCECI?DqQqQCCEIDFmFmFUc@cCeCCEEIBHgAeAm@q@Kk@i@GaCoCqAmBgCyDCGEG@BgDaFGy@UQa@Bw@mAACCEEAsIiMCEEI?D[k@LsAMoAw@k@yALcG_JACCIAFc@q@GuA_@Mg@C}IuMAEEIADwGwJo@kAA?EGCF[g@BcAg@e@k@@uHcLu@eACGAI@DuIiMACEI?D[c@?qAs@U[b@It@m@bAq@jADH??i@~@qCfEaA~AIE??FHoAdCg@FSXwKeGCEI?aCyAaH_@}AwC?EGCc@{@aGzG_@\\AEEGDLoFzDEGFJMJ_IfTGC??JFc@pAaDvEOAuAeCAG??AG}@mAaDaCCK??EDmAy@k@w@Mi@[_D?G?Ec@iESk@}@{EtEoMBKBCHg@u@oBC[JoDNcA~AiEZ_@p@g@BC",
+                "instructions": []
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · AMB Informació · NAP, 02/12/2026",
+            "fetchedAt": "2026-12-08T11:48:48.808Z",
+            "realtime": false
+          },
+          {
+            "id": "8e49054f4c4a5f5765041a80",
+            "from": {
+              "id": "ambbus:110506",
+              "name": "Av. Eucaliptus - Av. Bellamar",
+              "lat": 41.26802611,
+              "lon": 1.95230972
+            },
+            "to": {
+              "id": "ambbus:100774",
+              "name": "Av. Maria Girona - Hospital",
+              "lat": 41.34702255,
+              "lon": 2.04691556
+            },
+            "startTime": "2026-12-08T10:25:00+01:00",
+            "endTime": "2026-12-08T11:26:00+01:00",
+            "durationSeconds": 3660,
+            "walkSeconds": 0,
+            "transfers": 0,
+            "legs": [
+              {
+                "id": "rO0ABXdkABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFGFtYmJ1czoyMTIuMzkuMS4xLjEwAAoyMDI2LTEyLTA4AAAAAAAAADAADWFtYmJ1czoxMTA1MDYADWFtYmJ1czoxMDA3NzQAAA==",
+                "mode": "BUS",
+                "from": {
+                  "id": "ambbus:110506",
+                  "name": "Av. Eucaliptus - Av. Bellamar",
+                  "lat": 41.2680261,
+                  "lon": 1.9523097,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "ambbus:100774",
+                  "name": "Av. Maria Girona - Hospital",
+                  "lat": 41.3470226,
+                  "lon": 2.0469156,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T10:25:00+01:00",
+                "endTime": "2026-12-08T11:26:00+01:00",
+                "durationSeconds": 3660,
+                "distanceMeters": 18032,
+                "routeName": "L96",
+                "operator": "Avanza",
+                "agencyId": "ambbus:56",
+                "routeId": "ambbus:212",
+                "tripId": "ambbus:212.39.1.1.10",
+                "directionId": 0,
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "ambbus:110506",
+                  "ambbus:107001",
+                  "ambbus:103289",
+                  "ambbus:103299",
+                  "ambbus:105218",
+                  "ambbus:101480",
+                  "ambbus:105557",
+                  "ambbus:105217",
+                  "ambbus:105211",
+                  "ambbus:108779",
+                  "ambbus:100425",
+                  "ambbus:100420",
+                  "ambbus:107090",
+                  "ambbus:105703",
+                  "ambbus:105704",
+                  "ambbus:107128",
+                  "ambbus:106770",
+                  "ambbus:107483",
+                  "ambbus:107484",
+                  "ambbus:106972",
+                  "ambbus:109291",
+                  "ambbus:101767",
+                  "ambbus:101658",
+                  "ambbus:104747",
+                  "ambbus:101656",
+                  "ambbus:100567",
+                  "ambbus:100565",
+                  "ambbus:108665",
+                  "ambbus:100574",
+                  "ambbus:101676",
+                  "ambbus:101675",
+                  "ambbus:110037",
+                  "ambbus:101661",
+                  "ambbus:112201",
+                  "ambbus:101660",
+                  "ambbus:101670",
+                  "ambbus:112216",
+                  "ambbus:101910",
+                  "ambbus:107130",
+                  "ambbus:106405",
+                  "ambbus:103606",
+                  "ambbus:106892",
+                  "ambbus:102286",
+                  "ambbus:102734",
+                  "ambbus:105180",
+                  "ambbus:105181",
+                  "ambbus:105156",
+                  "ambbus:107965",
+                  "ambbus:100774"
+                ],
+                "realtime": false,
+                "headsign": "Sant Boi",
+                "platform": null,
+                "geometry": "cd{zF}h|JH?zCI^Bb@V|AzA\\P`@Hh@At@Q|Au@KsKBGCEOwRI[c@o@Oo@AmCAE??AGKiKM{T?G???GIeG@wPEc@F_@EkBUqCAAAI@?Y}ASkCAsB@cBbBuMHiFAACKD@BsIiE?IQAHyD@USEmOAA??BC@kITo@Y_@]XkH?{@Jo@PqEvB}DzAK@??CBWT[KKf@T^`AdGvAfJn@rIIRqACk@Bm@JEI??AJgBb@wBz@a@BWd@}CbBa@Xm@z@OA{B}B[ASIe@e@ACECeIuIACEGABkCsCkDtGGEDHe@bAq@`@kC`@o@KqB{BU]EIR\\aAeAB]X{@_I{KAE??ECeFgH{EOAW?R[AQ}@c@Wu@HUf@?hAoCnDo@jBuAw@c@w@Kk@CI??@IAs@Vm@V[fAYkAoDkBeDqCiBAC??CC}BuAEOBKjB_C?GDBbBwBPGL]fB{BAEB@Z_@L?LO?MbAmArBgCNAREJ]Ka@YIuEaHGEGGD?Yc@YkA{@a@_LoP?IGCiEuGmEwGsE{GcD}EsDwFgCuEOq@k@_@iEaGiD}EgAiA_@w@s@KaC_CAECI?B_KaKCEEG?BwC_DUIaJiJCGEG@DwMyM_@SmGqGg@{@e@SyAwAAEEI?DeOgOCECI?DqQqQCCEIDFmFmFUc@cCeCCEEIBHgAeAm@q@Kk@i@GaCoCqAmBgCyDCGEG@BgDaFGy@UQa@Bw@mAACCEEAsIiMCEEI?D[k@LsAMoAw@k@yALcG_JACCIAFc@q@GuA_@Mg@C}IuMAEEIADwGwJo@kAA?EGCF[g@BcAg@e@k@@uHcLu@eACGAI@DuIiMACEI?D[c@?qAs@U[b@It@m@bAq@jADH??i@~@qCfEaA~AIE??FHoAdCg@FSXwKeGCEI?aCyAaH_@}AwC?EGCc@{@aGzG_@\\AEEGDLoFzDEGFJMJ_IfTGC??JFc@pAaDvEOAuAeCAG??AG}@mAaDaCCK??EDmAy@k@w@Mi@[_D?G?Ec@iESk@}@{EtEoMBKBCHg@u@oBC[JoDNcA~AiEZ_@p@g@BC",
+                "instructions": []
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · AMB Informació · NAP, 02/12/2026",
+            "fetchedAt": "2026-12-08T11:48:48.808Z",
+            "realtime": false
+          },
+          {
+            "id": "044569c9965e94de85ccd1aa",
+            "from": {
+              "id": "ambbus:110506",
+              "name": "Av. Eucaliptus - Av. Bellamar",
+              "lat": 41.26802611,
+              "lon": 1.95230972
+            },
+            "to": {
+              "id": "ambbus:100774",
+              "name": "Av. Maria Girona - Hospital",
+              "lat": 41.34702255,
+              "lon": 2.04691556
+            },
+            "startTime": "2026-12-08T10:48:32+01:00",
+            "endTime": "2026-12-08T11:35:21+01:00",
+            "durationSeconds": 2809,
+            "walkSeconds": 92,
+            "transfers": 1,
+            "legs": [
+              {
+                "id": "0:2026-12-08T10:48:32+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "Origen 1",
+                  "name": "Av. Eucaliptus - Av. Bellamar",
+                  "lat": 41.2680261,
+                  "lon": 1.9523097,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "ambbus:100516",
+                  "name": "Av. dels Eucaliptus - Av. Bellamar",
+                  "lat": 41.2683881,
+                  "lon": 1.9523813,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T10:48:32+01:00",
+                "endTime": "2026-12-08T10:49:02+01:00",
+                "durationSeconds": 30,
+                "distanceMeters": 38.96,
+                "serviceDate": null,
+                "stopIds": [
+                  "ambbus:100516"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "geometry": "cd{zFgi|JC?SCIAMEICICCN",
+                "instructions": [
+                  "Comença per Avinguda dels Eucaliptus · 39 m"
+                ]
+              },
+              {
+                "id": "rO0ABXdkABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFGFtYmJ1czoyMTAuMTkuMi4yLjE1AAoyMDI2LTEyLTA4AAAAAwAAABkADWFtYmJ1czoxMDA1MTYADWFtYmJ1czoxMDQ3NTYAAA==",
+                "mode": "BUS",
+                "from": {
+                  "id": "ambbus:100516",
+                  "name": "Av. dels Eucaliptus - Av. Bellamar",
+                  "lat": 41.2683881,
+                  "lon": 1.9523813,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "ambbus:104756",
+                  "name": "Mas Blau",
+                  "lat": 41.3137936,
+                  "lon": 2.0688297,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T10:49:02+01:00",
+                "endTime": "2026-12-08T11:09:57+01:00",
+                "durationSeconds": 1255,
+                "distanceMeters": 14015,
+                "routeName": "L94",
+                "operator": "Avanza",
+                "agencyId": "ambbus:56",
+                "routeId": "ambbus:210",
+                "tripId": "ambbus:210.19.2.2.15",
+                "directionId": 1,
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "ambbus:100516",
+                  "ambbus:107001",
+                  "ambbus:103289",
+                  "ambbus:103299",
+                  "ambbus:105218",
+                  "ambbus:101480",
+                  "ambbus:105557",
+                  "ambbus:105217",
+                  "ambbus:110075",
+                  "ambbus:110076",
+                  "ambbus:109561",
+                  "ambbus:109563",
+                  "ambbus:109580",
+                  "ambbus:109564",
+                  "ambbus:109565",
+                  "ambbus:109566",
+                  "ambbus:109567",
+                  "ambbus:100523",
+                  "ambbus:100199",
+                  "ambbus:100520",
+                  "ambbus:109360",
+                  "ambbus:107137",
+                  "ambbus:104756"
+                ],
+                "realtime": false,
+                "headsign": "Barcelona",
+                "platform": null,
+                "geometry": "qf{zFsi|JC@BGn@RbAFjCIl@Rh@d@`A~@d@Rl@DVAXGrB_AKsKBGCEOwRI[c@o@Oo@AmCAE??AGKiKM{T?G???GIeG@wPEc@F_@EkBUqCAAAI@?Y}ASkCAsBBaB~A}MDiF?[?RB]DsHiE?IQ?P_EAOUCkOEE??BEBoIRa@Sc@?oACCBECaXVk@Uq@?y@CMB@BqWT_ASw@AmEAQ@FDuRVQ@i@WYUB{CaHAsIAC??@EDuF?ACID?BoCEa@FkJCMD@?wGBsMMeGIsBAA@Cc@yKS}Ea@qLACEI@@eAkV?ECEIyBFg@Oc@g@mLAGAE_C{f@?CAI@?_AmT?CCI@@]iJ?_BEE??DGAoBFYKUSJkAFYKOc@EmB?GAI@?SqAUwCy@gOq@{GqAkIgBeHiCuHuCeG_DeFmDgE}C{CyCaCgEiCoEkBoC}@}Ck@_Ea@sEQmGD_CJkE`@sEr@ea@hIaDd@cBJ}CDqDU}B_@cCo@sAe@eBw@yBsA_BmA{BuBmB_CkAkByC}GkBkFiB{EgB_E}AuCwCoE{CsD}ByBiWoT_O}KmBaBkAyAgByACE",
+                "instructions": []
+              },
+              {
+                "id": "rO0ABXdkABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFGFtYmJ1czoxOTkuMzQuMi4xLjExAAoyMDI2LTEyLTA4AAAACgAAABEADWFtYmJ1czoxMDQ3NTYADWFtYmJ1czoxMDA3NzMAAA==",
+                "mode": "BUS",
+                "from": {
+                  "id": "ambbus:104756",
+                  "name": "Mas Blau",
+                  "lat": 41.3137936,
+                  "lon": 2.0688297,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "ambbus:100773",
+                  "name": "Av. Maria Girona - Sta. Creu de Calafell",
+                  "lat": 41.3475545,
+                  "lon": 2.0464821,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T11:22:16+01:00",
+                "endTime": "2026-12-08T11:34:19+01:00",
+                "durationSeconds": 723,
+                "distanceMeters": 7320,
+                "routeName": "L77",
+                "operator": "Monbus i Julià",
+                "agencyId": "ambbus:62",
+                "routeId": "ambbus:199",
+                "tripId": "ambbus:199.34.2.1.11",
+                "directionId": 1,
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "ambbus:104756",
+                  "ambbus:101749",
+                  "ambbus:106069",
+                  "ambbus:106067",
+                  "ambbus:107964",
+                  "ambbus:106872",
+                  "ambbus:106953",
+                  "ambbus:100773"
+                ],
+                "realtime": false,
+                "headsign": "St. Feliu L.",
+                "platform": null,
+                "geometry": "gbd{FaasKEIADmCqBo@OeD{BsCiB_D}BaD_CyCqBaD}BeE_DcCiB_D_CoCsB{C{BwEmD_EaD_CeBqCsBeBsAkCeCsBwBcAmAgBeCo@kA_@}@i@aBi@gD]_B]cAe@oAA[F[TMV?LPtAzElChKRnA@l@KjDMt@Yz@a@f@sA|@eDa@[PM^?d@Th@Bf@e@pHY~E_A`N_@`FQ~BQ|@K@JDBh@mAfQs@pKEzA?vL?`GInDOrC_@|C_A~EmAzFe@fDc@`Ec@lGg@dHUtCo@t@Sr@Jx@Jn@Gl@M@JDShDQN[@gBSqAC{AHiBb@sAt@oBzAY^aC`FIE??DHc@`Ae@f@G`AWp@oCvDIEBJUZoG{@c@u@k@\\k@?qBYAAGGAFsDc@w@@mG_AEGEI?LsEm@IWO_@SCc@VQn@gArA_@r@MGFD",
+                "instructions": []
+              },
+              {
+                "id": "3:2026-12-08T11:34:19+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "ambbus:100773",
+                  "name": "Av. Maria Girona - Sta. Creu de Calafell",
+                  "lat": 41.3475545,
+                  "lon": 2.0464821,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "Destinació 4",
+                  "name": "Av. Maria Girona - Hospital",
+                  "lat": 41.3470226,
+                  "lon": 2.0469156,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T11:34:19+01:00",
+                "endTime": "2026-12-08T11:35:21+01:00",
+                "durationSeconds": 62,
+                "distanceMeters": 73.15,
+                "serviceDate": null,
+                "stopIds": [
+                  "ambbus:100773"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "euj{FounKBBHQBGBGFDBGFIJIn@c@BA",
+                "instructions": [
+                  "Comença per Avinguda de Maria Girona · 73 m"
+                ]
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · AMB Informació · NAP, 02/12/2026",
+            "fetchedAt": "2026-12-08T11:48:48.808Z",
+            "realtime": false
+          },
+          {
+            "id": "fb5a518e87563009b27c73e4",
+            "from": {
+              "id": "ambbus:110506",
+              "name": "Av. Eucaliptus - Av. Bellamar",
+              "lat": 41.26802611,
+              "lon": 1.95230972
+            },
+            "to": {
+              "id": "ambbus:100774",
+              "name": "Av. Maria Girona - Hospital",
+              "lat": 41.34702255,
+              "lon": 2.04691556
+            },
+            "startTime": "2026-12-08T10:45:00+01:00",
+            "endTime": "2026-12-08T11:46:00+01:00",
+            "durationSeconds": 3660,
+            "walkSeconds": 0,
+            "transfers": 0,
+            "legs": [
+              {
+                "id": "rO0ABXdkABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFGFtYmJ1czoyMTIuMzkuMS4xLjExAAoyMDI2LTEyLTA4AAAAAAAAADAADWFtYmJ1czoxMTA1MDYADWFtYmJ1czoxMDA3NzQAAA==",
+                "mode": "BUS",
+                "from": {
+                  "id": "ambbus:110506",
+                  "name": "Av. Eucaliptus - Av. Bellamar",
+                  "lat": 41.2680261,
+                  "lon": 1.9523097,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "ambbus:100774",
+                  "name": "Av. Maria Girona - Hospital",
+                  "lat": 41.3470226,
+                  "lon": 2.0469156,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T10:45:00+01:00",
+                "endTime": "2026-12-08T11:46:00+01:00",
+                "durationSeconds": 3660,
+                "distanceMeters": 18032,
+                "routeName": "L96",
+                "operator": "Avanza",
+                "agencyId": "ambbus:56",
+                "routeId": "ambbus:212",
+                "tripId": "ambbus:212.39.1.1.11",
+                "directionId": 0,
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "ambbus:110506",
+                  "ambbus:107001",
+                  "ambbus:103289",
+                  "ambbus:103299",
+                  "ambbus:105218",
+                  "ambbus:101480",
+                  "ambbus:105557",
+                  "ambbus:105217",
+                  "ambbus:105211",
+                  "ambbus:108779",
+                  "ambbus:100425",
+                  "ambbus:100420",
+                  "ambbus:107090",
+                  "ambbus:105703",
+                  "ambbus:105704",
+                  "ambbus:107128",
+                  "ambbus:106770",
+                  "ambbus:107483",
+                  "ambbus:107484",
+                  "ambbus:106972",
+                  "ambbus:109291",
+                  "ambbus:101767",
+                  "ambbus:101658",
+                  "ambbus:104747",
+                  "ambbus:101656",
+                  "ambbus:100567",
+                  "ambbus:100565",
+                  "ambbus:108665",
+                  "ambbus:100574",
+                  "ambbus:101676",
+                  "ambbus:101675",
+                  "ambbus:110037",
+                  "ambbus:101661",
+                  "ambbus:112201",
+                  "ambbus:101660",
+                  "ambbus:101670",
+                  "ambbus:112216",
+                  "ambbus:101910",
+                  "ambbus:107130",
+                  "ambbus:106405",
+                  "ambbus:103606",
+                  "ambbus:106892",
+                  "ambbus:102286",
+                  "ambbus:102734",
+                  "ambbus:105180",
+                  "ambbus:105181",
+                  "ambbus:105156",
+                  "ambbus:107965",
+                  "ambbus:100774"
+                ],
+                "realtime": false,
+                "headsign": "Sant Boi",
+                "platform": null,
+                "geometry": "cd{zF}h|JH?zCI^Bb@V|AzA\\P`@Hh@At@Q|Au@KsKBGCEOwRI[c@o@Oo@AmCAE??AGKiKM{T?G???GIeG@wPEc@F_@EkBUqCAAAI@?Y}ASkCAsB@cBbBuMHiFAACKD@BsIiE?IQAHyD@USEmOAA??BC@kITo@Y_@]XkH?{@Jo@PqEvB}DzAK@??CBWT[KKf@T^`AdGvAfJn@rIIRqACk@Bm@JEI??AJgBb@wBz@a@BWd@}CbBa@Xm@z@OA{B}B[ASIe@e@ACECeIuIACEGABkCsCkDtGGEDHe@bAq@`@kC`@o@KqB{BU]EIR\\aAeAB]X{@_I{KAE??ECeFgH{EOAW?R[AQ}@c@Wu@HUf@?hAoCnDo@jBuAw@c@w@Kk@CI??@IAs@Vm@V[fAYkAoDkBeDqCiBAC??CC}BuAEOBKjB_C?GDBbBwBPGL]fB{BAEB@Z_@L?LO?MbAmArBgCNAREJ]Ka@YIuEaHGEGGD?Yc@YkA{@a@_LoP?IGCiEuGmEwGsE{GcD}EsDwFgCuEOq@k@_@iEaGiD}EgAiA_@w@s@KaC_CAECI?B_KaKCEEG?BwC_DUIaJiJCGEG@DwMyM_@SmGqGg@{@e@SyAwAAEEI?DeOgOCECI?DqQqQCCEIDFmFmFUc@cCeCCEEIBHgAeAm@q@Kk@i@GaCoCqAmBgCyDCGEG@BgDaFGy@UQa@Bw@mAACCEEAsIiMCEEI?D[k@LsAMoAw@k@yALcG_JACCIAFc@q@GuA_@Mg@C}IuMAEEIADwGwJo@kAA?EGCF[g@BcAg@e@k@@uHcLu@eACGAI@DuIiMACEI?D[c@?qAs@U[b@It@m@bAq@jADH??i@~@qCfEaA~AIE??FHoAdCg@FSXwKeGCEI?aCyAaH_@}AwC?EGCc@{@aGzG_@\\AEEGDLoFzDEGFJMJ_IfTGC??JFc@pAaDvEOAuAeCAG??AG}@mAaDaCCK??EDmAy@k@w@Mi@[_D?G?Ec@iESk@}@{EtEoMBKBCHg@u@oBC[JoDNcA~AiEZ_@p@g@BC",
+                "instructions": []
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · AMB Informació · NAP, 02/12/2026",
+            "fetchedAt": "2026-12-08T11:48:48.808Z",
+            "realtime": false
+          }
+        ],
+        "fetchedAt": "2026-12-08T11:48:48.808Z",
+        "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · AMB Informació · NAP, 02/12/2026",
+        "message": "Actualitzacions FGC consultades: 2026-12-08T11:47:02.000Z. Només els trams amb una estimació retornada pel motor s’indiquen en temps real."
+      }
+    },
+    {
+      "name": "Corredor AMB L95",
+      "request": {
+        "from": {
+          "id": "ambbus:108935",
+          "name": "Rda. Universitat - Plaça Catalunya",
+          "lat": 41.38717523,
+          "lon": 2.16767347
+        },
+        "to": {
+          "id": "ambbus:112580",
+          "name": "La Muntanyeta",
+          "lat": 41.28158075,
+          "lon": 1.97199179
+        },
+        "dateTime": "2026-12-08T10:00:00+01:00"
+      },
+      "status": 200,
+      "result": {
+        "itineraries": [
+          {
+            "id": "161772099f57a0ebc3ec3e2a",
+            "from": {
+              "id": "ambbus:108935",
+              "name": "Rda. Universitat - Plaça Catalunya",
+              "lat": 41.38717523,
+              "lon": 2.16767347
+            },
+            "to": {
+              "id": "ambbus:112580",
+              "name": "La Muntanyeta",
+              "lat": 41.28158075,
+              "lon": 1.97199179
+            },
+            "startTime": "2026-12-08T10:26:17+01:00",
+            "endTime": "2026-12-08T11:06:09+01:00",
+            "durationSeconds": 2392,
+            "walkSeconds": 832,
+            "transfers": 1,
+            "legs": [
+              {
+                "id": "0:2026-12-08T10:26:17+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "Origen 1",
+                  "name": "Rda. Universitat - Plaça Catalunya",
+                  "lat": 41.3871752,
+                  "lon": 2.1676735,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:78805",
+                  "name": "Barcelona Plaça de Catalunya",
+                  "lat": 41.3879231,
+                  "lon": 2.1697038,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T10:26:17+01:00",
+                "endTime": "2026-12-08T10:29:00+01:00",
+                "durationSeconds": 163,
+                "distanceMeters": 192.35,
+                "serviceDate": null,
+                "stopIds": [
+                  "rodalies:78805"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "geometry": "ylr{F}jfLK]U}@SQEMCIEICGAGBWaA{DCEIY@A",
+                "instructions": [
+                  "Comença per Ronda de la Universitat · 43 m",
+                  "Gira lleugerament a l’esquerra per Rambla de Catalunya · 34 m",
+                  "Continua per Plaça de Catalunya · 116 m"
+                ]
+              },
+              {
+                "id": "rO0ABXdnABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFXJvZGFsaWVzOjUxNDFNMjU3MjRSMQAKMjAyNi0xMi0wOAAAAAwAAAANAA5yb2RhbGllczo3ODgwNQAOcm9kYWxpZXM6NzE4MDEAAA==",
+                "mode": "RAIL",
+                "from": {
+                  "id": "rodalies:78805",
+                  "name": "Barcelona Plaça de Catalunya",
+                  "lat": 41.3879231,
+                  "lon": 2.1697038,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:71801",
+                  "name": "Barcelona-Sants",
+                  "lat": 41.3798632,
+                  "lon": 2.1410169,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T10:29:00+01:00",
+                "endTime": "2026-12-08T10:33:00+01:00",
+                "durationSeconds": 240,
+                "distanceMeters": 2679,
+                "routeName": "R1",
+                "operator": "Renfe Cercanias",
+                "agencyId": "rodalies:1071VC",
+                "routeId": "rodalies:51T0002R1",
+                "tripId": "rodalies:5141M25724R1",
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "rodalies:78805",
+                  "rodalies:71801"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "gqr{FywfL|It\\RfAHbADhAEjBSdBc@jCYfA_@nAgAtCSx@Mt@KpACrAHjBTxAVz@pBbElAbD|[fbAhE~M`B|Fj@bB",
+                "instructions": []
+              },
+              {
+                "id": "rO0ABXdoABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFnJvZGFsaWVzOjUxNDFNMjU1MTlSMlMACjIwMjYtMTItMDgAAAACAAAABQAOcm9kYWxpZXM6NzE4MDEADnJvZGFsaWVzOjcxNzA1AAA=",
+                "mode": "RAIL",
+                "from": {
+                  "id": "rodalies:71801",
+                  "name": "Barcelona-Sants",
+                  "lat": 41.3798632,
+                  "lon": 2.1410169,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:71705",
+                  "name": "Castelldefels",
+                  "lat": 41.2790474,
+                  "lon": 1.9791513,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T10:36:00+01:00",
+                "endTime": "2026-12-08T10:55:00+01:00",
+                "durationSeconds": 1140,
+                "distanceMeters": 18894,
+                "routeName": "R2S",
+                "operator": "Renfe Cercanias",
+                "agencyId": "rodalies:1071VC",
+                "routeId": "rodalies:51T0008R2S",
+                "tripId": "rodalies:5141M25519R2S",
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "rodalies:71801",
+                  "rodalies:71709",
+                  "rodalies:71706",
+                  "rodalies:71705"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "g}p{FefaLz@hB`GzKhBtCjBjCpBfCtBfCvBzBdBdBjNxL|CpCpBlBtA~AhA~Ap@bAx@|An@tAl@zAp@bCbAhFZnBTjBXtDJtC@`EGvH@d@NdDXrCb@vBl@pB^|@`@t@f@r@h@l@j@h@n@b@p@\\h@Rp@Rr@L|BVbMr@bI^bIZfPd@rZtAhIVlFTlIj@ta@~BfBN|@Ll@L|Ah@~@d@|@l@z@r@t@z@r@`Al@fAn@vAr@|BzGrW|D`QfLze@tDnO`E|OnRbw@fAzEz@hF`FjSrCzKjsAzsFlSbz@d[ppAvBdI~@zCl@fBhAtCFL`A|BxBlEt@rAtBhDlC`E~AzB|dCffD",
+                "instructions": []
+              },
+              {
+                "id": "3:2026-12-08T10:55:00+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "rodalies:71705",
+                  "name": "Castelldefels",
+                  "lat": 41.2790474,
+                  "lon": 1.9791513,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "Destinació 4",
+                  "name": "La Muntanyeta",
+                  "lat": 41.2815808,
+                  "lon": 1.9719918,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T10:55:00+01:00",
+                "endTime": "2026-12-08T11:06:09+01:00",
+                "durationSeconds": 669,
+                "distanceMeters": 850.72,
+                "serviceDate": null,
+                "stopIds": [
+                  "rodalies:71705"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "_i}zFupaK@AQWmAhBGHTZGJ}@xACFEFaB~BVlA_@t@MTwAjCIHQPsB`Eg@`AeDvGLLnArARNH@BLJL@@FFLLh@l@",
+                "instructions": [
+                  "Comença per Plaça de l'Estació · 82 m",
+                  "Gira a l’esquerra per Avinguda de la Constitució · 17 m",
+                  "Gira a la dreta per Avinguda de Santa Maria · 143 m",
+                  "Gira a l’esquerra per Plaça de l'Església · 35 m",
+                  "Gira a la dreta per Plaça de l'Església · 30 m",
+                  "Continua per Carrer del Pintor Serra Santa · 95 m",
+                  "Continua per Carrer del Pintor Serrasanta · 116 m",
+                  "Continua · 35 m",
+                  "Continua per Carrer del Pintor Serra Santa · 150 m",
+                  "Gira a l’esquerra per Avinguda de Lluis Companys · 147 m"
+                ]
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · Renfe · GTFS Rodalies (subconjunt), 08/12/2026 · CC BY 4.0",
+            "fetchedAt": "2026-12-08T11:48:49.083Z",
+            "realtime": false
+          },
+          {
+            "id": "9aea43016211776fc4da2637",
+            "from": {
+              "id": "ambbus:108935",
+              "name": "Rda. Universitat - Plaça Catalunya",
+              "lat": 41.38717523,
+              "lon": 2.16767347
+            },
+            "to": {
+              "id": "ambbus:112580",
+              "name": "La Muntanyeta",
+              "lat": 41.28158075,
+              "lon": 1.97199179
+            },
+            "startTime": "2026-12-08T10:17:04+01:00",
+            "endTime": "2026-12-08T11:06:09+01:00",
+            "durationSeconds": 2945,
+            "walkSeconds": 1385,
+            "transfers": 0,
+            "legs": [
+              {
+                "id": "0:2026-12-08T10:17:04+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "Origen 1",
+                  "name": "Rda. Universitat - Plaça Catalunya",
+                  "lat": 41.3871752,
+                  "lon": 2.1676735,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:71802",
+                  "name": "Barcelona-Passeig de Gràcia",
+                  "lat": 41.3920862,
+                  "lon": 2.1653386,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T10:17:04+01:00",
+                "endTime": "2026-12-08T10:29:00+01:00",
+                "durationSeconds": 716,
+                "distanceMeters": 779.24,
+                "serviceDate": null,
+                "stopIds": [
+                  "rodalies:71802"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "geometry": "ylr{F}jfLK]U}@SQYd@mAlBi@v@GKGIGIEIc@GEFCFGFCFu@eAGF???AaB}BuLbQoBT??HKDG??",
+                "instructions": [
+                  "Comença per Ronda de la Universitat · 43 m",
+                  "Gira lleugerament a l’esquerra per Rambla de Catalunya · 132 m",
+                  "Gira a la dreta per Gran Via de les Corts Catalanes · 7 m",
+                  "Continua per Rambla de Catalunya · 11 m",
+                  "Continua per Gran Via de les Corts Catalanes · 86 m",
+                  "Gira a l’esquerra · 6 m",
+                  "Continua · 1 m",
+                  "Continua per Rbla. Catalunya · 0 m",
+                  "Continua per Accés per Rbla. Catalunya · 76 m",
+                  "Continua per Correspondència L2 - L3 · 343 m",
+                  "Continua per Sortida per Aragó / Pau Claris · 63 m",
+                  "Continua per Ascensor - Aragó / Pau Claris · 0 m",
+                  "Gira a la dreta · 12 m"
+                ]
+              },
+              {
+                "id": "rO0ABXdoABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFnJvZGFsaWVzOjUxNDFNMjU1MTlSMlMACjIwMjYtMTItMDgAAAABAAAABQAOcm9kYWxpZXM6NzE4MDIADnJvZGFsaWVzOjcxNzA1AAA=",
+                "mode": "RAIL",
+                "from": {
+                  "id": "rodalies:71802",
+                  "name": "Barcelona-Passeig de Gràcia",
+                  "lat": 41.3920862,
+                  "lon": 2.1653386,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:71705",
+                  "name": "Castelldefels",
+                  "lat": 41.2790474,
+                  "lon": 1.9791513,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T10:29:00+01:00",
+                "endTime": "2026-12-08T10:55:00+01:00",
+                "durationSeconds": 1560,
+                "distanceMeters": 21347,
+                "routeName": "R2S",
+                "operator": "Renfe Cercanias",
+                "agencyId": "rodalies:1071VC",
+                "routeId": "rodalies:51T0008R2S",
+                "tripId": "rodalies:5141M25519R2S",
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "rodalies:71802",
+                  "rodalies:71801",
+                  "rodalies:71709",
+                  "rodalies:71706",
+                  "rodalies:71705"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "}ls{FmzeLj_@dj@tA~BrAtCp@fBrd@pvApAbDFLz@hB`GzKhBtCjBjCpBfCtBfCvBzBdBdBjNxL|CpCpBlBtA~AhA~Ap@bAx@|An@tAl@zAp@bCbAhFZnBTjBXtDJtC@`EGvH@d@NdDXrCb@vBl@pB^|@`@t@f@r@h@l@j@h@n@b@p@\\h@Rp@Rr@L|BVbMr@bI^bIZfPd@rZtAhIVlFTlIj@ta@~BfBN|@Ll@L|Ah@~@d@|@l@z@r@t@z@r@`Al@fAn@vAr@|BzGrW|D`QfLze@tDnO`E|OnRbw@fAzEz@hF`FjSrCzKjsAzsFlSbz@d[ppAvBdI~@zCl@fBhAtCFL`A|BxBlEt@rAtBhDlC`E~AzB|dCffD",
+                "instructions": []
+              },
+              {
+                "id": "2:2026-12-08T10:55:00+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "rodalies:71705",
+                  "name": "Castelldefels",
+                  "lat": 41.2790474,
+                  "lon": 1.9791513,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "Destinació 3",
+                  "name": "La Muntanyeta",
+                  "lat": 41.2815808,
+                  "lon": 1.9719918,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T10:55:00+01:00",
+                "endTime": "2026-12-08T11:06:09+01:00",
+                "durationSeconds": 669,
+                "distanceMeters": 850.72,
+                "serviceDate": null,
+                "stopIds": [
+                  "rodalies:71705"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "_i}zFupaK@AQWmAhBGHTZGJ}@xACFEFaB~BVlA_@t@MTwAjCIHQPsB`Eg@`AeDvGLLnArARNH@BLJL@@FFLLh@l@",
+                "instructions": [
+                  "Comença per Plaça de l'Estació · 82 m",
+                  "Gira a l’esquerra per Avinguda de la Constitució · 17 m",
+                  "Gira a la dreta per Avinguda de Santa Maria · 143 m",
+                  "Gira a l’esquerra per Plaça de l'Església · 35 m",
+                  "Gira a la dreta per Plaça de l'Església · 30 m",
+                  "Continua per Carrer del Pintor Serra Santa · 95 m",
+                  "Continua per Carrer del Pintor Serrasanta · 116 m",
+                  "Continua · 35 m",
+                  "Continua per Carrer del Pintor Serra Santa · 150 m",
+                  "Gira a l’esquerra per Avinguda de Lluis Companys · 147 m"
+                ]
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · Renfe · GTFS Rodalies (subconjunt), 08/12/2026 · CC BY 4.0",
+            "fetchedAt": "2026-12-08T11:48:49.083Z",
+            "realtime": false
+          },
+          {
+            "id": "95e5e7f18a29d6c9697ae10c",
+            "from": {
+              "id": "ambbus:108935",
+              "name": "Rda. Universitat - Plaça Catalunya",
+              "lat": 41.38717523,
+              "lon": 2.16767347
+            },
+            "to": {
+              "id": "ambbus:112580",
+              "name": "La Muntanyeta",
+              "lat": 41.28158075,
+              "lon": 1.97199179
+            },
+            "startTime": "2026-12-08T10:29:17+01:00",
+            "endTime": "2026-12-08T11:18:09+01:00",
+            "durationSeconds": 2932,
+            "walkSeconds": 832,
+            "transfers": 1,
+            "legs": [
+              {
+                "id": "0:2026-12-08T10:29:17+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "Origen 1",
+                  "name": "Rda. Universitat - Plaça Catalunya",
+                  "lat": 41.3871752,
+                  "lon": 2.1676735,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:78805",
+                  "name": "Barcelona Plaça de Catalunya",
+                  "lat": 41.3879231,
+                  "lon": 2.1697038,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T10:29:17+01:00",
+                "endTime": "2026-12-08T10:32:00+01:00",
+                "durationSeconds": 163,
+                "distanceMeters": 192.35,
+                "serviceDate": null,
+                "stopIds": [
+                  "rodalies:78805"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "geometry": "ylr{F}jfLK]U}@SQEMCIEICGAGBWaA{DCEIY@A",
+                "instructions": [
+                  "Comença per Ronda de la Universitat · 43 m",
+                  "Gira lleugerament a l’esquerra per Rambla de Catalunya · 34 m",
+                  "Continua per Plaça de Catalunya · 116 m"
+                ]
+              },
+              {
+                "id": "rO0ABXdnABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFXJvZGFsaWVzOjUxNDFNNzc3MjBSNAAKMjAyNi0xMi0wOAAAAA4AAAAPAA5yb2RhbGllczo3ODgwNQAOcm9kYWxpZXM6NzE4MDEAAA==",
+                "mode": "RAIL",
+                "from": {
+                  "id": "rodalies:78805",
+                  "name": "Barcelona Plaça de Catalunya",
+                  "lat": 41.3879231,
+                  "lon": 2.1697038,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:71801",
+                  "name": "Barcelona-Sants",
+                  "lat": 41.3798632,
+                  "lon": 2.1410169,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T10:32:00+01:00",
+                "endTime": "2026-12-08T10:36:00+01:00",
+                "durationSeconds": 240,
+                "distanceMeters": 2679,
+                "routeName": "R4",
+                "operator": "Renfe Cercanias",
+                "agencyId": "rodalies:1071VC",
+                "routeId": "rodalies:51T0020R4",
+                "tripId": "rodalies:5141M77720R4",
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "rodalies:78805",
+                  "rodalies:71801"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "gqr{FywfL|It\\RnAJpA@nBGjAWpB[bBg@nB_BnEQx@QnAEjA?xAJrAPdALh@Rb@bBhDpAjDz[bbAlEhNxAhFp@pB",
+                "instructions": []
+              },
+              {
+                "id": "rO0ABXdoABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFnJvZGFsaWVzOjUxNDFNMjgyODNSMlMACjIwMjYtMTItMDgAAAACAAAABwAOcm9kYWxpZXM6NzE4MDEADnJvZGFsaWVzOjcxNzA1AAA=",
+                "mode": "RAIL",
+                "from": {
+                  "id": "rodalies:71801",
+                  "name": "Barcelona-Sants",
+                  "lat": 41.3798632,
+                  "lon": 2.1410169,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:71705",
+                  "name": "Castelldefels",
+                  "lat": 41.2790474,
+                  "lon": 1.9791513,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T10:45:00+01:00",
+                "endTime": "2026-12-08T11:07:00+01:00",
+                "durationSeconds": 1320,
+                "distanceMeters": 18894,
+                "routeName": "R2S",
+                "operator": "Renfe Cercanias",
+                "agencyId": "rodalies:1071VC",
+                "routeId": "rodalies:51T0008R2S",
+                "tripId": "rodalies:5141M28283R2S",
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "rodalies:71801",
+                  "rodalies:71708",
+                  "rodalies:71707",
+                  "rodalies:71709",
+                  "rodalies:71706",
+                  "rodalies:71705"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "g}p{FefaLz@hB`GzKhBtCjBjCpBfCtBfCvBzBdBdBjNxL|CpCpBlBtA~AhA~Ap@bAx@|An@tAl@zAp@bCbAhFZnBTjBXtDJtC@`EGvH@d@NdDXrCb@vBl@pB^|@`@t@f@r@h@l@j@h@n@b@p@\\h@Rp@Rr@L|BVbMr@bI^bIZfPd@zGZvQx@hIVlFTlIj@ta@~BfBN|@Ll@L|Ah@~@d@|@l@z@r@t@z@r@`Al@fAn@vAr@|BzGrW|D`QfLze@tDnO`E|O~E`SnK`c@fAzEz@hF`FjSrCzKjsAzsFlSbz@d[ppAvBdI~@zCl@fBhAtCFL`A|BxBlEt@rAtBhDlC`E~AzB|dCffD",
+                "instructions": []
+              },
+              {
+                "id": "3:2026-12-08T11:07:00+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "rodalies:71705",
+                  "name": "Castelldefels",
+                  "lat": 41.2790474,
+                  "lon": 1.9791513,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "Destinació 4",
+                  "name": "La Muntanyeta",
+                  "lat": 41.2815808,
+                  "lon": 1.9719918,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T11:07:00+01:00",
+                "endTime": "2026-12-08T11:18:09+01:00",
+                "durationSeconds": 669,
+                "distanceMeters": 850.72,
+                "serviceDate": null,
+                "stopIds": [
+                  "rodalies:71705"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "_i}zFupaK@AQWmAhBGHTZGJ}@xACFEFaB~BVlA_@t@MTwAjCIHQPsB`Eg@`AeDvGLLnArARNH@BLJL@@FFLLh@l@",
+                "instructions": [
+                  "Comença per Plaça de l'Estació · 82 m",
+                  "Gira a l’esquerra per Avinguda de la Constitució · 17 m",
+                  "Gira a la dreta per Avinguda de Santa Maria · 143 m",
+                  "Gira a l’esquerra per Plaça de l'Església · 35 m",
+                  "Gira a la dreta per Plaça de l'Església · 30 m",
+                  "Continua per Carrer del Pintor Serra Santa · 95 m",
+                  "Continua per Carrer del Pintor Serrasanta · 116 m",
+                  "Continua · 35 m",
+                  "Continua per Carrer del Pintor Serra Santa · 150 m",
+                  "Gira a l’esquerra per Avinguda de Lluis Companys · 147 m"
+                ]
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · Renfe · GTFS Rodalies (subconjunt), 08/12/2026 · CC BY 4.0",
+            "fetchedAt": "2026-12-08T11:48:49.083Z",
+            "realtime": false
+          },
+          {
+            "id": "23f99bc19adcd87149698eb7",
+            "from": {
+              "id": "ambbus:108935",
+              "name": "Rda. Universitat - Plaça Catalunya",
+              "lat": 41.38717523,
+              "lon": 2.16767347
+            },
+            "to": {
+              "id": "ambbus:112580",
+              "name": "La Muntanyeta",
+              "lat": 41.28158075,
+              "lon": 1.97199179
+            },
+            "startTime": "2026-12-08T10:27:04+01:00",
+            "endTime": "2026-12-08T11:18:09+01:00",
+            "durationSeconds": 3065,
+            "walkSeconds": 1385,
+            "transfers": 0,
+            "legs": [
+              {
+                "id": "0:2026-12-08T10:27:04+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "Origen 1",
+                  "name": "Rda. Universitat - Plaça Catalunya",
+                  "lat": 41.3871752,
+                  "lon": 2.1676735,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:71802",
+                  "name": "Barcelona-Passeig de Gràcia",
+                  "lat": 41.3920862,
+                  "lon": 2.1653386,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T10:27:04+01:00",
+                "endTime": "2026-12-08T10:39:00+01:00",
+                "durationSeconds": 716,
+                "distanceMeters": 779.24,
+                "serviceDate": null,
+                "stopIds": [
+                  "rodalies:71802"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "geometry": "ylr{F}jfLK]U}@SQYd@mAlBi@v@GKGIGIEIc@GEFCFGFCFu@eAGF???AaB}BuLbQoBT??HKDG??",
+                "instructions": [
+                  "Comença per Ronda de la Universitat · 43 m",
+                  "Gira lleugerament a l’esquerra per Rambla de Catalunya · 132 m",
+                  "Gira a la dreta per Gran Via de les Corts Catalanes · 7 m",
+                  "Continua per Rambla de Catalunya · 11 m",
+                  "Continua per Gran Via de les Corts Catalanes · 86 m",
+                  "Gira a l’esquerra · 6 m",
+                  "Continua · 1 m",
+                  "Continua per Rbla. Catalunya · 0 m",
+                  "Continua per Accés per Rbla. Catalunya · 76 m",
+                  "Continua per Correspondència L2 - L3 · 343 m",
+                  "Continua per Sortida per Aragó / Pau Claris · 63 m",
+                  "Continua per Ascensor - Aragó / Pau Claris · 0 m",
+                  "Gira a la dreta · 12 m"
+                ]
+              },
+              {
+                "id": "rO0ABXdoABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFnJvZGFsaWVzOjUxNDFNMjgyODNSMlMACjIwMjYtMTItMDgAAAABAAAABwAOcm9kYWxpZXM6NzE4MDIADnJvZGFsaWVzOjcxNzA1AAA=",
+                "mode": "RAIL",
+                "from": {
+                  "id": "rodalies:71802",
+                  "name": "Barcelona-Passeig de Gràcia",
+                  "lat": 41.3920862,
+                  "lon": 2.1653386,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:71705",
+                  "name": "Castelldefels",
+                  "lat": 41.2790474,
+                  "lon": 1.9791513,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T10:39:00+01:00",
+                "endTime": "2026-12-08T11:07:00+01:00",
+                "durationSeconds": 1680,
+                "distanceMeters": 21347,
+                "routeName": "R2S",
+                "operator": "Renfe Cercanias",
+                "agencyId": "rodalies:1071VC",
+                "routeId": "rodalies:51T0008R2S",
+                "tripId": "rodalies:5141M28283R2S",
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "rodalies:71802",
+                  "rodalies:71801",
+                  "rodalies:71708",
+                  "rodalies:71707",
+                  "rodalies:71709",
+                  "rodalies:71706",
+                  "rodalies:71705"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "}ls{FmzeLj_@dj@tA~BrAtCp@fBrd@pvApAbDFLz@hB`GzKhBtCjBjCpBfCtBfCvBzBdBdBjNxL|CpCpBlBtA~AhA~Ap@bAx@|An@tAl@zAp@bCbAhFZnBTjBXtDJtC@`EGvH@d@NdDXrCb@vBl@pB^|@`@t@f@r@h@l@j@h@n@b@p@\\h@Rp@Rr@L|BVbMr@bI^bIZfPd@zGZvQx@hIVlFTlIj@ta@~BfBN|@Ll@L|Ah@~@d@|@l@z@r@t@z@r@`Al@fAn@vAr@|BzGrW|D`QfLze@tDnO`E|O~E`SnK`c@fAzEz@hF`FjSrCzKjsAzsFlSbz@d[ppAvBdI~@zCl@fBhAtCFL`A|BxBlEt@rAtBhDlC`E~AzB|dCffD",
+                "instructions": []
+              },
+              {
+                "id": "2:2026-12-08T11:07:00+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "rodalies:71705",
+                  "name": "Castelldefels",
+                  "lat": 41.2790474,
+                  "lon": 1.9791513,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "Destinació 3",
+                  "name": "La Muntanyeta",
+                  "lat": 41.2815808,
+                  "lon": 1.9719918,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T11:07:00+01:00",
+                "endTime": "2026-12-08T11:18:09+01:00",
+                "durationSeconds": 669,
+                "distanceMeters": 850.72,
+                "serviceDate": null,
+                "stopIds": [
+                  "rodalies:71705"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "_i}zFupaK@AQWmAhBGHTZGJ}@xACFEFaB~BVlA_@t@MTwAjCIHQPsB`Eg@`AeDvGLLnArARNH@BLJL@@FFLLh@l@",
+                "instructions": [
+                  "Comença per Plaça de l'Estació · 82 m",
+                  "Gira a l’esquerra per Avinguda de la Constitució · 17 m",
+                  "Gira a la dreta per Avinguda de Santa Maria · 143 m",
+                  "Gira a l’esquerra per Plaça de l'Església · 35 m",
+                  "Gira a la dreta per Plaça de l'Església · 30 m",
+                  "Continua per Carrer del Pintor Serra Santa · 95 m",
+                  "Continua per Carrer del Pintor Serrasanta · 116 m",
+                  "Continua · 35 m",
+                  "Continua per Carrer del Pintor Serra Santa · 150 m",
+                  "Gira a l’esquerra per Avinguda de Lluis Companys · 147 m"
+                ]
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · Renfe · GTFS Rodalies (subconjunt), 08/12/2026 · CC BY 4.0",
+            "fetchedAt": "2026-12-08T11:48:49.083Z",
+            "realtime": false
+          },
+          {
+            "id": "b5ea4a68124815d28f633a2a",
+            "from": {
+              "id": "ambbus:108935",
+              "name": "Rda. Universitat - Plaça Catalunya",
+              "lat": 41.38717523,
+              "lon": 2.16767347
+            },
+            "to": {
+              "id": "ambbus:112580",
+              "name": "La Muntanyeta",
+              "lat": 41.28158075,
+              "lon": 1.97199179
+            },
+            "startTime": "2026-12-08T10:10:00+01:00",
+            "endTime": "2026-12-08T11:21:00+01:00",
+            "durationSeconds": 4260,
+            "walkSeconds": 0,
+            "transfers": 0,
+            "legs": [
+              {
+                "id": "rO0ABXdjABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAE2FtYmJ1czoyMTEuMzAuMS4xLjYACjIwMjYtMTItMDgAAAAAAAAANAANYW1iYnVzOjEwODkzNQANYW1iYnVzOjExMjU4MAAA",
+                "mode": "BUS",
+                "from": {
+                  "id": "ambbus:108935",
+                  "name": "Rda. Universitat - Plaça Catalunya",
+                  "lat": 41.3871752,
+                  "lon": 2.1676735,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "ambbus:112580",
+                  "name": "La Muntanyeta",
+                  "lat": 41.2815808,
+                  "lon": 1.9719918,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T10:10:00+01:00",
+                "endTime": "2026-12-08T11:21:00+01:00",
+                "durationSeconds": 4260,
+                "distanceMeters": 31279,
+                "routeName": "L95",
+                "operator": "Avanza",
+                "agencyId": "ambbus:56",
+                "routeId": "ambbus:211",
+                "tripId": "ambbus:211.30.1.1.6",
+                "directionId": 0,
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "ambbus:108935",
+                  "ambbus:003378",
+                  "ambbus:003379",
+                  "ambbus:003380",
+                  "ambbus:001255",
+                  "ambbus:000776",
+                  "ambbus:000108",
+                  "ambbus:000421",
+                  "ambbus:000907",
+                  "ambbus:000895",
+                  "ambbus:000183",
+                  "ambbus:003023",
+                  "ambbus:003024",
+                  "ambbus:002965",
+                  "ambbus:000092",
+                  "ambbus:002966",
+                  "ambbus:001434",
+                  "ambbus:001611",
+                  "ambbus:001612",
+                  "ambbus:001789",
+                  "ambbus:100209",
+                  "ambbus:100220",
+                  "ambbus:100214",
+                  "ambbus:105624",
+                  "ambbus:106472",
+                  "ambbus:100518",
+                  "ambbus:100521",
+                  "ambbus:100522",
+                  "ambbus:100524",
+                  "ambbus:106469",
+                  "ambbus:100525",
+                  "ambbus:110458",
+                  "ambbus:108845",
+                  "ambbus:108846",
+                  "ambbus:106962",
+                  "ambbus:110456",
+                  "ambbus:110457",
+                  "ambbus:105211",
+                  "ambbus:112104",
+                  "ambbus:106974",
+                  "ambbus:105699",
+                  "ambbus:110065",
+                  "ambbus:110486",
+                  "ambbus:106714",
+                  "ambbus:106711",
+                  "ambbus:106712",
+                  "ambbus:107486",
+                  "ambbus:100043",
+                  "ambbus:105736",
+                  "ambbus:105701",
+                  "ambbus:107136",
+                  "ambbus:105792",
+                  "ambbus:112580"
+                ],
+                "realtime": false,
+                "headsign": "Castelldefels",
+                "platform": null,
+                "geometry": "ylr{F}jfLB@lE`P`DjEfF\\rCpEG?FDB@|HlL@BF@xOhU?DBAjIvLE?FFBBjIvLE?FDDBpB~C?dG[|A{@jBPnBz@n@hA?hEzFI@H?@@z@~@bH|JICFDBBxIjMECFFBB~JzNG?FDD@rDrFrHvLG?FBDBnCdEH`BrAl@tCbE?AFH@@xJnNE?FDD@bLnPAHHDB@nGfJGAFDDBfA~AtAtFNLzBh@x@lAEAFDB@pHvKE?HD@@fAbBjAj@jEjGr@|@fD~EhBxCdCdFtC~E|CtEn@vAzAnDjAjDG?FBFBrEhDpCzCh@jADEBHFPn@n@vFjIp@bAbAlBnBvC|@bBTdA@|@Kl@CAICFPu@d@IdA^t@nAC^TLh@X`CXpAr@|A|@rA~@v@lBl@jEPhATn@XfBdC~CxE`E`GbCnD|BvEdAvCbArDpBfJt@lEj@xCGFHBP\\|Ib^rBnGdAxC`@fB^hCJhCGlEOxCQh@Q^@j@V\\`Dd@Z[H]Ek@UWgAS[a@Ik@`@{GLk@TYd@EdAp@nDtEtBxBzDhDfKpH~]xWzw@`m@`@z@?FDAXTbARrSpPnElDxDjDvDrE`DzEfChFdHdRbBpDnApBxAlBtBxBlCvB|BvAhDxAfFlAnCRvCHjDMfDc@ra@mItDm@vEe@rHUvHNrCXpDp@dDbA`DpA|C`B`ExCbE`ErCdDbBbCzAfCzB|EvArDlBnGtAjG`AdHTlCRfFAbBMD??L@@ZDXPpFGd@QR[DeCe@OSAaBHk@Xa@f@MxIy@PHHVFrAAjEIzFIXHZAfDF~CUAF@F@tAfZE@F@j@~Ml@dLMBLAr@fNK@??H@`@nKGp@Lt@HrAIBJ@xAdZQ?FBHBpAn[K@??HBJrELfG@bJEdKKDJ?AvIBh@AvAK@JBA|BjDAAjACD??BBA`TEBDBAh@Sh@Ph@?fXK@L@?\\[z@XfACxVM?LBApA[p@\\p@B~WS?PBAfAU\\sHBy@Fq@TkCnAkBz@{ChAAC??EDk@JaAuGKoCAE??@CMwFO{BAgAUoDm@eHa@oEq@wDUuBACEIB?Ky@?oAi@[w@^g@E}HpAGM@JcEv@sDlAsDvAgCpAuF~Cs@HEIOB_BJqAj@_AfAi@zAAdA`@p@v@Dh@fA~@vCIh@^RnDzK~B}A??t@g@mD_LFc@WKcBeFRcCa@eAmAEqAf@iAnA{AzE}FjJiAFgC_EAECDkEuGOo@UISRIp@eDdEUU??TPCFa@@Cl@aCpCc@BGr@}BpCOM??FToErFPTzCvB@B??D@v@f@pA|Ah@~@Vt@^jANn@EJF@PXR@RiAh@m@l@St@ElDBXt@t@Xt@{@jEHH@??DB\\@jHzJCHFAdClD~AbCAVm@^@d@`@Np@r@AH??JAlCxCH\\TBH[`Da@PJHTRrAE`B]`C[|@_@l@[Vc@JWf@IE??FFyCfGWBcBgBAC",
+                "instructions": []
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · AMB Informació · NAP, 02/12/2026",
+            "fetchedAt": "2026-12-08T11:48:49.083Z",
+            "realtime": false
+          },
+          {
+            "id": "e38a31a6eab01d57b6919e8f",
+            "from": {
+              "id": "ambbus:108935",
+              "name": "Rda. Universitat - Plaça Catalunya",
+              "lat": 41.38717523,
+              "lon": 2.16767347
+            },
+            "to": {
+              "id": "ambbus:112580",
+              "name": "La Muntanyeta",
+              "lat": 41.28158075,
+              "lon": 1.97199179
+            },
+            "startTime": "2026-12-08T10:56:17+01:00",
+            "endTime": "2026-12-08T11:36:09+01:00",
+            "durationSeconds": 2392,
+            "walkSeconds": 832,
+            "transfers": 1,
+            "legs": [
+              {
+                "id": "0:2026-12-08T10:56:17+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "Origen 1",
+                  "name": "Rda. Universitat - Plaça Catalunya",
+                  "lat": 41.3871752,
+                  "lon": 2.1676735,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:78805",
+                  "name": "Barcelona Plaça de Catalunya",
+                  "lat": 41.3879231,
+                  "lon": 2.1697038,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T10:56:17+01:00",
+                "endTime": "2026-12-08T10:59:00+01:00",
+                "durationSeconds": 163,
+                "distanceMeters": 192.35,
+                "serviceDate": null,
+                "stopIds": [
+                  "rodalies:78805"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "geometry": "ylr{F}jfLK]U}@SQEMCIEICGAGBWaA{DCEIY@A",
+                "instructions": [
+                  "Comença per Ronda de la Universitat · 43 m",
+                  "Gira lleugerament a l’esquerra per Rambla de Catalunya · 34 m",
+                  "Continua per Plaça de Catalunya · 116 m"
+                ]
+              },
+              {
+                "id": "rO0ABXdnABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFXJvZGFsaWVzOjUxNDFNMjU3MjZSMQAKMjAyNi0xMi0wOAAAAAwAAAANAA5yb2RhbGllczo3ODgwNQAOcm9kYWxpZXM6NzE4MDEAAA==",
+                "mode": "RAIL",
+                "from": {
+                  "id": "rodalies:78805",
+                  "name": "Barcelona Plaça de Catalunya",
+                  "lat": 41.3879231,
+                  "lon": 2.1697038,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:71801",
+                  "name": "Barcelona-Sants",
+                  "lat": 41.3798632,
+                  "lon": 2.1410169,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T10:59:00+01:00",
+                "endTime": "2026-12-08T11:03:00+01:00",
+                "durationSeconds": 240,
+                "distanceMeters": 2679,
+                "routeName": "R1",
+                "operator": "Renfe Cercanias",
+                "agencyId": "rodalies:1071VC",
+                "routeId": "rodalies:51T0002R1",
+                "tripId": "rodalies:5141M25726R1",
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "rodalies:78805",
+                  "rodalies:71801"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "gqr{FywfL|It\\RfAHbADhAEjBSdBc@jCYfA_@nAgAtCSx@Mt@KpACrAHjBTxAVz@pBbElAbD|[fbAhE~M`B|Fj@bB",
+                "instructions": []
+              },
+              {
+                "id": "rO0ABXdoABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAFnJvZGFsaWVzOjUxNDFNMjU1MjFSMlMACjIwMjYtMTItMDgAAAACAAAABQAOcm9kYWxpZXM6NzE4MDEADnJvZGFsaWVzOjcxNzA1AAA=",
+                "mode": "RAIL",
+                "from": {
+                  "id": "rodalies:71801",
+                  "name": "Barcelona-Sants",
+                  "lat": 41.3798632,
+                  "lon": 2.1410169,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "rodalies:71705",
+                  "name": "Castelldefels",
+                  "lat": 41.2790474,
+                  "lon": 1.9791513,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T11:06:00+01:00",
+                "endTime": "2026-12-08T11:25:00+01:00",
+                "durationSeconds": 1140,
+                "distanceMeters": 18894,
+                "routeName": "R2S",
+                "operator": "Renfe Cercanias",
+                "agencyId": "rodalies:1071VC",
+                "routeId": "rodalies:51T0008R2S",
+                "tripId": "rodalies:5141M25521R2S",
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "rodalies:71801",
+                  "rodalies:71709",
+                  "rodalies:71706",
+                  "rodalies:71705"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "g}p{FefaLz@hB`GzKhBtCjBjCpBfCtBfCvBzBdBdBjNxL|CpCpBlBtA~AhA~Ap@bAx@|An@tAl@zAp@bCbAhFZnBTjBXtDJtC@`EGvH@d@NdDXrCb@vBl@pB^|@`@t@f@r@h@l@j@h@n@b@p@\\h@Rp@Rr@L|BVbMr@bI^bIZfPd@rZtAhIVlFTlIj@ta@~BfBN|@Ll@L|Ah@~@d@|@l@z@r@t@z@r@`Al@fAn@vAr@|BzGrW|D`QfLze@tDnO`E|OnRbw@fAzEz@hF`FjSrCzKjsAzsFlSbz@d[ppAvBdI~@zCl@fBhAtCFL`A|BxBlEt@rAtBhDlC`E~AzB|dCffD",
+                "instructions": []
+              },
+              {
+                "id": "3:2026-12-08T11:25:00+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "rodalies:71705",
+                  "name": "Castelldefels",
+                  "lat": 41.2790474,
+                  "lon": 1.9791513,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "Destinació 4",
+                  "name": "La Muntanyeta",
+                  "lat": 41.2815808,
+                  "lon": 1.9719918,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T11:25:00+01:00",
+                "endTime": "2026-12-08T11:36:09+01:00",
+                "durationSeconds": 669,
+                "distanceMeters": 850.72,
+                "serviceDate": null,
+                "stopIds": [
+                  "rodalies:71705"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "_i}zFupaK@AQWmAhBGHTZGJ}@xACFEFaB~BVlA_@t@MTwAjCIHQPsB`Eg@`AeDvGLLnArARNH@BLJL@@FFLLh@l@",
+                "instructions": [
+                  "Comença per Plaça de l'Estació · 82 m",
+                  "Gira a l’esquerra per Avinguda de la Constitució · 17 m",
+                  "Gira a la dreta per Avinguda de Santa Maria · 143 m",
+                  "Gira a l’esquerra per Plaça de l'Església · 35 m",
+                  "Gira a la dreta per Plaça de l'Església · 30 m",
+                  "Continua per Carrer del Pintor Serra Santa · 95 m",
+                  "Continua per Carrer del Pintor Serrasanta · 116 m",
+                  "Continua · 35 m",
+                  "Continua per Carrer del Pintor Serra Santa · 150 m",
+                  "Gira a l’esquerra per Avinguda de Lluis Companys · 147 m"
+                ]
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · Renfe · GTFS Rodalies (subconjunt), 08/12/2026 · CC BY 4.0",
+            "fetchedAt": "2026-12-08T11:48:49.083Z",
+            "realtime": false
+          }
+        ],
+        "fetchedAt": "2026-12-08T11:48:49.083Z",
+        "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap · AMB Informació · NAP, 02/12/2026 · Renfe · GTFS Rodalies (subconjunt), 08/12/2026 · CC BY 4.0",
+        "message": "Actualitzacions FGC consultades: 2026-12-08T11:47:02.000Z. Només els trams amb una estimació retornada pel motor s’indiquen en temps real."
+      }
+    }
+  ]
+}

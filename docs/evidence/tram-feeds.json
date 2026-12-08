@@ -1,0 +1,134 @@
+[
+  {
+    "feedId": "trambaix",
+    "source": "https://nap.transportes.gob.es/ConjuntoDato/Detail/1128",
+    "sha256": "07d783314d8f314060515d605ab8715c26e40fff9f9f82dfefb60bed143b4087",
+    "files": [
+      "trips.txt",
+      "agency.txt",
+      "stops.txt",
+      "routes.txt",
+      "stop_times.txt",
+      "calendar_dates.txt",
+      "shapes.txt"
+    ],
+    "agency.txt": [
+      {
+        "agency_id": "1",
+        "agency_name": "TRAMBAIX",
+        "agency_url": "http://www.tram.cat",
+        "agency_timezone": "Europe/Madrid",
+        "agency_phone": "900 701 181",
+        "agency_lang": "ca"
+      }
+    ],
+    "routes.txt": [
+      {
+        "route_id": "1",
+        "route_short_name": "T1",
+        "route_long_name": "Bon Viatge-Francesc Macià",
+        "route_desc": "",
+        "route_type": "0",
+        "route_url": "http://www.tram.cat/linies-i-horaris/linea-t1/",
+        "route_color": "FF0D0D",
+        "route_text_color": "FFFFFF",
+        "agency_id": "1"
+      },
+      {
+        "route_id": "2",
+        "route_short_name": "T2",
+        "route_long_name": "Llevant_Les Planes-Francesc Macià",
+        "route_desc": "Description of Route",
+        "route_type": "0",
+        "route_url": "http://www.tram.cat/linies-i-horaris/linea-t2/",
+        "route_color": "80FF80",
+        "route_text_color": "FFFFFF",
+        "agency_id": "1"
+      },
+      {
+        "route_id": "3",
+        "route_short_name": "T3",
+        "route_long_name": "Sant Feliu|Consell Comarcal-Francesc Macià",
+        "route_desc": "Description of Route",
+        "route_type": "0",
+        "route_url": "http://www.tram.cat/linies-i-horaris/linea-t3/",
+        "route_color": "0074E8",
+        "route_text_color": "FFFFFF",
+        "agency_id": "1"
+      }
+    ],
+    "calendar_dates.txt": {
+      "count": 29,
+      "from": "20261203",
+      "to": "20261231"
+    },
+    "stops": 86,
+    "trips": 2829
+  },
+  {
+    "feedId": "trambesos",
+    "source": "https://nap.transportes.gob.es/ConjuntoDato/Detail/1129",
+    "sha256": "b13265a57082fe1fce31782cb8e41ddc0bb6160f3321844e01a15888a9f77c77",
+    "files": [
+      "trips.txt",
+      "agency.txt",
+      "stops.txt",
+      "routes.txt",
+      "stop_times.txt",
+      "calendar_dates.txt",
+      "shapes.txt"
+    ],
+    "agency.txt": [
+      {
+        "agency_id": "2",
+        "agency_name": "TRAMBESÒS",
+        "agency_url": "http://www.tram.cat",
+        "agency_timezone": "Europe/Madrid",
+        "agency_phone": "900 701 181",
+        "agency_lang": "ca"
+      }
+    ],
+    "routes.txt": [
+      {
+        "route_id": "4",
+        "route_short_name": "T4",
+        "route_long_name": "Estació de Sant Adrià-Ciutadella|Vila Olímpica",
+        "route_desc": "Estació de Sant Adrià-Ciutadella|Vila Olímpica",
+        "route_type": "0",
+        "route_url": "http://www.tram.cat/linies-i-horaris/linea-t4/",
+        "route_color": "008080",
+        "route_text_color": "FFFFFF",
+        "agency_id": "2"
+      },
+      {
+        "route_id": "5",
+        "route_short_name": "T5",
+        "route_long_name": "Glòries-Gorg",
+        "route_desc": "Glòries-Gorg",
+        "route_type": "0",
+        "route_url": "http://www.tram.cat/linies-i-horaris/linea-t5/",
+        "route_color": "FF0080",
+        "route_text_color": "FFFFFF",
+        "agency_id": "2"
+      },
+      {
+        "route_id": "6",
+        "route_short_name": "T6",
+        "route_long_name": "Estació de Sant Adrià-Glòries",
+        "route_desc": "Estació de Sant Adrià-Glòries",
+        "route_type": "0",
+        "route_url": "http://www.tram.cat/linies-i-horaris/linea-t6/",
+        "route_color": "4B5BE9",
+        "route_text_color": "FFFFFF",
+        "agency_id": "2"
+      }
+    ],
+    "calendar_dates.txt": {
+      "count": 31,
+      "from": "20261203",
+      "to": "20270102"
+    },
+    "stops": 85,
+    "trips": 3973
+  }
+]

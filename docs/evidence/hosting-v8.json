@@ -1,0 +1,27 @@
+{
+  "observedAt": "2026-12-07T15:03:49.6635586Z",
+  "runtime": "Windows x64, Java 25; Node 24",
+  "processes": [
+    {
+      "Role": "OTP",
+      "WorkingSetMiB": 1995.8,
+      "PrivateMiB": 3231.1,
+      "CpuSeconds": 65.02,
+      "AverageCpuOneCorePercent": 0.512,
+      "LifetimeSeconds": 13028.0,
+      "HeapCap": "6 GiB"
+    },
+    {
+      "Role": "API",
+      "WorkingSetMiB": 133.7,
+      "PrivateMiB": 133.6,
+      "CpuSeconds": 5.08,
+      "AverageCpuOneCorePercent": 0.044,
+      "LifetimeSeconds": 11641.0,
+      "HeapCap": "default"
+    }
+  ],
+  "dataBytes": 630373048,
+  "graphBytes": 345830362,
+  "startupSeconds": 11.512
+}

@@ -1,0 +1,7 @@
+{
+  "updaters": [{
+    "type": "stop-time-updater", "feedId": "fgc",
+    "url": "http://127.0.0.1:3001/internal/fgc/trips.pb",
+    "frequency": "30s", "fuzzyTripMatching": false
+  }]
+}

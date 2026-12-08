@@ -1,0 +1,44 @@
+{
+  "buildExit": 0,
+  "buildSeconds": 241.907,
+  "graphBytes": 441138754,
+  "stops": 8246,
+  "patterns": 1109,
+  "sourceTrips": 34263,
+  "importedTimetableEntries": 34125,
+  "reportsMentioningRodalies": [
+    {
+      "report": "IsolatedStop.html",
+      "rodaliesIdOccurrences": 3
+    },
+    {
+      "report": "PrunedStopIsland.html",
+      "rodaliesIdOccurrences": 58
+    },
+    {
+      "report": "ShapeGeometryTooFar.html",
+      "rodaliesIdOccurrences": 134
+    },
+    {
+      "report": "StopNotLinkedForTransfers1.html",
+      "rodaliesIdOccurrences": 22
+    },
+    {
+      "report": "StopNotLinkedForTransfers2.html",
+      "rodaliesIdOccurrences": 66
+    },
+    {
+      "report": "TripDegenerate.html",
+      "rodaliesIdOccurrences": 138
+    },
+    {
+      "report": "VertexWithoutEdges12.html",
+      "rodaliesIdOccurrences": 1
+    },
+    {
+      "report": "VertexWithoutEdges13.html",
+      "rodaliesIdOccurrences": 1
+    }
+  ],
+  "note": "Counts are text occurrences, not issue counts. Import warnings preserved in private local report; no blanket claim of perfect feed quality."
+}

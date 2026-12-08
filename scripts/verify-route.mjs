@@ -1,0 +1,13 @@
+import { mkdir, writeFile } from 'node:fs/promises';
+const base = process.env.API_URL || 'http://127.0.0.1:3001';
+const places = async q => (await (await fetch(`${base}/api/places?q=${encodeURIComponent(q)}`)).json()).places;
+const from = (await places('Catalunya'))[0];
+const to = (await places('Sarrià'))[0];
+if (!from || !to) throw new Error('Official endpoints not found');
+const request = { from, to, dateTime: new Date().toISOString() };
+const response = await fetch(`${base}/api/plan`, { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(request) });
+const result = await response.json();
+await mkdir('docs/evidence', {recursive:true});
+await writeFile('docs/evidence/live-itinerary.json', JSON.stringify({observedAt:new Date().toISOString(),status:response.status,request,result},null,2));
+console.log(JSON.stringify({status:response.status,count:result.itineraries?.length,message:result.message,error:result.error,options:result.itineraries?.map(i=>({duration:i.durationSeconds,realtime:i.realtime,lines:i.legs.map(l=>l.routeName).filter(Boolean)}))}));
+if (!response.ok || !result.itineraries?.some(i=>i.legs.some(l=>l.mode!=='WALK'))) process.exitCode=1;

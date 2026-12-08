@@ -1,0 +1,468 @@
+{
+  "observedAt": "2026-12-06T20:29:43.885Z",
+  "status": 200,
+  "request": {
+    "from": {
+      "id": "fgc:PC",
+      "name": "Barcelona - Plaça Catalunya",
+      "lon": 2.168720219,
+      "lat": 41.38563194,
+      "municipality": "Barcelona",
+      "source": "https://dadesobertes.fgc.cat/api/explore/v2.1/catalog/datasets/gtfs_stops/records"
+    },
+    "to": {
+      "id": "fgc:SR",
+      "name": "Sarrià",
+      "lon": 2.125574875,
+      "lat": 41.39849938,
+      "municipality": "Barcelona",
+      "source": "https://dadesobertes.fgc.cat/api/explore/v2.1/catalog/datasets/gtfs_stops/records"
+    },
+    "dateTime": "2026-12-06T20:29:41.852Z"
+  },
+  "result": {
+    "itineraries": [
+      {
+        "id": "e940cc5101a196afa4a561e8",
+        "from": {
+          "id": "fgc:PC",
+          "name": "Barcelona - Plaça Catalunya",
+          "lon": 2.168720219,
+          "lat": 41.38563194,
+          "municipality": "Barcelona",
+          "source": "https://dadesobertes.fgc.cat/api/explore/v2.1/catalog/datasets/gtfs_stops/records"
+        },
+        "to": {
+          "id": "fgc:SR",
+          "name": "Sarrià",
+          "lon": 2.125574875,
+          "lat": 41.39849938,
+          "municipality": "Barcelona",
+          "source": "https://dadesobertes.fgc.cat/api/explore/v2.1/catalog/datasets/gtfs_stops/records"
+        },
+        "startTime": "2026-12-06T21:37:00+01:00",
+        "endTime": "2026-12-06T21:49:00+01:00",
+        "durationSeconds": 720,
+        "walkSeconds": 0,
+        "transfers": 0,
+        "legs": [
+          {
+            "id": "rO0ABXdtABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAKWZnYzo2YzRiZGFlNjAyNzQzNTExYTYwNzgwMTAxNnw2ZjJkYzZlMTA1AAoyMDI2LTEyLTA2AAAAAAAAAAcAB2ZnYzpQQzIAB2ZnYzpTUjEAAA==",
+            "mode": "SUBWAY",
+            "from": {
+              "id": "fgc:PC2",
+              "name": "Barcelona - Plaça Catalunya",
+              "lat": 41.3856319,
+              "lon": 2.1687202,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "fgc:SR1",
+              "name": "Sarrià",
+              "lat": 41.3984994,
+              "lon": 2.1255749,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-06T21:37:00+01:00",
+            "endTime": "2026-12-06T21:49:00+01:00",
+            "durationSeconds": 720,
+            "distanceMeters": 4540,
+            "routeName": "L6",
+            "operator": "FGC",
+            "namespace": "fgc",
+            "agencyId": "fgc",
+            "routeId": "L6",
+            "tripId": "6c4bdae602743511a607801016|6f2dc6e105",
+            "serviceDate": "2026-12-06",
+            "stopIds": [
+              "PC2",
+              "PR1",
+              "GR1",
+              "SG1",
+              "MN1",
+              "BN1",
+              "TT1",
+              "SR1"
+            ],
+            "realtime": true,
+            "headsign": "Sarrià",
+            "platform": "2",
+            "geometry": "acr{FmqfLQtDIh@[z@iC|CmBlDmE|Ge\\je@cH~JsAz@}@XeALcBp@sEdCqGxF}C`D}EzEu@hAm@pAu@fC[lBOpBCzFDx@Dl@BRRnANp@^z@rErI|CzFRZ|@nCPl@~@lD^pDD`@Fn@DtCArA@pG@~D?r@?fD@zL?xC?pHAhB@bOGxAI~@UhASh@eAzC",
+            "instructions": []
+          }
+        ],
+        "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap",
+        "fetchedAt": "2026-12-06T20:29:43.882Z",
+        "realtime": true
+      },
+      {
+        "id": "e2b9dc646df0da2a74f12ed3",
+        "from": {
+          "id": "fgc:PC",
+          "name": "Barcelona - Plaça Catalunya",
+          "lon": 2.168720219,
+          "lat": 41.38563194,
+          "municipality": "Barcelona",
+          "source": "https://dadesobertes.fgc.cat/api/explore/v2.1/catalog/datasets/gtfs_stops/records"
+        },
+        "to": {
+          "id": "fgc:SR",
+          "name": "Sarrià",
+          "lon": 2.125574875,
+          "lat": 41.39849938,
+          "municipality": "Barcelona",
+          "source": "https://dadesobertes.fgc.cat/api/explore/v2.1/catalog/datasets/gtfs_stops/records"
+        },
+        "startTime": "2026-12-06T21:40:00+01:00",
+        "endTime": "2026-12-06T21:52:00+01:00",
+        "durationSeconds": 720,
+        "walkSeconds": 0,
+        "transfers": 0,
+        "legs": [
+          {
+            "id": "rO0ABXdtABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAKWZnYzo2YzRiZGFlNjAyNzQzNTExYTYwNzgwMTAxNnw2YTJkYzdlYTAxAAoyMDI2LTEyLTA2AAAAAAAAAAcAB2ZnYzpQQzEAB2ZnYzpTUjEAAA==",
+            "mode": "RAIL",
+            "from": {
+              "id": "fgc:PC1",
+              "name": "Barcelona - Plaça Catalunya",
+              "lat": 41.3856319,
+              "lon": 2.1687202,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "fgc:SR1",
+              "name": "Sarrià",
+              "lat": 41.3984994,
+              "lon": 2.1255749,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-06T21:40:00+01:00",
+            "endTime": "2026-12-06T21:52:00+01:00",
+            "durationSeconds": 720,
+            "distanceMeters": 4537,
+            "routeName": "S1",
+            "operator": "FGC",
+            "namespace": "fgc",
+            "agencyId": "fgc",
+            "routeId": "S1",
+            "tripId": "6c4bdae602743511a607801016|6a2dc7ea01",
+            "serviceDate": "2026-12-06",
+            "stopIds": [
+              "PC1",
+              "PR1",
+              "GR1",
+              "SG1",
+              "MN1",
+              "BN1",
+              "TT1",
+              "SR1"
+            ],
+            "realtime": false,
+            "headsign": "Terrassa Nacions Unides",
+            "platform": "1",
+            "geometry": "acr{FmqfLQtDIh@[z@iC|CmBlDmE|Ge\\je@cH~JsAz@}@XeALcBp@sEdCqGxF}C`D}EzEu@hAm@pAu@fC[lBOpBCzFJfBDRPnAn@lBdKjRx@pCtAxEn@bGBzTBbb@@lRSxCi@rB}AzB",
+            "instructions": []
+          }
+        ],
+        "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap",
+        "fetchedAt": "2026-12-06T20:29:43.882Z",
+        "realtime": false
+      },
+      {
+        "id": "355d9ed0baef3975089f6bfa",
+        "from": {
+          "id": "fgc:PC",
+          "name": "Barcelona - Plaça Catalunya",
+          "lon": 2.168720219,
+          "lat": 41.38563194,
+          "municipality": "Barcelona",
+          "source": "https://dadesobertes.fgc.cat/api/explore/v2.1/catalog/datasets/gtfs_stops/records"
+        },
+        "to": {
+          "id": "fgc:SR",
+          "name": "Sarrià",
+          "lon": 2.125574875,
+          "lat": 41.39849938,
+          "municipality": "Barcelona",
+          "source": "https://dadesobertes.fgc.cat/api/explore/v2.1/catalog/datasets/gtfs_stops/records"
+        },
+        "startTime": "2026-12-06T21:50:00+01:00",
+        "endTime": "2026-12-06T22:02:00+01:00",
+        "durationSeconds": 720,
+        "walkSeconds": 0,
+        "transfers": 0,
+        "legs": [
+          {
+            "id": "rO0ABXdtABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAKWZnYzo2YzRiZGFlNjAyNzQzNTExYTYwNzgwMTAxNnw2ODJkYzdlYTAxAAoyMDI2LTEyLTA2AAAAAAAAAAcAB2ZnYzpQQzEAB2ZnYzpTUjEAAA==",
+            "mode": "RAIL",
+            "from": {
+              "id": "fgc:PC1",
+              "name": "Barcelona - Plaça Catalunya",
+              "lat": 41.3856319,
+              "lon": 2.1687202,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "fgc:SR1",
+              "name": "Sarrià",
+              "lat": 41.3984994,
+              "lon": 2.1255749,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-06T21:50:00+01:00",
+            "endTime": "2026-12-06T22:02:00+01:00",
+            "durationSeconds": 720,
+            "distanceMeters": 4537,
+            "routeName": "S2",
+            "operator": "FGC",
+            "namespace": "fgc",
+            "agencyId": "fgc",
+            "routeId": "S2",
+            "tripId": "6c4bdae602743511a607801016|682dc7ea01",
+            "serviceDate": "2026-12-06",
+            "stopIds": [
+              "PC1",
+              "PR1",
+              "GR1",
+              "SG1",
+              "MN1",
+              "BN1",
+              "TT1",
+              "SR1"
+            ],
+            "realtime": false,
+            "headsign": "Sabadell Parc del Nord",
+            "platform": "1",
+            "geometry": "acr{FmqfLQtDIh@[z@iC|CmBlDmE|Ge\\je@cH~JsAz@}@XeALcBp@sEdCqGxF}C`D}EzEu@hAm@pAu@fC[lBOpBCzFJfBDRPnAn@lBdKjRx@pCtAxEn@bGBzTBbb@@lRSxCi@rB}AzB",
+            "instructions": []
+          }
+        ],
+        "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap",
+        "fetchedAt": "2026-12-06T20:29:43.882Z",
+        "realtime": false
+      },
+      {
+        "id": "e0bdea299bb97ee91954db71",
+        "from": {
+          "id": "fgc:PC",
+          "name": "Barcelona - Plaça Catalunya",
+          "lon": 2.168720219,
+          "lat": 41.38563194,
+          "municipality": "Barcelona",
+          "source": "https://dadesobertes.fgc.cat/api/explore/v2.1/catalog/datasets/gtfs_stops/records"
+        },
+        "to": {
+          "id": "fgc:SR",
+          "name": "Sarrià",
+          "lon": 2.125574875,
+          "lat": 41.39849938,
+          "municipality": "Barcelona",
+          "source": "https://dadesobertes.fgc.cat/api/explore/v2.1/catalog/datasets/gtfs_stops/records"
+        },
+        "startTime": "2026-12-06T21:52:00+01:00",
+        "endTime": "2026-12-06T22:04:00+01:00",
+        "durationSeconds": 720,
+        "walkSeconds": 0,
+        "transfers": 0,
+        "legs": [
+          {
+            "id": "rO0ABXdtABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAKWZnYzo2YzRiZGFlNjAyNzQzNTExYTYwNzgwMTAxNnw2ZjJkYzZlMTBiAAoyMDI2LTEyLTA2AAAAAAAAAAcAB2ZnYzpQQzIAB2ZnYzpTUjEAAA==",
+            "mode": "SUBWAY",
+            "from": {
+              "id": "fgc:PC2",
+              "name": "Barcelona - Plaça Catalunya",
+              "lat": 41.3856319,
+              "lon": 2.1687202,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "fgc:SR1",
+              "name": "Sarrià",
+              "lat": 41.3984994,
+              "lon": 2.1255749,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-06T21:52:00+01:00",
+            "endTime": "2026-12-06T22:04:00+01:00",
+            "durationSeconds": 720,
+            "distanceMeters": 4540,
+            "routeName": "L6",
+            "operator": "FGC",
+            "namespace": "fgc",
+            "agencyId": "fgc",
+            "routeId": "L6",
+            "tripId": "6c4bdae602743511a607801016|6f2dc6e10b",
+            "serviceDate": "2026-12-06",
+            "stopIds": [
+              "PC2",
+              "PR1",
+              "GR1",
+              "SG1",
+              "MN1",
+              "BN1",
+              "TT1",
+              "SR1"
+            ],
+            "realtime": false,
+            "headsign": "Sarrià",
+            "platform": "2",
+            "geometry": "acr{FmqfLQtDIh@[z@iC|CmBlDmE|Ge\\je@cH~JsAz@}@XeALcBp@sEdCqGxF}C`D}EzEu@hAm@pAu@fC[lBOpBCzFDx@Dl@BRRnANp@^z@rErI|CzFRZ|@nCPl@~@lD^pDD`@Fn@DtCArA@pG@~D?r@?fD@zL?xC?pHAhB@bOGxAI~@UhASh@eAzC",
+            "instructions": []
+          }
+        ],
+        "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap",
+        "fetchedAt": "2026-12-06T20:29:43.882Z",
+        "realtime": false
+      },
+      {
+        "id": "c55cfb3665d76b8adccc0c28",
+        "from": {
+          "id": "fgc:PC",
+          "name": "Barcelona - Plaça Catalunya",
+          "lon": 2.168720219,
+          "lat": 41.38563194,
+          "municipality": "Barcelona",
+          "source": "https://dadesobertes.fgc.cat/api/explore/v2.1/catalog/datasets/gtfs_stops/records"
+        },
+        "to": {
+          "id": "fgc:SR",
+          "name": "Sarrià",
+          "lon": 2.125574875,
+          "lat": 41.39849938,
+          "municipality": "Barcelona",
+          "source": "https://dadesobertes.fgc.cat/api/explore/v2.1/catalog/datasets/gtfs_stops/records"
+        },
+        "startTime": "2026-12-06T22:00:00+01:00",
+        "endTime": "2026-12-06T22:12:00+01:00",
+        "durationSeconds": 720,
+        "walkSeconds": 0,
+        "transfers": 0,
+        "legs": [
+          {
+            "id": "rO0ABXdtABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAKWZnYzo2YzRiZGFlNjAyNzQzNTExYTYwNzgwMTAxNnw2YTJkYzdlYTA3AAoyMDI2LTEyLTA2AAAAAAAAAAcAB2ZnYzpQQzEAB2ZnYzpTUjEAAA==",
+            "mode": "RAIL",
+            "from": {
+              "id": "fgc:PC1",
+              "name": "Barcelona - Plaça Catalunya",
+              "lat": 41.3856319,
+              "lon": 2.1687202,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "fgc:SR1",
+              "name": "Sarrià",
+              "lat": 41.3984994,
+              "lon": 2.1255749,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-06T22:00:00+01:00",
+            "endTime": "2026-12-06T22:12:00+01:00",
+            "durationSeconds": 720,
+            "distanceMeters": 4537,
+            "routeName": "S1",
+            "operator": "FGC",
+            "namespace": "fgc",
+            "agencyId": "fgc",
+            "routeId": "S1",
+            "tripId": "6c4bdae602743511a607801016|6a2dc7ea07",
+            "serviceDate": "2026-12-06",
+            "stopIds": [
+              "PC1",
+              "PR1",
+              "GR1",
+              "SG1",
+              "MN1",
+              "BN1",
+              "TT1",
+              "SR1"
+            ],
+            "realtime": false,
+            "headsign": "Terrassa Nacions Unides",
+            "platform": "1",
+            "geometry": "acr{FmqfLQtDIh@[z@iC|CmBlDmE|Ge\\je@cH~JsAz@}@XeALcBp@sEdCqGxF}C`D}EzEu@hAm@pAu@fC[lBOpBCzFJfBDRPnAn@lBdKjRx@pCtAxEn@bGBzTBbb@@lRSxCi@rB}AzB",
+            "instructions": []
+          }
+        ],
+        "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap",
+        "fetchedAt": "2026-12-06T20:29:43.882Z",
+        "realtime": false
+      },
+      {
+        "id": "c2ba4d37242a0cd9404e1239",
+        "from": {
+          "id": "fgc:PC",
+          "name": "Barcelona - Plaça Catalunya",
+          "lon": 2.168720219,
+          "lat": 41.38563194,
+          "municipality": "Barcelona",
+          "source": "https://dadesobertes.fgc.cat/api/explore/v2.1/catalog/datasets/gtfs_stops/records"
+        },
+        "to": {
+          "id": "fgc:SR",
+          "name": "Sarrià",
+          "lon": 2.125574875,
+          "lat": 41.39849938,
+          "municipality": "Barcelona",
+          "source": "https://dadesobertes.fgc.cat/api/explore/v2.1/catalog/datasets/gtfs_stops/records"
+        },
+        "startTime": "2026-12-06T22:07:00+01:00",
+        "endTime": "2026-12-06T22:19:00+01:00",
+        "durationSeconds": 720,
+        "walkSeconds": 0,
+        "transfers": 0,
+        "legs": [
+          {
+            "id": "rO0ABXdtABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAKWZnYzo2YzRiZGFlNjAyNzQzNTExYTYwNzgwMTAxNnw2ZjJkYzZlMDAzAAoyMDI2LTEyLTA2AAAAAAAAAAcAB2ZnYzpQQzIAB2ZnYzpTUjEAAA==",
+            "mode": "SUBWAY",
+            "from": {
+              "id": "fgc:PC2",
+              "name": "Barcelona - Plaça Catalunya",
+              "lat": 41.3856319,
+              "lon": 2.1687202,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "fgc:SR1",
+              "name": "Sarrià",
+              "lat": 41.3984994,
+              "lon": 2.1255749,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-06T22:07:00+01:00",
+            "endTime": "2026-12-06T22:19:00+01:00",
+            "durationSeconds": 720,
+            "distanceMeters": 4540,
+            "routeName": "L6",
+            "operator": "FGC",
+            "namespace": "fgc",
+            "agencyId": "fgc",
+            "routeId": "L6",
+            "tripId": "6c4bdae602743511a607801016|6f2dc6e003",
+            "serviceDate": "2026-12-06",
+            "stopIds": [
+              "PC2",
+              "PR1",
+              "GR1",
+              "SG1",
+              "MN1",
+              "BN1",
+              "TT1",
+              "SR1"
+            ],
+            "realtime": false,
+            "headsign": "Sarrià",
+            "platform": "2",
+            "geometry": "acr{FmqfLQtDIh@[z@iC|CmBlDmE|Ge\\je@cH~JsAz@}@XeALcBp@sEdCqGxF}C`D}EzEu@hAm@pAu@fC[lBOpBCzFDx@Dl@BRRnANp@^z@rErI|CzFRZ|@nCPl@~@lD^pDD`@Fn@DtCArA@pG@~D?r@?fD@zL?xC?pHAhB@bOGxAI~@UhASh@eAzC",
+            "instructions": []
+          }
+        ],
+        "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap",
+        "fetchedAt": "2026-12-06T20:29:43.882Z",
+        "realtime": false
+      }
+    ],
+    "fetchedAt": "2026-12-06T20:29:43.882Z",
+    "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap",
+    "message": "Actualitzacions FGC consultades: 2026-12-06T20:27:02.000Z. Només els trams amb una estimació retornada pel motor s’indiquen en temps real."
+  }
+}

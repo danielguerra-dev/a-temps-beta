@@ -1,0 +1,36 @@
+{
+  "reviewDate": "2026-12-07",
+  "deployed": false,
+  "reason": "User has no VM; requested instructions",
+  "tests": {
+    "demo": 13,
+    "backend": 41,
+    "failed": 0,
+    "clientTypecheck": "pass",
+    "serverTypecheck": "pass",
+    "viteBuild": "pass",
+    "yamlParseAndIsolationChecks": "pass",
+    "powershellPythonJsSyntax": "pass"
+  },
+  "localRoute": {
+    "base": "http://127.0.0.1:3001",
+    "from": "Sant Feliu",
+    "to": "Francesc Macia",
+    "dateTime": "2026-12-08T10:00:00+01:00",
+    "planner": "fresh",
+    "options": 4,
+    "lines": [
+      "T3"
+    ]
+  },
+  "notRun": [
+    "Docker Compose",
+    "container builds",
+    "Caddy validation/TLS",
+    "Linux ARM graph load",
+    "remote network",
+    "PC shutdown",
+    "public APK",
+    "physical Android"
+  ]
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "name": "Sant Feliu - Francesc Macià",
+    "from": {
+      "id": "trambaix:ST-201",
+      "name": "Sant Feliu|C.C.",
+      "lat": 41.379371,
+      "lon": 2.0533518
+    },
+    "to": {
+      "id": "trambaix:ST-172",
+      "name": "Francesc Macià",
+      "lat": 41.3922223,
+      "lon": 2.143135
+    }
+  },
+  {
+    "name": "Can Jaumandreu - Estació Sant Adrià",
+    "from": {
+      "id": "trambesos:ST-208",
+      "name": "Can Jaumandreu",
+      "lat": 41.4081704,
+      "lon": 2.1937616
+    },
+    "to": {
+      "id": "trambesos:ST-229",
+      "name": "Estació St.Adrià",
+      "lat": 41.4239402,
+      "lon": 2.2305854
+    }
+  },
+  {
+    "name": "Sant Feliu - Sagrada Família",
+    "from": {
+      "id": "trambaix:ST-201",
+      "name": "Sant Feliu|C.C.",
+      "lat": 41.379371,
+      "lon": 2.0533518
+    },
+    "to": {
+      "id": "tmb:1.216",
+      "name": "Sagrada Família",
+      "lat": 41.403985,
+      "lon": 2.175106
+    }
+  },
+  {
+    "name": "Sant Andreu → Sagrada Família",
+    "from": {
+      "id": "tmb:1.135",
+      "name": "Sant Andreu",
+      "lat": 41.4366,
+      "lon": 2.191187
+    },
+    "to": {
+      "id": "tmb:1.216",
+      "name": "Sagrada Família",
+      "lat": 41.403985,
+      "lon": 2.175106
+    }
+  },
+  {
+    "name": "Sarrià FGC → Sagrada Família",
+    "from": {
+      "id": "fgc:SR",
+      "name": "Sarrià",
+      "lon": 2.125574875,
+      "lat": 41.39849938,
+      "municipality": "Barcelona",
+      "source": "https://dadesobertes.fgc.cat/api/explore/v2.1/catalog/datasets/gtfs_stops/records",
+      "kind": "Estació"
+    },
+    "to": {
+      "id": "tmb:1.216",
+      "name": "Sagrada Família",
+      "lat": 41.403985,
+      "lon": 2.175106
+    }
+  }
+]

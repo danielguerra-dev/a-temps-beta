@@ -1,0 +1,913 @@
+{
+  "observedAt": "2026-12-07T02:56:16.690Z",
+  "results": [
+    {
+      "query": "Badalona",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:2.24587666:41.45226335:Badalona",
+        "name": "Badalona",
+        "lat": 41.45226335,
+        "lon": 2.24587666,
+        "municipality": "Badalona",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "Badia del Vallès",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:2.11334705:41.50907052:Badia del Vallès",
+        "name": "Badia del Vallès",
+        "lat": 41.50907052,
+        "lon": 2.11334705,
+        "municipality": "Badia del Vallès",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "Barberà del Vallès",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:2.12459558:41.51608259:Barberà del Vallès",
+        "name": "Barberà del Vallès",
+        "lat": 41.51608259,
+        "lon": 2.12459558,
+        "municipality": "Barberà del Vallès",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "Barcelona",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:2.17703293:41.38272127:Barcelona",
+        "name": "Barcelona",
+        "lat": 41.38272127,
+        "lon": 2.17703293,
+        "municipality": "Barcelona",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "Begues",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:1.92174536:41.33267297:Begues",
+        "name": "Begues",
+        "lat": 41.33267297,
+        "lon": 1.92174536,
+        "municipality": "Begues",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "Castellbisbal",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:1.98055646:41.47490537:Castellbisbal",
+        "name": "Castellbisbal",
+        "lat": 41.47490537,
+        "lon": 1.98055646,
+        "municipality": "Castellbisbal",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "Castelldefels",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:1.97701006:41.28047213:Castelldefels",
+        "name": "Castelldefels",
+        "lat": 41.28047213,
+        "lon": 1.97701006,
+        "municipality": "Castelldefels",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "Cerdanyola del Vallès",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:2.14057196:41.4913073:Cerdanyola del Vallès",
+        "name": "Cerdanyola del Vallès",
+        "lat": 41.4913073,
+        "lon": 2.14057196,
+        "municipality": "Cerdanyola del Vallès",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "Cervelló",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:1.95910428:41.39610698:Cervelló",
+        "name": "Cervelló",
+        "lat": 41.39610698,
+        "lon": 1.95910428,
+        "municipality": "Cervelló",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "Corbera de Llobregat",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:1.92304224:41.41779856:Corbera de Llobregat",
+        "name": "Corbera de Llobregat",
+        "lat": 41.41779856,
+        "lon": 1.92304224,
+        "municipality": "Corbera de Llobregat",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "Cornellà de Llobregat",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:2.07053455:41.35574736:Cornellà de Llobregat",
+        "name": "Cornellà de Llobregat",
+        "lat": 41.35574736,
+        "lon": 2.07053455,
+        "municipality": "Cornellà de Llobregat",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "el Papiol",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:2.01062035:41.43899897:el Papiol",
+        "name": "el Papiol",
+        "lat": 41.43899897,
+        "lon": 2.01062035,
+        "municipality": "el Papiol",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "el Prat de Llobregat",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:2.09310327:41.33051298:el Prat de Llobregat",
+        "name": "el Prat de Llobregat",
+        "lat": 41.33051298,
+        "lon": 2.09310327,
+        "municipality": "el Prat de Llobregat",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "Esplugues de Llobregat",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:2.08800477:41.37752166:Esplugues de Llobregat",
+        "name": "Esplugues de Llobregat",
+        "lat": 41.37752166,
+        "lon": 2.08800477,
+        "municipality": "Esplugues de Llobregat",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "Gavà",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:2.00333567:41.30315785:Gavà",
+        "name": "Gavà",
+        "lat": 41.30315785,
+        "lon": 2.00333567,
+        "municipality": "Gavà",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "l'Hospitalet de Llobregat",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:2.09972537:41.35969846:l'Hospitalet de Llobregat",
+        "name": "l'Hospitalet de Llobregat",
+        "lat": 41.35969846,
+        "lon": 2.09972537,
+        "municipality": "l'Hospitalet de Llobregat",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "la Palma de Cervelló",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:1.97012379:41.41189631:la Palma de Cervelló",
+        "name": "la Palma de Cervelló",
+        "lat": 41.41189631,
+        "lon": 1.97012379,
+        "municipality": "la Palma de Cervelló",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "Molins de Rei",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:2.01589375:41.41390212:Molins de Rei",
+        "name": "Molins de Rei",
+        "lat": 41.41390212,
+        "lon": 2.01589375,
+        "municipality": "Molins de Rei",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "Montcada i Reixac",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:2.18799215:41.48660514:Montcada",
+        "name": "Montcada, Montcada i Reixac",
+        "lat": 41.48660514,
+        "lon": 2.18799215,
+        "municipality": "Montcada i Reixac",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "Montgat",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:2.27905843:41.46660361:Montgat",
+        "name": "Montgat",
+        "lat": 41.46660361,
+        "lon": 2.27905843,
+        "municipality": "Montgat",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "Pallejà",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:1.99661498:41.42143064:Pallejà",
+        "name": "Pallejà",
+        "lat": 41.42143064,
+        "lon": 1.99661498,
+        "municipality": "Pallejà",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "Ripollet",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:2.15508158:41.49710519:Ripollet",
+        "name": "Ripollet",
+        "lat": 41.49710519,
+        "lon": 2.15508158,
+        "municipality": "Ripollet",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "Sant Adrià de Besòs",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:2.21817353:41.43058547:Sant Adrià de Besòs",
+        "name": "Sant Adrià de Besòs",
+        "lat": 41.43058547,
+        "lon": 2.21817353,
+        "municipality": "Sant Adrià de Besòs",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "Sant Andreu de la Barca",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:1.97555665:41.44681571:Sant Andreu de la Barca",
+        "name": "Sant Andreu de la Barca",
+        "lat": 41.44681571,
+        "lon": 1.97555665,
+        "municipality": "Sant Andreu de la Barca",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "Sant Boi de Llobregat",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:2.04521092:41.34677772:Sant Boi de Llobregat",
+        "name": "Sant Boi de Llobregat",
+        "lat": 41.34677772,
+        "lon": 2.04521092,
+        "municipality": "Sant Boi de Llobregat",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "Sant Climent de Llobregat",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:1.99603571:41.3376746:Sant Climent de Llobregat",
+        "name": "Sant Climent de Llobregat",
+        "lat": 41.3376746,
+        "lon": 1.99603571,
+        "municipality": "Sant Climent de Llobregat",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "Sant Cugat del Vallès",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:2.08493018:41.47080524:Sant Cugat del Vallès",
+        "name": "Sant Cugat del Vallès",
+        "lat": 41.47080524,
+        "lon": 2.08493018,
+        "municipality": "Sant Cugat del Vallès",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "Sant Feliu de Llobregat",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:2.04555205:41.38089988:Sant Feliu de Llobregat",
+        "name": "Sant Feliu de Llobregat",
+        "lat": 41.38089988,
+        "lon": 2.04555205,
+        "municipality": "Sant Feliu de Llobregat",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "Sant Joan Despí",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:2.05604049:41.36702729:Sant Joan Despí",
+        "name": "Sant Joan Despí",
+        "lat": 41.36702729,
+        "lon": 2.05604049,
+        "municipality": "Sant Joan Despí",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "Sant Just Desvern",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:2.07576641:41.38598602:Sant Just Desvern",
+        "name": "Sant Just Desvern",
+        "lat": 41.38598602,
+        "lon": 2.07576641,
+        "municipality": "Sant Just Desvern",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "Sant Vicenç dels Horts",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:2.00998304:41.3933921:Sant Vicenç dels Horts",
+        "name": "Sant Vicenç dels Horts",
+        "lat": 41.3933921,
+        "lon": 2.00998304,
+        "municipality": "Sant Vicenç dels Horts",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "Santa Coloma de Cervelló",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:2.01579415:41.36740424:Santa Coloma de Cervelló",
+        "name": "Santa Coloma de Cervelló",
+        "lat": 41.36740424,
+        "lon": 2.01579415,
+        "municipality": "Santa Coloma de Cervelló",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "Santa Coloma de Gramenet",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:2.20813616:41.451786:Santa Coloma de Gramenet",
+        "name": "Santa Coloma de Gramenet",
+        "lat": 41.451786,
+        "lon": 2.20813616,
+        "municipality": "Santa Coloma de Gramenet",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "Tiana",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:2.26890268:41.48189047:Tiana",
+        "name": "Tiana",
+        "lat": 41.48189047,
+        "lon": 2.26890268,
+        "municipality": "Tiana",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "Torrelles de Llobregat",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:1.98115644:41.35893901:Torrelles de Llobregat",
+        "name": "Torrelles de Llobregat",
+        "lat": 41.35893901,
+        "lon": 1.98115644,
+        "municipality": "Torrelles de Llobregat",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    },
+    {
+      "query": "Viladecans",
+      "passed": true,
+      "place": {
+        "id": "icgc:topo1:2.02040077:41.31578999:Viladecans",
+        "name": "Viladecans",
+        "lat": 41.31578999,
+        "lon": 2.02040077,
+        "municipality": "Viladecans",
+        "kind": "Municipi",
+        "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+      }
+    }
+  ],
+  "extra": [
+    {
+      "query": "San Feliu",
+      "places": [
+        {
+          "id": "icgc:topo1:2.04555205:41.38089988:Sant Feliu de Llobregat",
+          "name": "Sant Feliu de Llobregat",
+          "lat": 41.38089988,
+          "lon": 2.04555205,
+          "municipality": "Sant Feliu de Llobregat",
+          "kind": "Municipi",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:topo2:2.04792408:41.38296867:Estació Sant Feliu de Llobregat",
+          "name": "Estació Sant Feliu de Llobregat, Sant Feliu de Llobregat",
+          "lat": 41.38296867,
+          "lon": 2.04792408,
+          "municipality": "Sant Feliu de Llobregat",
+          "kind": "Estació",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:topo2:2.04502085:41.38081997:Ajuntament de Sant Feliu de Llobregat",
+          "name": "Ajuntament de Sant Feliu de Llobregat, Sant Feliu de Llobregat",
+          "lat": 41.38081997,
+          "lon": 2.04502085,
+          "municipality": "Sant Feliu de Llobregat",
+          "kind": "Lloc",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:address:2.04212791:41.39966643:Ca n'Albereda",
+          "name": "Ca n'Albereda, Sant Feliu de Llobregat",
+          "lat": 41.39966643,
+          "lon": 2.04212791,
+          "municipality": "Sant Feliu de Llobregat",
+          "kind": "Adreça",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:topo1:2.04314633:41.39355876:Can Cuiàs",
+          "name": "Can Cuiàs, Sant Feliu de Llobregat",
+          "lat": 41.39355876,
+          "lon": 2.04314633,
+          "municipality": "Sant Feliu de Llobregat",
+          "kind": "Lloc",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:address:2.04440149:41.39523554:Can Cuiàs",
+          "name": "Can Cuiàs, Sant Feliu de Llobregat",
+          "lat": 41.39523554,
+          "lon": 2.04440149,
+          "municipality": "Sant Feliu de Llobregat",
+          "kind": "Adreça",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:topo1:2.04298121:41.38030908:Can Falguera",
+          "name": "Can Falguera, Sant Feliu de Llobregat",
+          "lat": 41.38030908,
+          "lon": 2.04298121,
+          "municipality": "Sant Feliu de Llobregat",
+          "kind": "Lloc",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:address:2.06492867:41.41011362:Can Ferriol",
+          "name": "Can Ferriol, Sant Feliu de Llobregat",
+          "lat": 41.41011362,
+          "lon": 2.06492867,
+          "municipality": "Sant Feliu de Llobregat",
+          "kind": "Adreça",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:topo1:2.04357679:41.38602126:Can Llobera",
+          "name": "Can Llobera, Sant Feliu de Llobregat",
+          "lat": 41.38602126,
+          "lon": 2.04357679,
+          "municipality": "Sant Feliu de Llobregat",
+          "kind": "Lloc",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:address:2.04171789:41.40001943:Can Miquel",
+          "name": "Can Miquel, Sant Feliu de Llobregat",
+          "lat": 41.40001943,
+          "lon": 2.04171789,
+          "municipality": "Sant Feliu de Llobregat",
+          "kind": "Adreça",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:topo1:2.04412157:41.38216761:Can Nadal",
+          "name": "Can Nadal, Sant Feliu de Llobregat",
+          "lat": 41.38216761,
+          "lon": 2.04412157,
+          "municipality": "Sant Feliu de Llobregat",
+          "kind": "Lloc",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:address:2.03645657:41.40111747:Can Païssa",
+          "name": "Can Païssa, Sant Feliu de Llobregat",
+          "lat": 41.40111747,
+          "lon": 2.03645657,
+          "municipality": "Sant Feliu de Llobregat",
+          "kind": "Adreça",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:address:2.06235594:41.40191057:Can Parellada",
+          "name": "Can Parellada, Sant Feliu de Llobregat",
+          "lat": 41.40191057,
+          "lon": 2.06235594,
+          "municipality": "Sant Feliu de Llobregat",
+          "kind": "Adreça",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:address:2.03569015:41.39757269:Can Santfeliu",
+          "name": "Can Santfeliu, Sant Feliu de Llobregat",
+          "lat": 41.39757269,
+          "lon": 2.03569015,
+          "municipality": "Sant Feliu de Llobregat",
+          "kind": "Adreça",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:address:1.97454831:41.4483186:Carrer de Sant Felip Neri",
+          "name": "Carrer de Sant Felip Neri, Sant Andreu de la Barca - [primer portal]",
+          "lat": 41.4483186,
+          "lon": 1.97454831,
+          "municipality": "Sant Andreu de la Barca",
+          "kind": "Adreça",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:address:2.24926951:41.46754048:Carrer de Sant Feliu de Llobregat",
+          "name": "Carrer de Sant Feliu de Llobregat, Badalona - [primer portal]",
+          "lat": 41.46754048,
+          "lon": 2.24926951,
+          "municipality": "Badalona",
+          "kind": "Adreça",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:address:2.07340382:41.36826094:Carrer de Sant Feliu de Llobregat",
+          "name": "Carrer de Sant Feliu de Llobregat, Sant Joan Despí - [primer portal]",
+          "lat": 41.36826094,
+          "lon": 2.07340382,
+          "municipality": "Sant Joan Despí",
+          "kind": "Adreça",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:address:1.9935621:41.38796825:Carrer de Sant Feliu de Llobregat",
+          "name": "Carrer de Sant Feliu de Llobregat, Sant Vicenç dels Horts - [primer portal]",
+          "lat": 41.38796825,
+          "lon": 1.9935621,
+          "municipality": "Sant Vicenç dels Horts",
+          "kind": "Adreça",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        }
+      ]
+    },
+    {
+      "query": "Carrer de Mallorca 401, Barcelona",
+      "places": [
+        {
+          "id": "icgc:address:2.1748235:41.40318757:Carrer de Mallorca",
+          "name": "Carrer de Mallorca 401, Barcelona",
+          "lat": 41.40318757,
+          "lon": 2.1748235,
+          "municipality": "Barcelona",
+          "kind": "Adreça",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:address:2.18490815:41.41975037:Carrer d'Espronceda",
+          "name": "Carrer d'Espronceda 401, Barcelona",
+          "lat": 41.41975037,
+          "lon": 2.18490815,
+          "municipality": "Barcelona",
+          "kind": "Adreça",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:address:2.13847429:41.40675094:Carrer de Balmes",
+          "name": "Carrer de Balmes 399-401, Barcelona",
+          "lat": 41.40675094,
+          "lon": 2.13847429,
+          "municipality": "Barcelona",
+          "kind": "Adreça",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:address:2.16918906:41.41527663:Carrer de Cartagena",
+          "name": "Carrer de Cartagena 401, Barcelona",
+          "lat": 41.41527663,
+          "lon": 2.16918906,
+          "municipality": "Barcelona",
+          "kind": "Adreça",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:address:2.18112284:41.41948505:Carrer de Las Navas de Tolosa",
+          "name": "Carrer de Las Navas de Tolosa 401, Barcelona",
+          "lat": 41.41948505,
+          "lon": 2.18112284,
+          "municipality": "Barcelona",
+          "kind": "Adreça",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:address:2.16746178:41.41129297:Carrer de Lepant",
+          "name": "Carrer de Lepant 401-403, Barcelona",
+          "lat": 41.41129297,
+          "lon": 2.16746178,
+          "municipality": "Barcelona",
+          "kind": "Adreça",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:address:2.2169081:41.41257183:Carrer de Llull",
+          "name": "Carrer de Llull 399-401, Barcelona",
+          "lat": 41.41257183,
+          "lon": 2.2169081,
+          "municipality": "Barcelona",
+          "kind": "Adreça",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:address:2.17039293:41.41239394:Carrer de los Castillejos",
+          "name": "Carrer de los Castillejos 399-401, Barcelona",
+          "lat": 41.41239394,
+          "lon": 2.17039293,
+          "municipality": "Barcelona",
+          "kind": "Adreça",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:address:2.14174762:41.39982386:Carrer de Muntaner",
+          "name": "Carrer de Muntaner 401-403, Barcelona",
+          "lat": 41.39982386,
+          "lon": 2.14174762,
+          "municipality": "Barcelona",
+          "kind": "Adreça",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:address:2.17210616:41.40288794:Carrer de Provença",
+          "name": "Carrer de Provença 401, Barcelona",
+          "lat": 41.40288794,
+          "lon": 2.17210616,
+          "municipality": "Barcelona",
+          "kind": "Adreça",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:address:2.18883217:41.42238772:Carrer de Sant Antoni Maria Claret",
+          "name": "Carrer de Sant Antoni Maria Claret 401-403, Barcelona",
+          "lat": 41.42238772,
+          "lon": 2.18883217,
+          "municipality": "Barcelona",
+          "kind": "Adreça",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:address:2.12389075:41.37555411:Carrer de Sants",
+          "name": "Carrer de Sants 395-401, Barcelona",
+          "lat": 41.37555411,
+          "lon": 2.12389075,
+          "municipality": "Barcelona",
+          "kind": "Adreça",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:address:2.16806754:41.40724242:Carrer de Sardenya",
+          "name": "Carrer de Sardenya 401, Barcelona",
+          "lat": 41.40724242,
+          "lon": 2.16806754,
+          "municipality": "Barcelona",
+          "kind": "Adreça",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:address:2.17461899:41.40133399:Carrer de València",
+          "name": "Carrer de València 401-403, Barcelona",
+          "lat": 41.40133399,
+          "lon": 2.17461899,
+          "municipality": "Barcelona",
+          "kind": "Adreça",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:address:2.17108168:41.39527298:Carrer del Consell de Cent",
+          "name": "Carrer del Consell de Cent 401, Barcelona",
+          "lat": 41.39527298,
+          "lon": 2.17108168,
+          "municipality": "Barcelona",
+          "kind": "Adreça",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        }
+      ]
+    },
+    {
+      "query": "Catalunya",
+      "places": [
+        {
+          "id": "icgc:topo2:2.16967914:41.38573957:Estació Catalunya",
+          "name": "Estació Catalunya, Barcelona",
+          "lat": 41.38573957,
+          "lon": 2.16967914,
+          "municipality": "Barcelona",
+          "kind": "Estació",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:topo2:2.22677986:41.42450953:Escola Catalunya",
+          "name": "Escola Catalunya, Sant Adrià de Besòs",
+          "lat": 41.42450953,
+          "lon": 2.22677986,
+          "municipality": "Sant Adrià de Besòs",
+          "kind": "Lloc",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:topo2:2.04819608:41.46896631:Escola Catalunya",
+          "name": "Escola Catalunya, Sant Cugat del Vallès",
+          "lat": 41.46896631,
+          "lon": 2.04819608,
+          "municipality": "Sant Cugat del Vallès",
+          "kind": "Lloc",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:topo1:2.22083437:41.42271722:la Catalana",
+          "name": "la Catalana, Sant Adrià de Besòs",
+          "lat": 41.42271722,
+          "lon": 2.22083437,
+          "municipality": "Sant Adrià de Besòs",
+          "kind": "Lloc",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:topo2:2.17010226:41.38543099:Metro Catalunya",
+          "name": "Metro Catalunya, Barcelona",
+          "lat": 41.38543099,
+          "lon": 2.17010226,
+          "municipality": "Barcelona",
+          "kind": "Lloc",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:address:1.97951885:41.47206374:Plaça de Catalunya",
+          "name": "Plaça de Catalunya, Castellbisbal - [primer portal]",
+          "lat": 41.47206374,
+          "lon": 1.97951885,
+          "municipality": "Castellbisbal",
+          "kind": "Adreça",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:address:2.04207998:41.34113103:Plaça de Catalunya",
+          "name": "Plaça de Catalunya, Sant Boi de Llobregat - [primer portal]",
+          "lat": 41.34113103,
+          "lon": 2.04207998,
+          "municipality": "Sant Boi de Llobregat",
+          "kind": "Adreça",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        }
+      ]
+    },
+    {
+      "query": "Girona",
+      "places": [
+        {
+          "id": "icgc:topo2:2.01368326:41.43926532:Can Girona",
+          "name": "Can Girona, el Papiol",
+          "lat": 41.43926532,
+          "lon": 2.01368326,
+          "municipality": "el Papiol",
+          "kind": "Lloc",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:address:2.24063967:41.45900282:Carrer de Girona",
+          "name": "Carrer de Girona, Badalona - [primer portal]",
+          "lat": 41.45900282,
+          "lon": 2.24063967,
+          "municipality": "Badalona",
+          "kind": "Adreça",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:address:2.01016084:41.30245499:Carrer de Girona",
+          "name": "Carrer de Girona, Gavà - [primer portal]",
+          "lat": 41.30245499,
+          "lon": 2.01016084,
+          "municipality": "Gavà",
+          "kind": "Adreça",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:address:2.05116031:41.38253:Carrer de Girona",
+          "name": "Carrer de Girona, Sant Feliu de Llobregat - [primer portal]",
+          "lat": 41.38253,
+          "lon": 2.05116031,
+          "municipality": "Sant Feliu de Llobregat",
+          "kind": "Adreça",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:topo2:2.17087785:41.3948313:Metro Girona",
+          "name": "Metro Girona, Barcelona",
+          "lat": 41.3948313,
+          "lon": 2.17087785,
+          "municipality": "Barcelona",
+          "kind": "Lloc",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        },
+        {
+          "id": "icgc:topo2:2.11577381:41.38921626:Torre Girona",
+          "name": "Torre Girona, Barcelona",
+          "lat": 41.38921626,
+          "lon": 2.11577381,
+          "municipality": "Barcelona",
+          "kind": "Lloc",
+          "source": "https://eines.icgc.cat/geocodificador/autocompletar"
+        }
+      ]
+    },
+    {
+      "query": "zzzxxyy999zzz",
+      "places": []
+    }
+  ]
+}

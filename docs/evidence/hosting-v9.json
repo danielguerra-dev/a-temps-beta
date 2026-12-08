@@ -1,0 +1,9 @@
+{
+  "cpuSeconds": 72.69,
+  "workingSetMiB": 3748.6,
+  "observedAt": "2026-12-07T21:58:06.5915051Z",
+  "scope": "instantanea local posterior a consultas; no benchmark ni prueba ARM",
+  "privateMiB": 3990.2,
+  "heapCap": "6 GiB",
+  "graphBytes": 432285294
+}

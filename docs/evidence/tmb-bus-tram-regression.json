@@ -1,0 +1,1465 @@
+{
+  "observedAt": "2026-12-07T21:57:35.099Z",
+  "request": {
+    "from": {
+      "id": "tmb:2.556.688934",
+      "name": "Zona Universitària - Final de trajecte",
+      "lat": 41.384595,
+      "lon": 2.110914
+    },
+    "to": {
+      "id": "tmb:2.3645.695214",
+      "name": "Metro Onze de Setembre - Final de trajecte",
+      "lat": 41.428163,
+      "lon": 2.19486
+    },
+    "dateTime": "2026-12-08T10:00:00+01:00"
+  },
+  "status": 200,
+  "result": {
+    "itineraries": [
+      {
+        "id": "dd81e5042215ae9b36bfa2c6",
+        "from": {
+          "id": "tmb:2.556.688934",
+          "name": "Zona Universitària - Final de trajecte",
+          "lat": 41.384595,
+          "lon": 2.110914
+        },
+        "to": {
+          "id": "tmb:2.3645.695214",
+          "name": "Metro Onze de Setembre - Final de trajecte",
+          "lat": 41.428163,
+          "lon": 2.19486
+        },
+        "startTime": "2026-12-08T10:06:00+01:00",
+        "endTime": "2026-12-08T10:50:00+01:00",
+        "durationSeconds": 2640,
+        "walkSeconds": 0,
+        "transfers": 0,
+        "legs": [
+          {
+            "id": "rO0ABXdwABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAGXRtYjoyLjIwNi4yMi4zNDc1NDU0LjI5OTUACjIwMjYtMTItMDgAAAAAAAAAHgAQdG1iOjIuNTU2LjY4ODkzNAARdG1iOjIuMzY0NS42OTUyMTQAAA==",
+            "mode": "BUS",
+            "from": {
+              "id": "tmb:2.556.688934",
+              "name": "Zona Universitària - Final de trajecte",
+              "lat": 41.384595,
+              "lon": 2.110914,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "tmb:2.3645.695214",
+              "name": "Metro Onze de Setembre - Final de trajecte",
+              "lat": 41.428163,
+              "lon": 2.19486,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:06:00+01:00",
+            "endTime": "2026-12-08T10:50:00+01:00",
+            "durationSeconds": 2640,
+            "distanceMeters": 10057,
+            "routeName": "H6",
+            "operator": "TMB",
+            "agencyId": "tmb:tmb",
+            "routeId": "tmb:2.206.2995",
+            "tripId": "tmb:2.206.22.3475454.2995",
+            "directionId": 0,
+            "serviceDate": "2026-12-08",
+            "stopIds": [
+              "tmb:2.556.688934",
+              "tmb:2.3233.688301",
+              "tmb:2.3222.688303",
+              "tmb:2.3234.688305",
+              "tmb:2.3223.688307",
+              "tmb:2.481.679483",
+              "tmb:2.516.674734",
+              "tmb:2.940.688223",
+              "tmb:2.1938.675991",
+              "tmb:2.1939.691788",
+              "tmb:2.934.691792",
+              "tmb:2.96.691794",
+              "tmb:2.1742.691796",
+              "tmb:2.1581.682969",
+              "tmb:2.1120.683086",
+              "tmb:2.3566.694227",
+              "tmb:2.505.693450",
+              "tmb:2.368.693445",
+              "tmb:2.3637.695331",
+              "tmb:2.3226.686311",
+              "tmb:2.3227.693975",
+              "tmb:2.3538.693977",
+              "tmb:2.3539.693989",
+              "tmb:2.2758.693991",
+              "tmb:2.1887.685159",
+              "tmb:2.1907.675949",
+              "tmb:2.875.688152",
+              "tmb:2.1339.674546",
+              "tmb:2.1351.694598",
+              "tmb:2.1714.674548",
+              "tmb:2.3645.695214"
+            ],
+            "realtime": false,
+            "headsign": "Onze de Setembre",
+            "platform": null,
+            "geometry": "o|q{Fgh{KBJ@F@DBBBBD@B?DAXMFCDCDGBG@I@I?I?IkAkHMs@w@wEkC_P{@qFuCqQiAgHoDkTiAaHi@mD?AACAAAAA?AAC@yAb@KBI?K?SASG}Aa@_A[_A_@{@]o@[m@[QKmAq@??m@_@MIIKIQGOCICGG]CQAICGCGEECCGECCEAGAGCECGECCGGCCCGiAkC]{@a@_A_@_AQc@S]OYQ[QU[a@}A}Aw@w@k@k@OQGIWo@CEKEC?I?G?ODQF[PKHiDfDMLQNIDOHa@PQFSDS@SAYCMAGAEAEA}AmA]Wm@g@c@_@USo@m@g@e@e@e@s@s@[_@i@k@o@w@W[WYk@w@[a@IKy@eAIIs@y@{@}@e@e@k@k@o@o@SWMQOSQYMQEIU]Ua@c@{@KQMWO]Qa@Sg@Uk@Wq@Uy@GOQy@a@qAOm@Qm@[wAMu@Mw@g@cDMcACOIs@KeAIcAM_BG_AEkAEmAAIAaAAi@Ca@Aa@Ea@?EKgACQGYEQGQESISIUEKKSGMGICEKQMQOS}AqBqCeDCACCECECCCECAAk@eAOe@Oe@U_AQq@}AeGoAaFK_@M]MWQa@}@_BS_@U_@U]i@{@OW]i@Ua@_BkCmC}EGQOe@K]K_@G]G]Im@Em@Go@Cy@MkD?[@[@[BYD[DYFYDOT{@ZwAFQDKLYBGBKJa@D]@CDg@@CBOBi@@S?UAGCc@GmAGq@Iq@Iq@Kq@Ic@SiAMw@Ow@?AOs@U_A[cAW{@[}@k@yAiAgCWi@O]EMAIACCe@AGCIAECGEEwCmE{DyFAAmAgBKOGIIIKKEEGEm@a@GEMKOMGIGG]c@EEeAuAOMMOIKsAcBIIGGGEIEIEIE_@Ke@OyFcBqBa@aAOiBSk@Ac@G{@GgAMiH{@M?M@MBMBIDIFGBIBK@mBDkCFmFHW@}CDO?QAOCQEe@IgBACAAACE?CAC?iA@_H?e@?iB@aH?mA@_E?mFAwC@sA?A?qA@oD?sA@wA?WBWBWBWFUFUFUPa@d@iAJWJYDSDWDWBS?ALaATmBBO@O@I?[?i@?m@?c@A[?AC]Cq@Es@GaAAWCUEYE[G_@Kg@ESKe@CMCOAOAWAW?GAkD",
+            "instructions": []
+          }
+        ],
+        "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap",
+        "fetchedAt": "2026-12-07T21:57:35.093Z",
+        "realtime": false
+      },
+      {
+        "id": "c9366635635ffaac216aedd1",
+        "from": {
+          "id": "tmb:2.556.688934",
+          "name": "Zona Universitària - Final de trajecte",
+          "lat": 41.384595,
+          "lon": 2.110914
+        },
+        "to": {
+          "id": "tmb:2.3645.695214",
+          "name": "Metro Onze de Setembre - Final de trajecte",
+          "lat": 41.428163,
+          "lon": 2.19486
+        },
+        "startTime": "2026-12-08T10:07:21+01:00",
+        "endTime": "2026-12-08T10:51:27+01:00",
+        "durationSeconds": 2646,
+        "walkSeconds": 659,
+        "transfers": 2,
+        "legs": [
+          {
+            "id": "0:2026-12-08T10:07:21+01:00",
+            "mode": "WALK",
+            "from": {
+              "id": "Origen 1",
+              "name": "Zona Universitària - Final de trajecte",
+              "lat": 41.384595,
+              "lon": 2.110914,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "tmb:1.314",
+              "name": "Zona Universitària",
+              "lat": 41.384115,
+              "lon": 2.111179,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:07:21+01:00",
+            "endTime": "2026-12-08T10:09:55+01:00",
+            "durationSeconds": 154,
+            "distanceMeters": 117.25,
+            "serviceDate": null,
+            "stopIds": [
+              "tmb:1.314"
+            ],
+            "realtime": false,
+            "headsign": null,
+            "geometry": "q|q{Fgh{K?BBHDCBAZE@OEUOm@AO????fAn@",
+            "instructions": [
+              "Comença per Avinguda Diagonal (lateral muntanya) · 6 m",
+              "Gira a l’esquerra per Avinguda Diagonal · 59 m",
+              "Continua · 7 m",
+              "Continua · 1 m",
+              "Continua per Parc Cervantes · 0 m",
+              "Continua per Accés per Parc Cervantes · 45 m"
+            ]
+          },
+          {
+            "id": "rO0ABXdYABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAEHRtYjoxLjMuMTE5NDAyMDgACjIwMjYtMTItMDgAAAAAAAAABQAJdG1iOjEuMzE0AAl0bWI6MS4zMTkAAA==",
+            "mode": "SUBWAY",
+            "from": {
+              "id": "tmb:1.314",
+              "name": "Zona Universitària",
+              "lat": 41.384115,
+              "lon": 2.111179,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "tmb:1.319",
+              "name": "Sants Estació",
+              "lat": 41.381598,
+              "lon": 2.140992,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:09:55+01:00",
+            "endTime": "2026-12-08T10:17:34+01:00",
+            "durationSeconds": 459,
+            "distanceMeters": 3111,
+            "routeName": "L3",
+            "operator": "TMB",
+            "agencyId": "tmb:tmb",
+            "routeId": "tmb:1.3.1",
+            "tripId": "tmb:1.3.11940208",
+            "directionId": 0,
+            "serviceDate": "2026-12-08",
+            "stopIds": [
+              "tmb:1.314",
+              "tmb:1.315",
+              "tmb:1.316",
+              "tmb:1.317",
+              "tmb:1.318",
+              "tmb:1.319"
+            ],
+            "realtime": false,
+            "headsign": "Trinitat Nova",
+            "platform": null,
+            "geometry": "uyq{Fyi{K}@qFiBgL]wBcBeKkAgHmJkl@YiBQaAGg@C]?EAe@@c@Be@Fc@Fc@La@L_@P[R[JMHINMXSNKrFiDb@Yn@[FEbHaD`Bs@d@SVK`EsAPGZMZQ^UTSRWPYN]JWJa@Ha@Fe@Bc@?e@?_@AYCQAGGg@AIKg@GUgBoGmCwJIUG_@CKGc@AUCc@?c@@QBe@Dc@Hc@J_@JYDKFKTa@LQrC{D",
+            "instructions": []
+          },
+          {
+            "id": "2:2026-12-08T10:17:34+01:00",
+            "mode": "WALK",
+            "from": {
+              "id": "tmb:1.319",
+              "name": "Sants Estació",
+              "lat": 41.381598,
+              "lon": 2.140992,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "tmb:1.518",
+              "name": "Sants Estació",
+              "lat": 41.379955,
+              "lon": 2.140398,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:17:34+01:00",
+            "endTime": "2026-12-08T10:18:19+01:00",
+            "durationSeconds": 45,
+            "distanceMeters": 189.3,
+            "serviceDate": null,
+            "stopIds": [
+              "tmb:1.319",
+              "tmb:1.518"
+            ],
+            "realtime": false,
+            "headsign": null,
+            "platform": null,
+            "geometry": "}iq{FedaLfIvB",
+            "instructions": [
+              "Continua per Correspondència L3 - L5 · 189 m"
+            ]
+          },
+          {
+            "id": "rO0ABXdYABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAEHRtYjoxLjUuMTE5NDA2MzkACjIwMjYtMTItMDgAAAAKAAAAEgAJdG1iOjEuNTE4AAl0bWI6MS41MjYAAA==",
+            "mode": "SUBWAY",
+            "from": {
+              "id": "tmb:1.518",
+              "name": "Sants Estació",
+              "lat": 41.379955,
+              "lon": 2.140398,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "tmb:1.526",
+              "name": "La Sagrera",
+              "lat": 41.421296,
+              "lon": 2.186582,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:21:52+01:00",
+            "endTime": "2026-12-08T10:35:17+01:00",
+            "durationSeconds": 805,
+            "distanceMeters": 6253,
+            "routeName": "L5",
+            "operator": "TMB",
+            "agencyId": "tmb:tmb",
+            "routeId": "tmb:1.5.1",
+            "tripId": "tmb:1.5.11940639",
+            "directionId": 0,
+            "serviceDate": "2026-12-08",
+            "stopIds": [
+              "tmb:1.518",
+              "tmb:1.519",
+              "tmb:1.520",
+              "tmb:1.521",
+              "tmb:1.522",
+              "tmb:1.523",
+              "tmb:1.524",
+              "tmb:1.525",
+              "tmb:1.526"
+            ],
+            "realtime": false,
+            "headsign": "Vall d'Hebron",
+            "platform": null,
+            "geometry": "u_q{Fm`aLsB}EQ]IQGIQUSSCCWQ[OOIcCy@QG[QGEKGSSOMGKmKqOsEyGi@w@aCcDQUW]qK{OoO}TcEeGgDaF}@oAsEwG_DoEi@w@o@eAWa@k@u@_@g@_@g@wAsB]i@_@s@]u@[y@Yy@U{@S}@Mo@EUoAcIKi@IWM_@GMKSIOoAgBo]yg@mAgBOSSOUKGCOGUCQAMA{JFu@@{ITK?Q?OA[EYI[KWQWSMMMMMOiDcFmAeBaAsAkA_BmM_Qm@y@U]mBuC_BaCy@oAeJuN[i@]c@i@y@k@{@QSMOUSWOYMYIQCYC[AcC?i@?mBCiB?",
+            "instructions": []
+          },
+          {
+            "id": "4:2026-12-08T10:35:17+01:00",
+            "mode": "WALK",
+            "from": {
+              "id": "tmb:1.526",
+              "name": "La Sagrera",
+              "lat": 41.421296,
+              "lon": 2.186582,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "tmb:1.930",
+              "name": "La Sagrera",
+              "lat": 41.420494,
+              "lon": 2.186723,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:35:17+01:00",
+            "endTime": "2026-12-08T10:36:47+01:00",
+            "durationSeconds": 90,
+            "distanceMeters": 89.95,
+            "serviceDate": null,
+            "stopIds": [
+              "tmb:1.526",
+              "tmb:1.930"
+            ],
+            "realtime": false,
+            "headsign": null,
+            "platform": null,
+            "geometry": "aby{FcajL~C[",
+            "instructions": [
+              "Continua per Correspondència L5 - L9NL10N · 90 m"
+            ]
+          },
+          {
+            "id": "rO0ABXdZABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAEXRtYjoxLjk0LjEwNzgwMjUyAAoyMDI2LTEyLTA4AAAAAAAAAAEACXRtYjoxLjkzMAAJdG1iOjEuOTMyAAA=",
+            "mode": "SUBWAY",
+            "from": {
+              "id": "tmb:1.930",
+              "name": "La Sagrera",
+              "lat": 41.420494,
+              "lon": 2.186723,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "tmb:1.932",
+              "name": "Onze de Setembre",
+              "lat": 41.429559,
+              "lon": 2.193564,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:42:39+01:00",
+            "endTime": "2026-12-08T10:45:17+01:00",
+            "durationSeconds": 158,
+            "distanceMeters": 1563,
+            "routeName": "L9N",
+            "operator": "TMB",
+            "agencyId": "tmb:tmb",
+            "routeId": "tmb:1.94.1",
+            "tripId": "tmb:1.94.10780252",
+            "directionId": 0,
+            "serviceDate": "2026-12-08",
+            "stopIds": [
+              "tmb:1.930",
+              "tmb:1.932"
+            ],
+            "realtime": false,
+            "headsign": "Can Zam",
+            "platform": null,
+            "geometry": "a}x{F_bjLf@yAXcATq@Rq@Ps@Pu@Ju@Fu@Dw@@q@@q@Co@Cm@Go@Ks@Mm@Mm@Qk@Sg@Ui@Ue@[c@Y_@_@_@_@[]Ua@W_@Oa@Ma@KoSoEc@Ic@Cc@?e@?c@Bc@Ha@Lc@RcA`@YH[F[DcD^i@Bi@Bi@@uD?",
+            "instructions": []
+          },
+          {
+            "id": "6:2026-12-08T10:45:17+01:00",
+            "mode": "WALK",
+            "from": {
+              "id": "tmb:1.932",
+              "name": "Onze de Setembre",
+              "lat": 41.429559,
+              "lon": 2.193564,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "Destinació 7",
+              "name": "Metro Onze de Setembre - Final de trajecte",
+              "lat": 41.428163,
+              "lon": 2.19486,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:45:17+01:00",
+            "endTime": "2026-12-08T10:51:27+01:00",
+            "durationSeconds": 370,
+            "distanceMeters": 385.27,
+            "serviceDate": null,
+            "stopIds": [
+              "tmb:1.932"
+            ],
+            "realtime": false,
+            "headsign": null,
+            "platform": null,
+            "geometry": "uuz{FwlkLy@r@???DG?G?@[Bo@?G@ShBJX@f@@~BFN@?A@A?C?E?y@B?B?J?D?BA?A?i@A}AA[",
+            "instructions": [
+              "Continua per Sortida per Onze de Setembre · 39 m",
+              "Continua per Onze de Setembre · 0 m",
+              "Continua · 2 m",
+              "Gira a la dreta · 9 m",
+              "Gira a la dreta per Rambla de l'Onze de Setembre · 31 m",
+              "Continua per Carrer de Virgili · 12 m",
+              "Gira a la dreta per Carrer de Virgili · 175 m",
+              "Gira a l’esquerra per Carrer del Pare Manyanet · 116 m"
+            ]
+          }
+        ],
+        "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap",
+        "fetchedAt": "2026-12-07T21:57:35.093Z",
+        "realtime": false
+      },
+      {
+        "id": "75baf17357fba3beb9535212",
+        "from": {
+          "id": "tmb:2.556.688934",
+          "name": "Zona Universitària - Final de trajecte",
+          "lat": 41.384595,
+          "lon": 2.110914
+        },
+        "to": {
+          "id": "tmb:2.3645.695214",
+          "name": "Metro Onze de Setembre - Final de trajecte",
+          "lat": 41.428163,
+          "lon": 2.19486
+        },
+        "startTime": "2026-12-08T10:07:21+01:00",
+        "endTime": "2026-12-08T10:52:57+01:00",
+        "durationSeconds": 2736,
+        "walkSeconds": 1259,
+        "transfers": 1,
+        "legs": [
+          {
+            "id": "0:2026-12-08T10:07:21+01:00",
+            "mode": "WALK",
+            "from": {
+              "id": "Origen 1",
+              "name": "Zona Universitària - Final de trajecte",
+              "lat": 41.384595,
+              "lon": 2.110914,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "tmb:1.314",
+              "name": "Zona Universitària",
+              "lat": 41.384115,
+              "lon": 2.111179,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:07:21+01:00",
+            "endTime": "2026-12-08T10:09:55+01:00",
+            "durationSeconds": 154,
+            "distanceMeters": 117.25,
+            "serviceDate": null,
+            "stopIds": [
+              "tmb:1.314"
+            ],
+            "realtime": false,
+            "headsign": null,
+            "geometry": "q|q{Fgh{K?BBHDCBAZE@OEUOm@AO????fAn@",
+            "instructions": [
+              "Comença per Avinguda Diagonal (lateral muntanya) · 6 m",
+              "Gira a l’esquerra per Avinguda Diagonal · 59 m",
+              "Continua · 7 m",
+              "Continua · 1 m",
+              "Continua per Parc Cervantes · 0 m",
+              "Continua per Accés per Parc Cervantes · 45 m"
+            ]
+          },
+          {
+            "id": "rO0ABXdYABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAEHRtYjoxLjMuMTE5NDAyMDgACjIwMjYtMTItMDgAAAAAAAAABQAJdG1iOjEuMzE0AAl0bWI6MS4zMTkAAA==",
+            "mode": "SUBWAY",
+            "from": {
+              "id": "tmb:1.314",
+              "name": "Zona Universitària",
+              "lat": 41.384115,
+              "lon": 2.111179,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "tmb:1.319",
+              "name": "Sants Estació",
+              "lat": 41.381598,
+              "lon": 2.140992,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:09:55+01:00",
+            "endTime": "2026-12-08T10:17:34+01:00",
+            "durationSeconds": 459,
+            "distanceMeters": 3111,
+            "routeName": "L3",
+            "operator": "TMB",
+            "agencyId": "tmb:tmb",
+            "routeId": "tmb:1.3.1",
+            "tripId": "tmb:1.3.11940208",
+            "directionId": 0,
+            "serviceDate": "2026-12-08",
+            "stopIds": [
+              "tmb:1.314",
+              "tmb:1.315",
+              "tmb:1.316",
+              "tmb:1.317",
+              "tmb:1.318",
+              "tmb:1.319"
+            ],
+            "realtime": false,
+            "headsign": "Trinitat Nova",
+            "platform": null,
+            "geometry": "uyq{Fyi{K}@qFiBgL]wBcBeKkAgHmJkl@YiBQaAGg@C]?EAe@@c@Be@Fc@Fc@La@L_@P[R[JMHINMXSNKrFiDb@Yn@[FEbHaD`Bs@d@SVK`EsAPGZMZQ^UTSRWPYN]JWJa@Ha@Fe@Bc@?e@?_@AYCQAGGg@AIKg@GUgBoGmCwJIUG_@CKGc@AUCc@?c@@QBe@Dc@Hc@J_@JYDKFKTa@LQrC{D",
+            "instructions": []
+          },
+          {
+            "id": "2:2026-12-08T10:17:34+01:00",
+            "mode": "WALK",
+            "from": {
+              "id": "tmb:1.319",
+              "name": "Sants Estació",
+              "lat": 41.381598,
+              "lon": 2.140992,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "tmb:1.518",
+              "name": "Sants Estació",
+              "lat": 41.379955,
+              "lon": 2.140398,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:17:34+01:00",
+            "endTime": "2026-12-08T10:18:19+01:00",
+            "durationSeconds": 45,
+            "distanceMeters": 189.3,
+            "serviceDate": null,
+            "stopIds": [
+              "tmb:1.319",
+              "tmb:1.518"
+            ],
+            "realtime": false,
+            "headsign": null,
+            "platform": null,
+            "geometry": "}iq{FedaLfIvB",
+            "instructions": [
+              "Continua per Correspondència L3 - L5 · 189 m"
+            ]
+          },
+          {
+            "id": "rO0ABXdYABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAEHRtYjoxLjUuMTE5NDA2MzkACjIwMjYtMTItMDgAAAAKAAAAEgAJdG1iOjEuNTE4AAl0bWI6MS41MjYAAA==",
+            "mode": "SUBWAY",
+            "from": {
+              "id": "tmb:1.518",
+              "name": "Sants Estació",
+              "lat": 41.379955,
+              "lon": 2.140398,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "tmb:1.526",
+              "name": "La Sagrera",
+              "lat": 41.421296,
+              "lon": 2.186582,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:21:52+01:00",
+            "endTime": "2026-12-08T10:35:17+01:00",
+            "durationSeconds": 805,
+            "distanceMeters": 6253,
+            "routeName": "L5",
+            "operator": "TMB",
+            "agencyId": "tmb:tmb",
+            "routeId": "tmb:1.5.1",
+            "tripId": "tmb:1.5.11940639",
+            "directionId": 0,
+            "serviceDate": "2026-12-08",
+            "stopIds": [
+              "tmb:1.518",
+              "tmb:1.519",
+              "tmb:1.520",
+              "tmb:1.521",
+              "tmb:1.522",
+              "tmb:1.523",
+              "tmb:1.524",
+              "tmb:1.525",
+              "tmb:1.526"
+            ],
+            "realtime": false,
+            "headsign": "Vall d'Hebron",
+            "platform": null,
+            "geometry": "u_q{Fm`aLsB}EQ]IQGIQUSSCCWQ[OOIcCy@QG[QGEKGSSOMGKmKqOsEyGi@w@aCcDQUW]qK{OoO}TcEeGgDaF}@oAsEwG_DoEi@w@o@eAWa@k@u@_@g@_@g@wAsB]i@_@s@]u@[y@Yy@U{@S}@Mo@EUoAcIKi@IWM_@GMKSIOoAgBo]yg@mAgBOSSOUKGCOGUCQAMA{JFu@@{ITK?Q?OA[EYI[KWQWSMMMMMOiDcFmAeBaAsAkA_BmM_Qm@y@U]mBuC_BaCy@oAeJuN[i@]c@i@y@k@{@QSMOUSWOYMYIQCYC[AcC?i@?mBCiB?",
+            "instructions": []
+          },
+          {
+            "id": "4:2026-12-08T10:35:17+01:00",
+            "mode": "WALK",
+            "from": {
+              "id": "tmb:1.526",
+              "name": "La Sagrera",
+              "lat": 41.421296,
+              "lon": 2.186582,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "Destinació 5",
+              "name": "Metro Onze de Setembre - Final de trajecte",
+              "lat": 41.428163,
+              "lon": 2.19486,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:35:17+01:00",
+            "endTime": "2026-12-08T10:52:57+01:00",
+            "durationSeconds": 1060,
+            "distanceMeters": 1421.3,
+            "serviceDate": null,
+            "stopIds": [
+              "tmb:1.526"
+            ],
+            "realtime": false,
+            "headsign": null,
+            "platform": null,
+            "geometry": "aby{FcajLuEmAmCy@?@ANG@G?K?U@_@@Y?u@DE?G@QBYDOE{ADmA@AEKyA?EAMAE[mE?OAWEAKEqAk@UICA?A@GC?CAABCA_@M]MAA?ENs@BK?C@ILq@Lm@DMBMT{AE?K@??GABO@OLALsA@MQCSAuAB[??A?C?I?IeACK?oBDM?CGOuBCa@AMUuAMu@EWGY?QAGAe@?I?E?I?CE?AI?A?i@A}AA[",
+            "instructions": [
+              "Continua per Correspondència L5 - L1 · 124 m",
+              "Continua per Sortida per Jardins d'Elx · 82 m",
+              "Continua per Ascensor - Jardins d'Elx · 0 m",
+              "Continua · 6 m",
+              "Gira a la dreta per Avinguda Meridiana · 227 m",
+              "Gira a la dreta per Carrer de les Antilles · 145 m",
+              "Continua per Carrer d'Antonio Ricardos · 137 m",
+              "Gira a la dreta per Carrer de Portugal · 31 m",
+              "Continua per Carrer de Cortit · 6 m",
+              "Continua per Carrer de Portugal · 97 m",
+              "Gira a l’esquerra per Carrer de Portugal · 80 m",
+              "Gira a l’esquerra per Carrer de Berenguer de Palou · 212 m",
+              "Gira a la dreta per Carrer del Pare Manyanet · 54 m",
+              "Continua per Plaça d'Albert Badia i Mur · 131 m",
+              "Continua per Carrer de Bonaventura Gispert · 17 m",
+              "Gira a la dreta per Carrer del Pare Manyanet · 73 m"
+            ]
+          }
+        ],
+        "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap",
+        "fetchedAt": "2026-12-07T21:57:35.093Z",
+        "realtime": false
+      },
+      {
+        "id": "5ebc2eb71030eae382e57148",
+        "from": {
+          "id": "tmb:2.556.688934",
+          "name": "Zona Universitària - Final de trajecte",
+          "lat": 41.384595,
+          "lon": 2.110914
+        },
+        "to": {
+          "id": "tmb:2.3645.695214",
+          "name": "Metro Onze de Setembre - Final de trajecte",
+          "lat": 41.428163,
+          "lon": 2.19486
+        },
+        "startTime": "2026-12-08T10:14:46+01:00",
+        "endTime": "2026-12-08T11:00:00+01:00",
+        "durationSeconds": 2714,
+        "walkSeconds": 659,
+        "transfers": 2,
+        "legs": [
+          {
+            "id": "0:2026-12-08T10:14:46+01:00",
+            "mode": "WALK",
+            "from": {
+              "id": "Origen 1",
+              "name": "Zona Universitària - Final de trajecte",
+              "lat": 41.384595,
+              "lon": 2.110914,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "tmb:1.314",
+              "name": "Zona Universitària",
+              "lat": 41.384115,
+              "lon": 2.111179,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:14:46+01:00",
+            "endTime": "2026-12-08T10:17:20+01:00",
+            "durationSeconds": 154,
+            "distanceMeters": 117.25,
+            "serviceDate": null,
+            "stopIds": [
+              "tmb:1.314"
+            ],
+            "realtime": false,
+            "headsign": null,
+            "geometry": "q|q{Fgh{K?BBHDCBAZE@OEUOm@AO????fAn@",
+            "instructions": [
+              "Comença per Avinguda Diagonal (lateral muntanya) · 6 m",
+              "Gira a l’esquerra per Avinguda Diagonal · 59 m",
+              "Continua · 7 m",
+              "Continua · 1 m",
+              "Continua per Parc Cervantes · 0 m",
+              "Continua per Accés per Parc Cervantes · 45 m"
+            ]
+          },
+          {
+            "id": "rO0ABXdYABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAEHRtYjoxLjMuMTE5NDAyMjgACjIwMjYtMTItMDgAAAAAAAAABQAJdG1iOjEuMzE0AAl0bWI6MS4zMTkAAA==",
+            "mode": "SUBWAY",
+            "from": {
+              "id": "tmb:1.314",
+              "name": "Zona Universitària",
+              "lat": 41.384115,
+              "lon": 2.111179,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "tmb:1.319",
+              "name": "Sants Estació",
+              "lat": 41.381598,
+              "lon": 2.140992,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:17:20+01:00",
+            "endTime": "2026-12-08T10:24:59+01:00",
+            "durationSeconds": 459,
+            "distanceMeters": 3111,
+            "routeName": "L3",
+            "operator": "TMB",
+            "agencyId": "tmb:tmb",
+            "routeId": "tmb:1.3.1",
+            "tripId": "tmb:1.3.11940228",
+            "directionId": 0,
+            "serviceDate": "2026-12-08",
+            "stopIds": [
+              "tmb:1.314",
+              "tmb:1.315",
+              "tmb:1.316",
+              "tmb:1.317",
+              "tmb:1.318",
+              "tmb:1.319"
+            ],
+            "realtime": false,
+            "headsign": "Trinitat Nova",
+            "platform": null,
+            "geometry": "uyq{Fyi{K}@qFiBgL]wBcBeKkAgHmJkl@YiBQaAGg@C]?EAe@@c@Be@Fc@Fc@La@L_@P[R[JMHINMXSNKrFiDb@Yn@[FEbHaD`Bs@d@SVK`EsAPGZMZQ^UTSRWPYN]JWJa@Ha@Fe@Bc@?e@?_@AYCQAGGg@AIKg@GUgBoGmCwJIUG_@CKGc@AUCc@?c@@QBe@Dc@Hc@J_@JYDKFKTa@LQrC{D",
+            "instructions": []
+          },
+          {
+            "id": "2:2026-12-08T10:24:59+01:00",
+            "mode": "WALK",
+            "from": {
+              "id": "tmb:1.319",
+              "name": "Sants Estació",
+              "lat": 41.381598,
+              "lon": 2.140992,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "tmb:1.518",
+              "name": "Sants Estació",
+              "lat": 41.379955,
+              "lon": 2.140398,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:24:59+01:00",
+            "endTime": "2026-12-08T10:25:44+01:00",
+            "durationSeconds": 45,
+            "distanceMeters": 189.3,
+            "serviceDate": null,
+            "stopIds": [
+              "tmb:1.319",
+              "tmb:1.518"
+            ],
+            "realtime": false,
+            "headsign": null,
+            "platform": null,
+            "geometry": "}iq{FedaLfIvB",
+            "instructions": [
+              "Continua per Correspondència L3 - L5 · 189 m"
+            ]
+          },
+          {
+            "id": "rO0ABXdYABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAEHRtYjoxLjUuMTE5NDA2ODIACjIwMjYtMTItMDgAAAAKAAAAEgAJdG1iOjEuNTE4AAl0bWI6MS41MjYAAA==",
+            "mode": "SUBWAY",
+            "from": {
+              "id": "tmb:1.518",
+              "name": "Sants Estació",
+              "lat": 41.379955,
+              "lon": 2.140398,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "tmb:1.526",
+              "name": "La Sagrera",
+              "lat": 41.421296,
+              "lon": 2.186582,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:33:26+01:00",
+            "endTime": "2026-12-08T10:46:51+01:00",
+            "durationSeconds": 805,
+            "distanceMeters": 6253,
+            "routeName": "L5",
+            "operator": "TMB",
+            "agencyId": "tmb:tmb",
+            "routeId": "tmb:1.5.1",
+            "tripId": "tmb:1.5.11940682",
+            "directionId": 0,
+            "serviceDate": "2026-12-08",
+            "stopIds": [
+              "tmb:1.518",
+              "tmb:1.519",
+              "tmb:1.520",
+              "tmb:1.521",
+              "tmb:1.522",
+              "tmb:1.523",
+              "tmb:1.524",
+              "tmb:1.525",
+              "tmb:1.526"
+            ],
+            "realtime": false,
+            "headsign": "Vall d'Hebron",
+            "platform": null,
+            "geometry": "u_q{Fm`aLsB}EQ]IQGIQUSSCCWQ[OOIcCy@QG[QGEKGSSOMGKmKqOsEyGi@w@aCcDQUW]qK{OoO}TcEeGgDaF}@oAsEwG_DoEi@w@o@eAWa@k@u@_@g@_@g@wAsB]i@_@s@]u@[y@Yy@U{@S}@Mo@EUoAcIKi@IWM_@GMKSIOoAgBo]yg@mAgBOSSOUKGCOGUCQAMA{JFu@@{ITK?Q?OA[EYI[KWQWSMMMMMOiDcFmAeBaAsAkA_BmM_Qm@y@U]mBuC_BaCy@oAeJuN[i@]c@i@y@k@{@QSMOUSWOYMYIQCYC[AcC?i@?mBCiB?",
+            "instructions": []
+          },
+          {
+            "id": "4:2026-12-08T10:46:51+01:00",
+            "mode": "WALK",
+            "from": {
+              "id": "tmb:1.526",
+              "name": "La Sagrera",
+              "lat": 41.421296,
+              "lon": 2.186582,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "tmb:1.930",
+              "name": "La Sagrera",
+              "lat": 41.420494,
+              "lon": 2.186723,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:46:51+01:00",
+            "endTime": "2026-12-08T10:48:21+01:00",
+            "durationSeconds": 90,
+            "distanceMeters": 89.95,
+            "serviceDate": null,
+            "stopIds": [
+              "tmb:1.526",
+              "tmb:1.930"
+            ],
+            "realtime": false,
+            "headsign": null,
+            "platform": null,
+            "geometry": "aby{FcajL~C[",
+            "instructions": [
+              "Continua per Correspondència L5 - L9NL10N · 90 m"
+            ]
+          },
+          {
+            "id": "rO0ABXdZABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAEXRtYjoxLjk0LjEwNzgwNDc0AAoyMDI2LTEyLTA4AAAAAAAAAAEACXRtYjoxLjkzMAAJdG1iOjEuOTMyAAA=",
+            "mode": "SUBWAY",
+            "from": {
+              "id": "tmb:1.930",
+              "name": "La Sagrera",
+              "lat": 41.420494,
+              "lon": 2.186723,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "tmb:1.932",
+              "name": "Onze de Setembre",
+              "lat": 41.429559,
+              "lon": 2.193564,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:51:12+01:00",
+            "endTime": "2026-12-08T10:53:50+01:00",
+            "durationSeconds": 158,
+            "distanceMeters": 1563,
+            "routeName": "L9N",
+            "operator": "TMB",
+            "agencyId": "tmb:tmb",
+            "routeId": "tmb:1.94.1",
+            "tripId": "tmb:1.94.10780474",
+            "directionId": 0,
+            "serviceDate": "2026-12-08",
+            "stopIds": [
+              "tmb:1.930",
+              "tmb:1.932"
+            ],
+            "realtime": false,
+            "headsign": "Can Zam",
+            "platform": null,
+            "geometry": "a}x{F_bjLf@yAXcATq@Rq@Ps@Pu@Ju@Fu@Dw@@q@@q@Co@Cm@Go@Ks@Mm@Mm@Qk@Sg@Ui@Ue@[c@Y_@_@_@_@[]Ua@W_@Oa@Ma@KoSoEc@Ic@Cc@?e@?c@Bc@Ha@Lc@RcA`@YH[F[DcD^i@Bi@Bi@@uD?",
+            "instructions": []
+          },
+          {
+            "id": "6:2026-12-08T10:53:50+01:00",
+            "mode": "WALK",
+            "from": {
+              "id": "tmb:1.932",
+              "name": "Onze de Setembre",
+              "lat": 41.429559,
+              "lon": 2.193564,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "Destinació 7",
+              "name": "Metro Onze de Setembre - Final de trajecte",
+              "lat": 41.428163,
+              "lon": 2.19486,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:53:50+01:00",
+            "endTime": "2026-12-08T11:00:00+01:00",
+            "durationSeconds": 370,
+            "distanceMeters": 385.27,
+            "serviceDate": null,
+            "stopIds": [
+              "tmb:1.932"
+            ],
+            "realtime": false,
+            "headsign": null,
+            "platform": null,
+            "geometry": "uuz{FwlkLy@r@???DG?G?@[Bo@?G@ShBJX@f@@~BFN@?A@A?C?E?y@B?B?J?D?BA?A?i@A}AA[",
+            "instructions": [
+              "Continua per Sortida per Onze de Setembre · 39 m",
+              "Continua per Onze de Setembre · 0 m",
+              "Continua · 2 m",
+              "Gira a la dreta · 9 m",
+              "Gira a la dreta per Rambla de l'Onze de Setembre · 31 m",
+              "Continua per Carrer de Virgili · 12 m",
+              "Gira a la dreta per Carrer de Virgili · 175 m",
+              "Gira a l’esquerra per Carrer del Pare Manyanet · 116 m"
+            ]
+          }
+        ],
+        "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap",
+        "fetchedAt": "2026-12-07T21:57:35.093Z",
+        "realtime": false
+      },
+      {
+        "id": "57f2edbffe495d8b3a415148",
+        "from": {
+          "id": "tmb:2.556.688934",
+          "name": "Zona Universitària - Final de trajecte",
+          "lat": 41.384595,
+          "lon": 2.110914
+        },
+        "to": {
+          "id": "tmb:2.3645.695214",
+          "name": "Metro Onze de Setembre - Final de trajecte",
+          "lat": 41.428163,
+          "lon": 2.19486
+        },
+        "startTime": "2026-12-08T10:15:32+01:00",
+        "endTime": "2026-12-08T11:00:00+01:00",
+        "durationSeconds": 2668,
+        "walkSeconds": 779,
+        "transfers": 2,
+        "legs": [
+          {
+            "id": "0:2026-12-08T10:15:32+01:00",
+            "mode": "WALK",
+            "from": {
+              "id": "Origen 1",
+              "name": "Zona Universitària - Final de trajecte",
+              "lat": 41.384595,
+              "lon": 2.110914,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "tmb:1.918",
+              "name": "Zona Universitària",
+              "lat": 41.383742,
+              "lon": 2.111621,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:15:32+01:00",
+            "endTime": "2026-12-08T10:18:51+01:00",
+            "durationSeconds": 199,
+            "distanceMeters": 172.74,
+            "serviceDate": null,
+            "stopIds": [
+              "tmb:1.918"
+            ],
+            "realtime": false,
+            "headsign": null,
+            "geometry": "q|q{Fgh{K?BBHDCBAZE@OEUOm@AO????fAn@hAyA",
+            "instructions": [
+              "Comença per Avinguda Diagonal (lateral muntanya) · 6 m",
+              "Gira a l’esquerra per Avinguda Diagonal · 59 m",
+              "Continua · 7 m",
+              "Continua · 1 m",
+              "Continua per Parc Cervantes · 0 m",
+              "Continua per Accés per Parc Cervantes · 45 m",
+              "Continua per Correspondència L3 - L9S · 56 m"
+            ]
+          },
+          {
+            "id": "rO0ABXdZABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAEXRtYjoxLjkxLjExMTUzNTIwAAoyMDI2LTEyLTA4AAAAAAAAAAEACXRtYjoxLjkxOAAJdG1iOjEuOTE2AAA=",
+            "mode": "SUBWAY",
+            "from": {
+              "id": "tmb:1.918",
+              "name": "Zona Universitària",
+              "lat": 41.383742,
+              "lon": 2.111621,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "tmb:1.916",
+              "name": "Collblanc",
+              "lat": 41.376056,
+              "lon": 2.118397,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:18:51+01:00",
+            "endTime": "2026-12-08T10:20:31+01:00",
+            "durationSeconds": 100,
+            "distanceMeters": 1143,
+            "routeName": "L9S",
+            "operator": "TMB",
+            "agencyId": "tmb:tmb",
+            "routeId": "tmb:1.91.1",
+            "tripId": "tmb:1.91.11153520",
+            "directionId": 1,
+            "serviceDate": "2026-12-08",
+            "stopIds": [
+              "tmb:1.918",
+              "tmb:1.916"
+            ],
+            "realtime": false,
+            "headsign": "Aeroport T1",
+            "platform": null,
+            "geometry": "kwq{Fsl{KxCeB^WTONKJGTSTSRUTUPWNSNUNWP[JWLYFQHUFSFULa@Li@fCyKH[HWBIL_@L]N]P[P[RYRYRUTUVUVQVQVOXMXKXIZIXEZEZAXAZ?\\@\\BTBXBrGv@",
+            "instructions": []
+          },
+          {
+            "id": "2:2026-12-08T10:20:31+01:00",
+            "mode": "WALK",
+            "from": {
+              "id": "tmb:1.916",
+              "name": "Collblanc",
+              "lat": 41.376056,
+              "lon": 2.118397,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "tmb:1.515",
+              "name": "Collblanc",
+              "lat": 41.375743,
+              "lon": 2.119195,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:20:31+01:00",
+            "endTime": "2026-12-08T10:22:31+01:00",
+            "durationSeconds": 120,
+            "distanceMeters": 75.13,
+            "serviceDate": null,
+            "stopIds": [
+              "tmb:1.916",
+              "tmb:1.515"
+            ],
+            "realtime": false,
+            "headsign": null,
+            "platform": null,
+            "geometry": "igp{F}v|K|@_D",
+            "instructions": [
+              "Continua per Correspondència L9SL10S - L5 · 75 m"
+            ]
+          },
+          {
+            "id": "rO0ABXdYABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAEHRtYjoxLjUuMTE5NDA2ODIACjIwMjYtMTItMDgAAAAHAAAAEgAJdG1iOjEuNTE1AAl0bWI6MS41MjYAAA==",
+            "mode": "SUBWAY",
+            "from": {
+              "id": "tmb:1.515",
+              "name": "Collblanc",
+              "lat": 41.375743,
+              "lon": 2.119195,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "tmb:1.526",
+              "name": "La Sagrera",
+              "lat": 41.421296,
+              "lon": 2.186582,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:28:35+01:00",
+            "endTime": "2026-12-08T10:46:51+01:00",
+            "durationSeconds": 1096,
+            "distanceMeters": 8247,
+            "routeName": "L5",
+            "operator": "TMB",
+            "agencyId": "tmb:tmb",
+            "routeId": "tmb:1.5.1",
+            "tripId": "tmb:1.5.11940682",
+            "directionId": 0,
+            "serviceDate": "2026-12-08",
+            "stopIds": [
+              "tmb:1.515",
+              "tmb:1.516",
+              "tmb:1.517",
+              "tmb:1.518",
+              "tmb:1.519",
+              "tmb:1.520",
+              "tmb:1.521",
+              "tmb:1.522",
+              "tmb:1.523",
+              "tmb:1.524",
+              "tmb:1.525",
+              "tmb:1.526"
+            ],
+            "realtime": false,
+            "headsign": "Vall d'Hebron",
+            "platform": null,
+            "geometry": "kep{F}{|KB{G@wCXud@Zog@?e@?KC_@E_@AIAGIc@EOYeA[kAMc@EMKWIMS]QQ{AyA[]yFaHKKEESOWQSIo@UGCMGWOUSUWQYO[qBwEsB}EQ]IQGIQUSSCCWQ[OOIcCy@QG[QGEKGSSOMGKmKqOsEyGi@w@aCcDQUW]qK{OoO}TcEeGgDaF}@oAsEwG_DoEi@w@o@eAWa@k@u@_@g@_@g@wAsB]i@_@s@]u@[y@Yy@U{@S}@Mo@EUoAcIKi@IWM_@GMKSIOoAgBo]yg@mAgBOSSOUKGCOGUCQAMA{JFu@@{ITK?Q?OA[EYI[KWQWSMMMMMOiDcFmAeBaAsAkA_BmM_Qm@y@U]mBuC_BaCy@oAeJuN[i@]c@i@y@k@{@QSMOUSWOYMYIQCYC[AcC?i@?mBCiB?",
+            "instructions": []
+          },
+          {
+            "id": "4:2026-12-08T10:46:51+01:00",
+            "mode": "WALK",
+            "from": {
+              "id": "tmb:1.526",
+              "name": "La Sagrera",
+              "lat": 41.421296,
+              "lon": 2.186582,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "tmb:1.930",
+              "name": "La Sagrera",
+              "lat": 41.420494,
+              "lon": 2.186723,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:46:51+01:00",
+            "endTime": "2026-12-08T10:48:21+01:00",
+            "durationSeconds": 90,
+            "distanceMeters": 89.95,
+            "serviceDate": null,
+            "stopIds": [
+              "tmb:1.526",
+              "tmb:1.930"
+            ],
+            "realtime": false,
+            "headsign": null,
+            "platform": null,
+            "geometry": "aby{FcajL~C[",
+            "instructions": [
+              "Continua per Correspondència L5 - L9NL10N · 90 m"
+            ]
+          },
+          {
+            "id": "rO0ABXdZABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAEXRtYjoxLjk0LjEwNzgwNDc0AAoyMDI2LTEyLTA4AAAAAAAAAAEACXRtYjoxLjkzMAAJdG1iOjEuOTMyAAA=",
+            "mode": "SUBWAY",
+            "from": {
+              "id": "tmb:1.930",
+              "name": "La Sagrera",
+              "lat": 41.420494,
+              "lon": 2.186723,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "tmb:1.932",
+              "name": "Onze de Setembre",
+              "lat": 41.429559,
+              "lon": 2.193564,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:51:12+01:00",
+            "endTime": "2026-12-08T10:53:50+01:00",
+            "durationSeconds": 158,
+            "distanceMeters": 1563,
+            "routeName": "L9N",
+            "operator": "TMB",
+            "agencyId": "tmb:tmb",
+            "routeId": "tmb:1.94.1",
+            "tripId": "tmb:1.94.10780474",
+            "directionId": 0,
+            "serviceDate": "2026-12-08",
+            "stopIds": [
+              "tmb:1.930",
+              "tmb:1.932"
+            ],
+            "realtime": false,
+            "headsign": "Can Zam",
+            "platform": null,
+            "geometry": "a}x{F_bjLf@yAXcATq@Rq@Ps@Pu@Ju@Fu@Dw@@q@@q@Co@Cm@Go@Ks@Mm@Mm@Qk@Sg@Ui@Ue@[c@Y_@_@_@_@[]Ua@W_@Oa@Ma@KoSoEc@Ic@Cc@?e@?c@Bc@Ha@Lc@RcA`@YH[F[DcD^i@Bi@Bi@@uD?",
+            "instructions": []
+          },
+          {
+            "id": "6:2026-12-08T10:53:50+01:00",
+            "mode": "WALK",
+            "from": {
+              "id": "tmb:1.932",
+              "name": "Onze de Setembre",
+              "lat": 41.429559,
+              "lon": 2.193564,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "Destinació 7",
+              "name": "Metro Onze de Setembre - Final de trajecte",
+              "lat": 41.428163,
+              "lon": 2.19486,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:53:50+01:00",
+            "endTime": "2026-12-08T11:00:00+01:00",
+            "durationSeconds": 370,
+            "distanceMeters": 385.27,
+            "serviceDate": null,
+            "stopIds": [
+              "tmb:1.932"
+            ],
+            "realtime": false,
+            "headsign": null,
+            "platform": null,
+            "geometry": "uuz{FwlkLy@r@???DG?G?@[Bo@?G@ShBJX@f@@~BFN@?A@A?C?E?y@B?B?J?D?BA?A?i@A}AA[",
+            "instructions": [
+              "Continua per Sortida per Onze de Setembre · 39 m",
+              "Continua per Onze de Setembre · 0 m",
+              "Continua · 2 m",
+              "Gira a la dreta · 9 m",
+              "Gira a la dreta per Rambla de l'Onze de Setembre · 31 m",
+              "Continua per Carrer de Virgili · 12 m",
+              "Gira a la dreta per Carrer de Virgili · 175 m",
+              "Gira a l’esquerra per Carrer del Pare Manyanet · 116 m"
+            ]
+          }
+        ],
+        "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap",
+        "fetchedAt": "2026-12-07T21:57:35.093Z",
+        "realtime": false
+      },
+      {
+        "id": "518834a35b1950dc4c5e6010",
+        "from": {
+          "id": "tmb:2.556.688934",
+          "name": "Zona Universitària - Final de trajecte",
+          "lat": 41.384595,
+          "lon": 2.110914
+        },
+        "to": {
+          "id": "tmb:2.3645.695214",
+          "name": "Metro Onze de Setembre - Final de trajecte",
+          "lat": 41.428163,
+          "lon": 2.19486
+        },
+        "startTime": "2026-12-08T10:14:46+01:00",
+        "endTime": "2026-12-08T11:04:31+01:00",
+        "durationSeconds": 2985,
+        "walkSeconds": 1259,
+        "transfers": 1,
+        "legs": [
+          {
+            "id": "0:2026-12-08T10:14:46+01:00",
+            "mode": "WALK",
+            "from": {
+              "id": "Origen 1",
+              "name": "Zona Universitària - Final de trajecte",
+              "lat": 41.384595,
+              "lon": 2.110914,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "tmb:1.314",
+              "name": "Zona Universitària",
+              "lat": 41.384115,
+              "lon": 2.111179,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:14:46+01:00",
+            "endTime": "2026-12-08T10:17:20+01:00",
+            "durationSeconds": 154,
+            "distanceMeters": 117.25,
+            "serviceDate": null,
+            "stopIds": [
+              "tmb:1.314"
+            ],
+            "realtime": false,
+            "headsign": null,
+            "geometry": "q|q{Fgh{K?BBHDCBAZE@OEUOm@AO????fAn@",
+            "instructions": [
+              "Comença per Avinguda Diagonal (lateral muntanya) · 6 m",
+              "Gira a l’esquerra per Avinguda Diagonal · 59 m",
+              "Continua · 7 m",
+              "Continua · 1 m",
+              "Continua per Parc Cervantes · 0 m",
+              "Continua per Accés per Parc Cervantes · 45 m"
+            ]
+          },
+          {
+            "id": "rO0ABXdYABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAEHRtYjoxLjMuMTE5NDAyMjgACjIwMjYtMTItMDgAAAAAAAAABQAJdG1iOjEuMzE0AAl0bWI6MS4zMTkAAA==",
+            "mode": "SUBWAY",
+            "from": {
+              "id": "tmb:1.314",
+              "name": "Zona Universitària",
+              "lat": 41.384115,
+              "lon": 2.111179,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "tmb:1.319",
+              "name": "Sants Estació",
+              "lat": 41.381598,
+              "lon": 2.140992,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:17:20+01:00",
+            "endTime": "2026-12-08T10:24:59+01:00",
+            "durationSeconds": 459,
+            "distanceMeters": 3111,
+            "routeName": "L3",
+            "operator": "TMB",
+            "agencyId": "tmb:tmb",
+            "routeId": "tmb:1.3.1",
+            "tripId": "tmb:1.3.11940228",
+            "directionId": 0,
+            "serviceDate": "2026-12-08",
+            "stopIds": [
+              "tmb:1.314",
+              "tmb:1.315",
+              "tmb:1.316",
+              "tmb:1.317",
+              "tmb:1.318",
+              "tmb:1.319"
+            ],
+            "realtime": false,
+            "headsign": "Trinitat Nova",
+            "platform": null,
+            "geometry": "uyq{Fyi{K}@qFiBgL]wBcBeKkAgHmJkl@YiBQaAGg@C]?EAe@@c@Be@Fc@Fc@La@L_@P[R[JMHINMXSNKrFiDb@Yn@[FEbHaD`Bs@d@SVK`EsAPGZMZQ^UTSRWPYN]JWJa@Ha@Fe@Bc@?e@?_@AYCQAGGg@AIKg@GUgBoGmCwJIUG_@CKGc@AUCc@?c@@QBe@Dc@Hc@J_@JYDKFKTa@LQrC{D",
+            "instructions": []
+          },
+          {
+            "id": "2:2026-12-08T10:24:59+01:00",
+            "mode": "WALK",
+            "from": {
+              "id": "tmb:1.319",
+              "name": "Sants Estació",
+              "lat": 41.381598,
+              "lon": 2.140992,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "tmb:1.518",
+              "name": "Sants Estació",
+              "lat": 41.379955,
+              "lon": 2.140398,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:24:59+01:00",
+            "endTime": "2026-12-08T10:25:44+01:00",
+            "durationSeconds": 45,
+            "distanceMeters": 189.3,
+            "serviceDate": null,
+            "stopIds": [
+              "tmb:1.319",
+              "tmb:1.518"
+            ],
+            "realtime": false,
+            "headsign": null,
+            "platform": null,
+            "geometry": "}iq{FedaLfIvB",
+            "instructions": [
+              "Continua per Correspondència L3 - L5 · 189 m"
+            ]
+          },
+          {
+            "id": "rO0ABXdYABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAEHRtYjoxLjUuMTE5NDA2ODIACjIwMjYtMTItMDgAAAAKAAAAEgAJdG1iOjEuNTE4AAl0bWI6MS41MjYAAA==",
+            "mode": "SUBWAY",
+            "from": {
+              "id": "tmb:1.518",
+              "name": "Sants Estació",
+              "lat": 41.379955,
+              "lon": 2.140398,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "tmb:1.526",
+              "name": "La Sagrera",
+              "lat": 41.421296,
+              "lon": 2.186582,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:33:26+01:00",
+            "endTime": "2026-12-08T10:46:51+01:00",
+            "durationSeconds": 805,
+            "distanceMeters": 6253,
+            "routeName": "L5",
+            "operator": "TMB",
+            "agencyId": "tmb:tmb",
+            "routeId": "tmb:1.5.1",
+            "tripId": "tmb:1.5.11940682",
+            "directionId": 0,
+            "serviceDate": "2026-12-08",
+            "stopIds": [
+              "tmb:1.518",
+              "tmb:1.519",
+              "tmb:1.520",
+              "tmb:1.521",
+              "tmb:1.522",
+              "tmb:1.523",
+              "tmb:1.524",
+              "tmb:1.525",
+              "tmb:1.526"
+            ],
+            "realtime": false,
+            "headsign": "Vall d'Hebron",
+            "platform": null,
+            "geometry": "u_q{Fm`aLsB}EQ]IQGIQUSSCCWQ[OOIcCy@QG[QGEKGSSOMGKmKqOsEyGi@w@aCcDQUW]qK{OoO}TcEeGgDaF}@oAsEwG_DoEi@w@o@eAWa@k@u@_@g@_@g@wAsB]i@_@s@]u@[y@Yy@U{@S}@Mo@EUoAcIKi@IWM_@GMKSIOoAgBo]yg@mAgBOSSOUKGCOGUCQAMA{JFu@@{ITK?Q?OA[EYI[KWQWSMMMMMOiDcFmAeBaAsAkA_BmM_Qm@y@U]mBuC_BaCy@oAeJuN[i@]c@i@y@k@{@QSMOUSWOYMYIQCYC[AcC?i@?mBCiB?",
+            "instructions": []
+          },
+          {
+            "id": "4:2026-12-08T10:46:51+01:00",
+            "mode": "WALK",
+            "from": {
+              "id": "tmb:1.526",
+              "name": "La Sagrera",
+              "lat": 41.421296,
+              "lon": 2.186582,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "to": {
+              "id": "Destinació 5",
+              "name": "Metro Onze de Setembre - Final de trajecte",
+              "lat": 41.428163,
+              "lon": 2.19486,
+              "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+            },
+            "startTime": "2026-12-08T10:46:51+01:00",
+            "endTime": "2026-12-08T11:04:31+01:00",
+            "durationSeconds": 1060,
+            "distanceMeters": 1421.3,
+            "serviceDate": null,
+            "stopIds": [
+              "tmb:1.526"
+            ],
+            "realtime": false,
+            "headsign": null,
+            "platform": null,
+            "geometry": "aby{FcajLuEmAmCy@?@ANG@G?K?U@_@@Y?u@DE?G@QBYDOE{ADmA@AEKyA?EAMAE[mE?OAWEAKEqAk@UICA?A@GC?CAABCA_@M]MAA?ENs@BK?C@ILq@Lm@DMBMT{AE?K@??GABO@OLALsA@MQCSAuAB[??A?C?I?IeACK?oBDM?CGOuBCa@AMUuAMu@EWGY?QAGAe@?I?E?I?CE?AI?A?i@A}AA[",
+            "instructions": [
+              "Continua per Correspondència L5 - L1 · 124 m",
+              "Continua per Sortida per Jardins d'Elx · 82 m",
+              "Continua per Ascensor - Jardins d'Elx · 0 m",
+              "Continua · 6 m",
+              "Gira a la dreta per Avinguda Meridiana · 227 m",
+              "Gira a la dreta per Carrer de les Antilles · 145 m",
+              "Continua per Carrer d'Antonio Ricardos · 137 m",
+              "Gira a la dreta per Carrer de Portugal · 31 m",
+              "Continua per Carrer de Cortit · 6 m",
+              "Continua per Carrer de Portugal · 97 m",
+              "Gira a l’esquerra per Carrer de Portugal · 80 m",
+              "Gira a l’esquerra per Carrer de Berenguer de Palou · 212 m",
+              "Gira a la dreta per Carrer del Pare Manyanet · 54 m",
+              "Continua per Plaça d'Albert Badia i Mur · 131 m",
+              "Continua per Carrer de Bonaventura Gispert · 17 m",
+              "Gira a la dreta per Carrer del Pare Manyanet · 73 m"
+            ]
+          }
+        ],
+        "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap",
+        "fetchedAt": "2026-12-07T21:57:35.093Z",
+        "realtime": false
+      }
+    ],
+    "fetchedAt": "2026-12-07T21:57:35.093Z",
+    "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap",
+    "message": "Actualitzacions FGC consultades: 2026-12-07T21:55:02.000Z. Només els trams amb una estimació retornada pel motor s’indiquen en temps real."
+  }
+}

@@ -1,0 +1,2097 @@
+{
+  "observedAt": "2026-12-07T15:03:49.535Z",
+  "cases": [
+    {
+      "name": "Sant Andreu → Sagrada Família",
+      "request": {
+        "from": {
+          "id": "tmb:1.135",
+          "name": "Sant Andreu",
+          "lat": 41.4366,
+          "lon": 2.191187
+        },
+        "to": {
+          "id": "tmb:1.216",
+          "name": "Sagrada Família",
+          "lat": 41.403985,
+          "lon": 2.175106
+        },
+        "dateTime": "2026-12-08T09:00:00+01:00"
+      },
+      "status": 200,
+      "result": {
+        "itineraries": [
+          {
+            "id": "aceb59080d99ac82abe15df0",
+            "from": {
+              "id": "tmb:1.135",
+              "name": "Sant Andreu",
+              "lat": 41.4366,
+              "lon": 2.191187
+            },
+            "to": {
+              "id": "tmb:1.216",
+              "name": "Sagrada Família",
+              "lat": 41.403985,
+              "lon": 2.175106
+            },
+            "startTime": "2026-12-08T09:02:05+01:00",
+            "endTime": "2026-12-08T09:20:21+01:00",
+            "durationSeconds": 1096,
+            "walkSeconds": 330,
+            "transfers": 1,
+            "legs": [
+              {
+                "id": "0:2026-12-08T09:02:05+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "Origen 1",
+                  "name": "Sant Andreu",
+                  "lat": 41.4366,
+                  "lon": 2.191187,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:1.135",
+                  "name": "Sant Andreu",
+                  "lat": 41.4366,
+                  "lon": 2.191187,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:02:05+01:00",
+                "endTime": "2026-12-08T09:04:21+01:00",
+                "durationSeconds": 136,
+                "distanceMeters": 165.03,
+                "serviceDate": null,
+                "stopIds": [
+                  "tmb:1.135"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "geometry": "wa|{Fa~jLF?JAL?JAHCDCHEFPHXB@\\YDCBE?AeCN",
+                "instructions": [
+                  "Comença per Passeig de Torras i Bages · 88 m",
+                  "Gira lleugerament a l’esquerra · 3 m",
+                  "Continua per Ascensor - Plaça d'Orfila · 0 m",
+                  "Continua per Accés per Plaça d'Orfila · 74 m"
+                ]
+              },
+              {
+                "id": "rO0ABXdYABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAEHRtYjoxLjEuMTE4MTEzMDYACjIwMjYtMTItMDgAAAAFAAAABwAJdG1iOjEuMTM1AAl0bWI6MS4xMzMAAA==",
+                "mode": "SUBWAY",
+                "from": {
+                  "id": "tmb:1.135",
+                  "name": "Sant Andreu",
+                  "lat": 41.4366,
+                  "lon": 2.191187,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:1.133",
+                  "name": "La Sagrera",
+                  "lat": 41.422369,
+                  "lon": 2.186975,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:04:21+01:00",
+                "endTime": "2026-12-08T09:08:07+01:00",
+                "durationSeconds": 226,
+                "distanceMeters": 2017,
+                "routeName": "L1",
+                "operator": "TMB",
+                "agencyId": "tmb:tmb",
+                "routeId": "tmb:1.1.1",
+                "tripId": "tmb:1.1.11811306",
+                "directionId": 1,
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "tmb:1.135",
+                  "tmb:1.134",
+                  "tmb:1.133"
+                ],
+                "realtime": false,
+                "headsign": "Hospital de Bellvitge",
+                "platform": null,
+                "geometry": "wa|{F{}jLn@?t@Bn@FR@\\FJ@FBd@JZJVJ\\NNHHFVRHHPRRXPZLXNb@Ld@FVJl@Hd@nD~UBRLn@FTHXN^LVT^PTLP^`@ZXTPZRZNDBVHLBj@NRDh@Ff@B\\?P?TALAPCZE^Gf@MLCVKNE^QZO`@SXOXKf@SLGLGRIv@c@rEkCnGsD^S^Sd@SVK^Mb@MREVGVGz@Ol@Mf@GVEf@ER?jD?",
+                "instructions": []
+              },
+              {
+                "id": "2:2026-12-08T09:08:07+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "tmb:1.133",
+                  "name": "La Sagrera",
+                  "lat": 41.422369,
+                  "lon": 2.186975,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:1.526",
+                  "name": "La Sagrera",
+                  "lat": 41.421296,
+                  "lon": 2.186582,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:08:07+01:00",
+                "endTime": "2026-12-08T09:08:52+01:00",
+                "durationSeconds": 45,
+                "distanceMeters": 123.73,
+                "serviceDate": null,
+                "stopIds": [
+                  "tmb:1.133",
+                  "tmb:1.526"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "why{FqcjLtElA",
+                "instructions": [
+                  "Continua per Correspondència L1 - L5 · 124 m"
+                ]
+              },
+              {
+                "id": "rO0ABXdYABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAEHRtYjoxLjUuMTE5NDA1OTAACjIwMjYtMTItMDgAAAAIAAAACwAJdG1iOjEuNTI2AAl0bWI6MS41MjMAAA==",
+                "mode": "SUBWAY",
+                "from": {
+                  "id": "tmb:1.526",
+                  "name": "La Sagrera",
+                  "lat": 41.421296,
+                  "lon": 2.186582,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:1.523",
+                  "name": "Sagrada Família",
+                  "lat": 41.403835,
+                  "lon": 2.173618,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:12:56+01:00",
+                "endTime": "2026-12-08T09:17:52+01:00",
+                "durationSeconds": 296,
+                "distanceMeters": 2374,
+                "routeName": "L5",
+                "operator": "TMB",
+                "agencyId": "tmb:tmb",
+                "routeId": "tmb:1.5.1",
+                "tripId": "tmb:1.5.11940590",
+                "directionId": 1,
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "tmb:1.526",
+                  "tmb:1.525",
+                  "tmb:1.524",
+                  "tmb:1.523"
+                ],
+                "realtime": false,
+                "headsign": "Cornellà Centre",
+                "platform": null,
+                "geometry": "aby{FcajLhB?lBBh@?bC?Z@XBPBXHXLVNTRLNPRj@z@h@x@\\b@Zh@dJtNx@nA~A`ClBtCT\\l@x@lM~PjA~A`ArAlAdBhDbFLNLLLLVRVPZJXHZDN@P?J?zIUt@AzJGL@P@TBNFFBTJRNNRlAfB",
+                "instructions": []
+              },
+              {
+                "id": "4:2026-12-08T09:17:52+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "tmb:1.523",
+                  "name": "Sagrada Família",
+                  "lat": 41.403835,
+                  "lon": 2.173618,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "Destinació 5",
+                  "name": "Sagrada Família",
+                  "lat": 41.403985,
+                  "lon": 2.175106,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:17:52+01:00",
+                "endTime": "2026-12-08T09:20:21+01:00",
+                "durationSeconds": 149,
+                "distanceMeters": 209.81,
+                "serviceDate": null,
+                "stopIds": [
+                  "tmb:1.523"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "}tu{FapgL]iHRqA@?HLIBGBIDGF@F@N?@BP",
+                "instructions": [
+                  "Continua per Correspondència L5 - L2 · 125 m",
+                  "Continua per Sortida per Mallorca - Marina · 36 m",
+                  "Continua per Ascensor - Mallorca - Marina · 0 m",
+                  "Gira a la dreta · 49 m"
+                ]
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap",
+            "fetchedAt": "2026-12-07T15:03:48.851Z",
+            "realtime": false
+          },
+          {
+            "id": "2a71a9a7433f344ea0f260fc",
+            "from": {
+              "id": "tmb:1.135",
+              "name": "Sant Andreu",
+              "lat": 41.4366,
+              "lon": 2.191187
+            },
+            "to": {
+              "id": "tmb:1.216",
+              "name": "Sagrada Família",
+              "lat": 41.403985,
+              "lon": 2.175106
+            },
+            "startTime": "2026-12-08T09:10:25+01:00",
+            "endTime": "2026-12-08T09:28:46+01:00",
+            "durationSeconds": 1101,
+            "walkSeconds": 330,
+            "transfers": 1,
+            "legs": [
+              {
+                "id": "0:2026-12-08T09:10:25+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "Origen 1",
+                  "name": "Sant Andreu",
+                  "lat": 41.4366,
+                  "lon": 2.191187,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:1.135",
+                  "name": "Sant Andreu",
+                  "lat": 41.4366,
+                  "lon": 2.191187,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:10:25+01:00",
+                "endTime": "2026-12-08T09:12:41+01:00",
+                "durationSeconds": 136,
+                "distanceMeters": 165.03,
+                "serviceDate": null,
+                "stopIds": [
+                  "tmb:1.135"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "geometry": "wa|{Fa~jLF?JAL?JAHCDCHEFPHXB@\\YDCBE?AeCN",
+                "instructions": [
+                  "Comença per Passeig de Torras i Bages · 88 m",
+                  "Gira lleugerament a l’esquerra · 3 m",
+                  "Continua per Ascensor - Plaça d'Orfila · 0 m",
+                  "Continua per Accés per Plaça d'Orfila · 74 m"
+                ]
+              },
+              {
+                "id": "rO0ABXdYABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAEHRtYjoxLjEuMTE4MTEzMzAACjIwMjYtMTItMDgAAAAFAAAABwAJdG1iOjEuMTM1AAl0bWI6MS4xMzMAAA==",
+                "mode": "SUBWAY",
+                "from": {
+                  "id": "tmb:1.135",
+                  "name": "Sant Andreu",
+                  "lat": 41.4366,
+                  "lon": 2.191187,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:1.133",
+                  "name": "La Sagrera",
+                  "lat": 41.422369,
+                  "lon": 2.186975,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:12:41+01:00",
+                "endTime": "2026-12-08T09:16:27+01:00",
+                "durationSeconds": 226,
+                "distanceMeters": 2017,
+                "routeName": "L1",
+                "operator": "TMB",
+                "agencyId": "tmb:tmb",
+                "routeId": "tmb:1.1.1",
+                "tripId": "tmb:1.1.11811330",
+                "directionId": 1,
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "tmb:1.135",
+                  "tmb:1.134",
+                  "tmb:1.133"
+                ],
+                "realtime": false,
+                "headsign": "Hospital de Bellvitge",
+                "platform": null,
+                "geometry": "wa|{F{}jLn@?t@Bn@FR@\\FJ@FBd@JZJVJ\\NNHHFVRHHPRRXPZLXNb@Ld@FVJl@Hd@nD~UBRLn@FTHXN^LVT^PTLP^`@ZXTPZRZNDBVHLBj@NRDh@Ff@B\\?P?TALAPCZE^Gf@MLCVKNE^QZO`@SXOXKf@SLGLGRIv@c@rEkCnGsD^S^Sd@SVK^Mb@MREVGVGz@Ol@Mf@GVEf@ER?jD?",
+                "instructions": []
+              },
+              {
+                "id": "2:2026-12-08T09:16:27+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "tmb:1.133",
+                  "name": "La Sagrera",
+                  "lat": 41.422369,
+                  "lon": 2.186975,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:1.526",
+                  "name": "La Sagrera",
+                  "lat": 41.421296,
+                  "lon": 2.186582,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:16:27+01:00",
+                "endTime": "2026-12-08T09:17:12+01:00",
+                "durationSeconds": 45,
+                "distanceMeters": 123.73,
+                "serviceDate": null,
+                "stopIds": [
+                  "tmb:1.133",
+                  "tmb:1.526"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "why{FqcjLtElA",
+                "instructions": [
+                  "Continua per Correspondència L1 - L5 · 124 m"
+                ]
+              },
+              {
+                "id": "rO0ABXdYABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAEHRtYjoxLjUuMTE5NDA2MTUACjIwMjYtMTItMDgAAAAIAAAACwAJdG1iOjEuNTI2AAl0bWI6MS41MjMAAA==",
+                "mode": "SUBWAY",
+                "from": {
+                  "id": "tmb:1.526",
+                  "name": "La Sagrera",
+                  "lat": 41.421296,
+                  "lon": 2.186582,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:1.523",
+                  "name": "Sagrada Família",
+                  "lat": 41.403835,
+                  "lon": 2.173618,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:21:21+01:00",
+                "endTime": "2026-12-08T09:26:17+01:00",
+                "durationSeconds": 296,
+                "distanceMeters": 2374,
+                "routeName": "L5",
+                "operator": "TMB",
+                "agencyId": "tmb:tmb",
+                "routeId": "tmb:1.5.1",
+                "tripId": "tmb:1.5.11940615",
+                "directionId": 1,
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "tmb:1.526",
+                  "tmb:1.525",
+                  "tmb:1.524",
+                  "tmb:1.523"
+                ],
+                "realtime": false,
+                "headsign": "Cornellà Centre",
+                "platform": null,
+                "geometry": "aby{FcajLhB?lBBh@?bC?Z@XBPBXHXLVNTRLNPRj@z@h@x@\\b@Zh@dJtNx@nA~A`ClBtCT\\l@x@lM~PjA~A`ArAlAdBhDbFLNLLLLVRVPZJXHZDN@P?J?zIUt@AzJGL@P@TBNFFBTJRNNRlAfB",
+                "instructions": []
+              },
+              {
+                "id": "4:2026-12-08T09:26:17+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "tmb:1.523",
+                  "name": "Sagrada Família",
+                  "lat": 41.403835,
+                  "lon": 2.173618,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "Destinació 5",
+                  "name": "Sagrada Família",
+                  "lat": 41.403985,
+                  "lon": 2.175106,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:26:17+01:00",
+                "endTime": "2026-12-08T09:28:46+01:00",
+                "durationSeconds": 149,
+                "distanceMeters": 209.81,
+                "serviceDate": null,
+                "stopIds": [
+                  "tmb:1.523"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "}tu{FapgL]iHRqA@?HLIBGBIDGF@F@N?@BP",
+                "instructions": [
+                  "Continua per Correspondència L5 - L2 · 125 m",
+                  "Continua per Sortida per Mallorca - Marina · 36 m",
+                  "Continua per Ascensor - Mallorca - Marina · 0 m",
+                  "Gira a la dreta · 49 m"
+                ]
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap",
+            "fetchedAt": "2026-12-07T15:03:48.851Z",
+            "realtime": false
+          },
+          {
+            "id": "1efd1dd008fe4217ec4bdab5",
+            "from": {
+              "id": "tmb:1.135",
+              "name": "Sant Andreu",
+              "lat": 41.4366,
+              "lon": 2.191187
+            },
+            "to": {
+              "id": "tmb:1.216",
+              "name": "Sagrada Família",
+              "lat": 41.403985,
+              "lon": 2.175106
+            },
+            "startTime": "2026-12-08T09:02:05+01:00",
+            "endTime": "2026-12-08T09:32:15+01:00",
+            "durationSeconds": 1810,
+            "walkSeconds": 1283,
+            "transfers": 0,
+            "legs": [
+              {
+                "id": "0:2026-12-08T09:02:05+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "Origen 1",
+                  "name": "Sant Andreu",
+                  "lat": 41.4366,
+                  "lon": 2.191187,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:1.135",
+                  "name": "Sant Andreu",
+                  "lat": 41.4366,
+                  "lon": 2.191187,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:02:05+01:00",
+                "endTime": "2026-12-08T09:04:21+01:00",
+                "durationSeconds": 136,
+                "distanceMeters": 165.03,
+                "serviceDate": null,
+                "stopIds": [
+                  "tmb:1.135"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "geometry": "wa|{Fa~jLF?JAL?JAHCDCHEFPHXB@\\YDCBE?AeCN",
+                "instructions": [
+                  "Comença per Passeig de Torras i Bages · 88 m",
+                  "Gira lleugerament a l’esquerra · 3 m",
+                  "Continua per Ascensor - Plaça d'Orfila · 0 m",
+                  "Continua per Accés per Plaça d'Orfila · 74 m"
+                ]
+              },
+              {
+                "id": "rO0ABXdYABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAEHRtYjoxLjEuMTE4MTEzMDYACjIwMjYtMTItMDgAAAAFAAAACgAJdG1iOjEuMTM1AAl0bWI6MS4xMzAAAA==",
+                "mode": "SUBWAY",
+                "from": {
+                  "id": "tmb:1.135",
+                  "name": "Sant Andreu",
+                  "lat": 41.4366,
+                  "lon": 2.191187,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:1.130",
+                  "name": "Glòries",
+                  "lat": 41.402277,
+                  "lon": 2.187537,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:04:21+01:00",
+                "endTime": "2026-12-08T09:13:08+01:00",
+                "durationSeconds": 527,
+                "distanceMeters": 4260,
+                "routeName": "L1",
+                "operator": "TMB",
+                "agencyId": "tmb:tmb",
+                "routeId": "tmb:1.1.1",
+                "tripId": "tmb:1.1.11811306",
+                "directionId": 1,
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "tmb:1.135",
+                  "tmb:1.134",
+                  "tmb:1.133",
+                  "tmb:1.132",
+                  "tmb:1.131",
+                  "tmb:1.130"
+                ],
+                "realtime": false,
+                "headsign": "Hospital de Bellvitge",
+                "platform": null,
+                "geometry": "wa|{F{}jLn@?t@Bn@FR@\\FJ@FBd@JZJVJ\\NNHHFVRHHPRRXPZLXNb@Ld@FVJl@Hd@nD~UBRLn@FTHXN^LVT^PTLP^`@ZXTPZRZNDBVHLBj@NRDh@Ff@B\\?P?TALAPCZE^Gf@MLCVKNE^QZO`@SXOXKf@SLGLGRIv@c@rEkCnGsD^S^Sd@SVK^Mb@MREVGVGz@Ol@Mf@GVEf@ER?jD???rC?tACdC?z@?^At@ChACzI@x@A|@AX?xC?dB?~A?t@?j@@dE?z@@~A@r@@tN@bC@\\AN@v@?X?pUBf@ATALA^ELCVGJCd@Qz@_@f@S\\K^I^EJA`@Af@@`@BtAJ",
+                "instructions": []
+              },
+              {
+                "id": "2:2026-12-08T09:13:08+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "tmb:1.130",
+                  "name": "Glòries",
+                  "lat": 41.402277,
+                  "lon": 2.187537,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "Destinació 3",
+                  "name": "Sagrada Família",
+                  "lat": 41.403985,
+                  "lon": 2.175106,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:13:08+01:00",
+                "endTime": "2026-12-08T09:32:15+01:00",
+                "durationSeconds": 1147,
+                "distanceMeters": 1276.27,
+                "serviceDate": null,
+                "stopIds": [
+                  "tmb:1.130"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "eku{FagjLyBlA@?ABCFC@OX?DEFGHI?@J@DB^Ah@DR@JJj@@JDPL|@SX@T@DDX?B@J@L@B?FFVt@xE?DDR@D@H@JDR@H|@tFDX@B@HBLBVz@fF@FDXBL@LBNEFGHEHCDEDA@F^Hf@DV^dCDTH^q@`AC@EFc@@CCCDEFMNDj@a@p@i@v@a@n@HJ_@f@GHY`@kBhCY`@EDILGHGJEDA?GF]\\BP",
+                "instructions": [
+                  "Continua per Sortida per Plaça de les Glòries Catalanes · 75 m",
+                  "Continua per Plaça de les Glòries Catalanes · 0 m",
+                  "Gira a la dreta · 8 m",
+                  "Continua per escalator · 15 m",
+                  "Gira lleugerament a l’esquerra · 56 m",
+                  "Gira lleugerament a l’esquerra per Avinguda Diagonal · 99 m",
+                  "Continua · 27 m",
+                  "Continua per Avinguda Diagonal · 123 m",
+                  "Continua per Carrer de los Castillejos · 12 m",
+                  "Continua per Avinguda Diagonal · 132 m",
+                  "Continua per Carrer de Padilla · 13 m",
+                  "Continua per Avinguda Diagonal · 127 m",
+                  "Continua per Carrer de Lepant · 13 m",
+                  "Continua per Avinguda Diagonal · 32 m",
+                  "Gira a l’esquerra per Avinguda Diagonal · 125 m",
+                  "Gira a la dreta per Carrer de la Marina · 46 m",
+                  "Gira lleugerament a la dreta per Carrer d'Aragó · 60 m",
+                  "Gira a la dreta per Carrer de la Marina · 89 m",
+                  "Gira a l’esquerra per Carrer de València · 7 m",
+                  "Gira a la dreta per Carrer de la Marina · 210 m",
+                  "Gira a l’esquerra · 8 m"
+                ]
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap",
+            "fetchedAt": "2026-12-07T15:03:48.851Z",
+            "realtime": false
+          },
+          {
+            "id": "e81460d3934a2ca702c33b1c",
+            "from": {
+              "id": "tmb:1.135",
+              "name": "Sant Andreu",
+              "lat": 41.4366,
+              "lon": 2.191187
+            },
+            "to": {
+              "id": "tmb:1.216",
+              "name": "Sagrada Família",
+              "lat": 41.403985,
+              "lon": 2.175106
+            },
+            "startTime": "2026-12-08T09:18:45+01:00",
+            "endTime": "2026-12-08T09:37:11+01:00",
+            "durationSeconds": 1106,
+            "walkSeconds": 330,
+            "transfers": 1,
+            "legs": [
+              {
+                "id": "0:2026-12-08T09:18:45+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "Origen 1",
+                  "name": "Sant Andreu",
+                  "lat": 41.4366,
+                  "lon": 2.191187,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:1.135",
+                  "name": "Sant Andreu",
+                  "lat": 41.4366,
+                  "lon": 2.191187,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:18:45+01:00",
+                "endTime": "2026-12-08T09:21:01+01:00",
+                "durationSeconds": 136,
+                "distanceMeters": 165.03,
+                "serviceDate": null,
+                "stopIds": [
+                  "tmb:1.135"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "geometry": "wa|{Fa~jLF?JAL?JAHCDCHEFPHXB@\\YDCBE?AeCN",
+                "instructions": [
+                  "Comença per Passeig de Torras i Bages · 88 m",
+                  "Gira lleugerament a l’esquerra · 3 m",
+                  "Continua per Ascensor - Plaça d'Orfila · 0 m",
+                  "Continua per Accés per Plaça d'Orfila · 74 m"
+                ]
+              },
+              {
+                "id": "rO0ABXdYABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAEHRtYjoxLjEuMTE4MTEzNTIACjIwMjYtMTItMDgAAAAFAAAABwAJdG1iOjEuMTM1AAl0bWI6MS4xMzMAAA==",
+                "mode": "SUBWAY",
+                "from": {
+                  "id": "tmb:1.135",
+                  "name": "Sant Andreu",
+                  "lat": 41.4366,
+                  "lon": 2.191187,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:1.133",
+                  "name": "La Sagrera",
+                  "lat": 41.422369,
+                  "lon": 2.186975,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:21:01+01:00",
+                "endTime": "2026-12-08T09:24:47+01:00",
+                "durationSeconds": 226,
+                "distanceMeters": 2017,
+                "routeName": "L1",
+                "operator": "TMB",
+                "agencyId": "tmb:tmb",
+                "routeId": "tmb:1.1.1",
+                "tripId": "tmb:1.1.11811352",
+                "directionId": 1,
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "tmb:1.135",
+                  "tmb:1.134",
+                  "tmb:1.133"
+                ],
+                "realtime": false,
+                "headsign": "Hospital de Bellvitge",
+                "platform": null,
+                "geometry": "wa|{F{}jLn@?t@Bn@FR@\\FJ@FBd@JZJVJ\\NNHHFVRHHPRRXPZLXNb@Ld@FVJl@Hd@nD~UBRLn@FTHXN^LVT^PTLP^`@ZXTPZRZNDBVHLBj@NRDh@Ff@B\\?P?TALAPCZE^Gf@MLCVKNE^QZO`@SXOXKf@SLGLGRIv@c@rEkCnGsD^S^Sd@SVK^Mb@MREVGVGz@Ol@Mf@GVEf@ER?jD?",
+                "instructions": []
+              },
+              {
+                "id": "2:2026-12-08T09:24:47+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "tmb:1.133",
+                  "name": "La Sagrera",
+                  "lat": 41.422369,
+                  "lon": 2.186975,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:1.526",
+                  "name": "La Sagrera",
+                  "lat": 41.421296,
+                  "lon": 2.186582,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:24:47+01:00",
+                "endTime": "2026-12-08T09:25:32+01:00",
+                "durationSeconds": 45,
+                "distanceMeters": 123.73,
+                "serviceDate": null,
+                "stopIds": [
+                  "tmb:1.133",
+                  "tmb:1.526"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "why{FqcjLtElA",
+                "instructions": [
+                  "Continua per Correspondència L1 - L5 · 124 m"
+                ]
+              },
+              {
+                "id": "rO0ABXdYABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAEHRtYjoxLjUuMTE5NDA2MzgACjIwMjYtMTItMDgAAAAIAAAACwAJdG1iOjEuNTI2AAl0bWI6MS41MjMAAA==",
+                "mode": "SUBWAY",
+                "from": {
+                  "id": "tmb:1.526",
+                  "name": "La Sagrera",
+                  "lat": 41.421296,
+                  "lon": 2.186582,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:1.523",
+                  "name": "Sagrada Família",
+                  "lat": 41.403835,
+                  "lon": 2.173618,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:29:46+01:00",
+                "endTime": "2026-12-08T09:34:42+01:00",
+                "durationSeconds": 296,
+                "distanceMeters": 2374,
+                "routeName": "L5",
+                "operator": "TMB",
+                "agencyId": "tmb:tmb",
+                "routeId": "tmb:1.5.1",
+                "tripId": "tmb:1.5.11940638",
+                "directionId": 1,
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "tmb:1.526",
+                  "tmb:1.525",
+                  "tmb:1.524",
+                  "tmb:1.523"
+                ],
+                "realtime": false,
+                "headsign": "Cornellà Centre",
+                "platform": null,
+                "geometry": "aby{FcajLhB?lBBh@?bC?Z@XBPBXHXLVNTRLNPRj@z@h@x@\\b@Zh@dJtNx@nA~A`ClBtCT\\l@x@lM~PjA~A`ArAlAdBhDbFLNLLLLVRVPZJXHZDN@P?J?zIUt@AzJGL@P@TBNFFBTJRNNRlAfB",
+                "instructions": []
+              },
+              {
+                "id": "4:2026-12-08T09:34:42+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "tmb:1.523",
+                  "name": "Sagrada Família",
+                  "lat": 41.403835,
+                  "lon": 2.173618,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "Destinació 5",
+                  "name": "Sagrada Família",
+                  "lat": 41.403985,
+                  "lon": 2.175106,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:34:42+01:00",
+                "endTime": "2026-12-08T09:37:11+01:00",
+                "durationSeconds": 149,
+                "distanceMeters": 209.81,
+                "serviceDate": null,
+                "stopIds": [
+                  "tmb:1.523"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "}tu{FapgL]iHRqA@?HLIBGBIDGF@F@N?@BP",
+                "instructions": [
+                  "Continua per Correspondència L5 - L2 · 125 m",
+                  "Continua per Sortida per Mallorca - Marina · 36 m",
+                  "Continua per Ascensor - Mallorca - Marina · 0 m",
+                  "Gira a la dreta · 49 m"
+                ]
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap",
+            "fetchedAt": "2026-12-07T15:03:48.851Z",
+            "realtime": false
+          },
+          {
+            "id": "48f5a02a32d3ff669c92a530",
+            "from": {
+              "id": "tmb:1.135",
+              "name": "Sant Andreu",
+              "lat": 41.4366,
+              "lon": 2.191187
+            },
+            "to": {
+              "id": "tmb:1.216",
+              "name": "Sagrada Família",
+              "lat": 41.403985,
+              "lon": 2.175106
+            },
+            "startTime": "2026-12-08T09:10:25+01:00",
+            "endTime": "2026-12-08T09:40:35+01:00",
+            "durationSeconds": 1810,
+            "walkSeconds": 1283,
+            "transfers": 0,
+            "legs": [
+              {
+                "id": "0:2026-12-08T09:10:25+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "Origen 1",
+                  "name": "Sant Andreu",
+                  "lat": 41.4366,
+                  "lon": 2.191187,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:1.135",
+                  "name": "Sant Andreu",
+                  "lat": 41.4366,
+                  "lon": 2.191187,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:10:25+01:00",
+                "endTime": "2026-12-08T09:12:41+01:00",
+                "durationSeconds": 136,
+                "distanceMeters": 165.03,
+                "serviceDate": null,
+                "stopIds": [
+                  "tmb:1.135"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "geometry": "wa|{Fa~jLF?JAL?JAHCDCHEFPHXB@\\YDCBE?AeCN",
+                "instructions": [
+                  "Comença per Passeig de Torras i Bages · 88 m",
+                  "Gira lleugerament a l’esquerra · 3 m",
+                  "Continua per Ascensor - Plaça d'Orfila · 0 m",
+                  "Continua per Accés per Plaça d'Orfila · 74 m"
+                ]
+              },
+              {
+                "id": "rO0ABXdYABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAEHRtYjoxLjEuMTE4MTEzMzAACjIwMjYtMTItMDgAAAAFAAAACgAJdG1iOjEuMTM1AAl0bWI6MS4xMzAAAA==",
+                "mode": "SUBWAY",
+                "from": {
+                  "id": "tmb:1.135",
+                  "name": "Sant Andreu",
+                  "lat": 41.4366,
+                  "lon": 2.191187,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:1.130",
+                  "name": "Glòries",
+                  "lat": 41.402277,
+                  "lon": 2.187537,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:12:41+01:00",
+                "endTime": "2026-12-08T09:21:28+01:00",
+                "durationSeconds": 527,
+                "distanceMeters": 4260,
+                "routeName": "L1",
+                "operator": "TMB",
+                "agencyId": "tmb:tmb",
+                "routeId": "tmb:1.1.1",
+                "tripId": "tmb:1.1.11811330",
+                "directionId": 1,
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "tmb:1.135",
+                  "tmb:1.134",
+                  "tmb:1.133",
+                  "tmb:1.132",
+                  "tmb:1.131",
+                  "tmb:1.130"
+                ],
+                "realtime": false,
+                "headsign": "Hospital de Bellvitge",
+                "platform": null,
+                "geometry": "wa|{F{}jLn@?t@Bn@FR@\\FJ@FBd@JZJVJ\\NNHHFVRHHPRRXPZLXNb@Ld@FVJl@Hd@nD~UBRLn@FTHXN^LVT^PTLP^`@ZXTPZRZNDBVHLBj@NRDh@Ff@B\\?P?TALAPCZE^Gf@MLCVKNE^QZO`@SXOXKf@SLGLGRIv@c@rEkCnGsD^S^Sd@SVK^Mb@MREVGVGz@Ol@Mf@GVEf@ER?jD???rC?tACdC?z@?^At@ChACzI@x@A|@AX?xC?dB?~A?t@?j@@dE?z@@~A@r@@tN@bC@\\AN@v@?X?pUBf@ATALA^ELCVGJCd@Qz@_@f@S\\K^I^EJA`@Af@@`@BtAJ",
+                "instructions": []
+              },
+              {
+                "id": "2:2026-12-08T09:21:28+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "tmb:1.130",
+                  "name": "Glòries",
+                  "lat": 41.402277,
+                  "lon": 2.187537,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "Destinació 3",
+                  "name": "Sagrada Família",
+                  "lat": 41.403985,
+                  "lon": 2.175106,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:21:28+01:00",
+                "endTime": "2026-12-08T09:40:35+01:00",
+                "durationSeconds": 1147,
+                "distanceMeters": 1276.27,
+                "serviceDate": null,
+                "stopIds": [
+                  "tmb:1.130"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "eku{FagjLyBlA@?ABCFC@OX?DEFGHI?@J@DB^Ah@DR@JJj@@JDPL|@SX@T@DDX?B@J@L@B?FFVt@xE?DDR@D@H@JDR@H|@tFDX@B@HBLBVz@fF@FDXBL@LBNEFGHEHCDEDA@F^Hf@DV^dCDTH^q@`AC@EFc@@CCCDEFMNDj@a@p@i@v@a@n@HJ_@f@GHY`@kBhCY`@EDILGHGJEDA?GF]\\BP",
+                "instructions": [
+                  "Continua per Sortida per Plaça de les Glòries Catalanes · 75 m",
+                  "Continua per Plaça de les Glòries Catalanes · 0 m",
+                  "Gira a la dreta · 8 m",
+                  "Continua per escalator · 15 m",
+                  "Gira lleugerament a l’esquerra · 56 m",
+                  "Gira lleugerament a l’esquerra per Avinguda Diagonal · 99 m",
+                  "Continua · 27 m",
+                  "Continua per Avinguda Diagonal · 123 m",
+                  "Continua per Carrer de los Castillejos · 12 m",
+                  "Continua per Avinguda Diagonal · 132 m",
+                  "Continua per Carrer de Padilla · 13 m",
+                  "Continua per Avinguda Diagonal · 127 m",
+                  "Continua per Carrer de Lepant · 13 m",
+                  "Continua per Avinguda Diagonal · 32 m",
+                  "Gira a l’esquerra per Avinguda Diagonal · 125 m",
+                  "Gira a la dreta per Carrer de la Marina · 46 m",
+                  "Gira lleugerament a la dreta per Carrer d'Aragó · 60 m",
+                  "Gira a la dreta per Carrer de la Marina · 89 m",
+                  "Gira a l’esquerra per Carrer de València · 7 m",
+                  "Gira a la dreta per Carrer de la Marina · 210 m",
+                  "Gira a l’esquerra · 8 m"
+                ]
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap",
+            "fetchedAt": "2026-12-07T15:03:48.851Z",
+            "realtime": false
+          },
+          {
+            "id": "a03a2c8ffb44c1357cd1e4be",
+            "from": {
+              "id": "tmb:1.135",
+              "name": "Sant Andreu",
+              "lat": 41.4366,
+              "lon": 2.191187
+            },
+            "to": {
+              "id": "tmb:1.216",
+              "name": "Sagrada Família",
+              "lat": 41.403985,
+              "lon": 2.175106
+            },
+            "startTime": "2026-12-08T09:00:00+01:00",
+            "endTime": "2026-12-08T10:02:41+01:00",
+            "durationSeconds": 3761,
+            "walkSeconds": 3761,
+            "transfers": 0,
+            "legs": [
+              {
+                "id": "0:2026-12-08T09:00:00+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "Origen 1",
+                  "name": "Sant Andreu",
+                  "lat": 41.4366,
+                  "lon": 2.191187,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "Destinació 1",
+                  "name": "Sagrada Família",
+                  "lat": 41.403985,
+                  "lon": 2.175106,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:00:00+01:00",
+                "endTime": "2026-12-08T10:02:41+01:00",
+                "durationSeconds": 3761,
+                "distanceMeters": 4676.49,
+                "serviceDate": null,
+                "stopIds": [],
+                "realtime": false,
+                "headsign": null,
+                "geometry": "wa|{Fa~jLF?JAL?JAHCDCHEFPHXB@HVFx@BxABtA?@?NhB?J@J?X?hBPhBNTJPBPFFHb@@f@@?FB?B?@EH@h@Dx@@Z@@?BAD@h@?`@?L@@?B?t@CBAB?t@GXC`@CB?T~A@FBNf@rD@HFAhASx@MFAJ?JAFAApD?H?FlGe@A`DAp@F?D?F?BBjCyArBkAFC@AFGBCN{@HDHFHEBAj@XDBXNDIHMB?@EHBB@AFj@b@lAr@JFn@[d@SJE@GHCHAlAAzAENDXEPCFAD?t@Ex@ATAJ?F?FA@O?AlCx@tElAnDB??@?F?IKDAJ?H?@?BCBCl@?v@?lA?h@AF?\\@J?J@^?tBDFFv@?fA@FENALAF?NANAB?FEH?H?D?`@?h@@^?l@@X?b@@V?H?B?L?J?@Cn@?rA?v@?V?H?L?Z?LB@@D?B???D?FEX?n@?`A?R?hA@l@?NBJ?DAN?^?L@^j@x@pABDFFBDl@z@bAvAZd@rAnB`B`CfBhC@JBDDDFBjAhB@@?r@HJBDBFh@Cb@n@LRx@jABD?dAFL@BLOf@DFHz@tAf@x@BD@n@EF@@DHBB@@BBBEb@?BBp@bADDFLb@p@DF?h@EH@@@BFFBF@@FK\\ALJdAbB`@l@Ah@BBFHBDDFZ?X`@v@fAV^BD@n@CF@@DHDHBBBCb@AFFT\\CBADAR?f@N\\RXJv@@F@N?@BP",
+                "instructions": [
+                  "Comença per Passeig de Torras i Bages · 41 m",
+                  "Gira a la dreta per Carrer de Malats · 23 m",
+                  "Gira a la dreta per Carrer de Malats · 117 m",
+                  "Gira a l’esquerra per Carrer Gran de Sant Andreu · 292 m",
+                  "Continua per Carrer d'Ignasi Iglésias · 5 m",
+                  "Gira lleugerament a l’esquerra per Carrer Gran de Sant Andreu · 136 m",
+                  "Continua per Carrer de l'Abat Odó · 3 m",
+                  "Gira lleugerament a l’esquerra per Carrer Gran de Sant Andreu · 30 m",
+                  "Continua per Carrer de Sòcrates · 4 m",
+                  "Continua per Carrer Gran de Sant Andreu · 67 m",
+                  "Gira a la dreta per Carrer del Llenguadoc · 135 m",
+                  "Gira a l’esquerra per Carrer de les Monges · 98 m",
+                  "Continua per Carrer de Nadal · 4 m",
+                  "Gira a la dreta per Rambla de Fabra i Puig · 75 m",
+                  "Continua per Carrer de Camil Fabra · 7 m",
+                  "Gira a l’esquerra per Carrer de Camil Fabra · 151 m",
+                  "Gira a la dreta per Carrer de Dublín · 104 m",
+                  "Gira a l’esquerra per Carrer de Torroella de Montgrí · 169 m",
+                  "Gira lleugerament a l’esquerra per Carrer de Portugal · 30 m",
+                  "Gira a la dreta per Carrer de Portugal · 21 m",
+                  "Gira a la dreta per Carrer del Pegàs · 66 m",
+                  "Gira a la dreta per Carrer del Pacífic · 8 m",
+                  "Gira lleugerament a la dreta per Carrer del Pegàs · 81 m",
+                  "Gira a l’esquerra per Avinguda Meridiana · 70 m",
+                  "Gira lleugerament a la dreta per Carrer de les Antilles · 11 m",
+                  "Continua per Avinguda Meridiana · 227 m",
+                  "Gira a l’esquerra · 6 m",
+                  "Continua per Ascensor - Jardins d'Elx · 0 m",
+                  "Continua per Accés per Jardins d'Elx · 82 m",
+                  "Continua per Correspondència L1 - L5 · 124 m",
+                  "Continua per Sortida per Felip II · 98 m",
+                  "Continua per Felip II · 0 m",
+                  "Continua · 5 m",
+                  "Gira a l’esquerra per Carrer de Sant Antoni Maria Claret · 7 m",
+                  "Gira a la dreta per Avinguda Meridiana · 2 m",
+                  "Continua per Carrer de Sant Antoni Maria Claret · 17 m",
+                  "Continua · 2 m",
+                  "Gira a la dreta per Avinguda Meridiana · 145 m",
+                  "Continua per Carrer d'Espronceda · 14 m",
+                  "Continua per Avinguda Meridiana · 174 m",
+                  "Continua per Carrer de Biscaia · 12 m",
+                  "Continua per Avinguda Meridiana · 9 m",
+                  "Continua per Carrer de Josep Estivill · 17 m",
+                  "Gira lleugerament a la dreta per Avinguda Meridiana · 153 m",
+                  "Continua per Carrer de las Navas de Tolosa · 17 m",
+                  "Gira a l’esquerra per Avinguda Meridiana · 336 m",
+                  "Continua per Carrer de la Nació · 9 m",
+                  "Continua per Avinguda Meridiana · 35 m",
+                  "Gira a la dreta per Carrer de Mallorca · 73 m",
+                  "Continua per Carrer de la Muntanya · 13 m",
+                  "Continua per Carrer de Mallorca · 339 m",
+                  "Gira lleugerament a l’esquerra per Carrer de Xifré · 13 m",
+                  "Gira lleugerament a la dreta per Carrer de Mallorca · 61 m",
+                  "Gira a la dreta per Carrer de la Independència · 61 m",
+                  "Gira a la dreta per Carrer de Mallorca · 118 m",
+                  "Gira a l’esquerra per Carrer del Dos de Maig · 10 m",
+                  "Gira a l’esquerra per Carrer de Mallorca · 143 m",
+                  "Gira a la dreta per Carrer de Cartagena · 45 m",
+                  "Gira a la dreta per Carrer de Cartagena · 108 m",
+                  "Gira a l’esquerra per Carrer de los Castillejos · 13 m",
+                  "Gira a l’esquerra per Carrer de Mallorca · 117 m",
+                  "Gira a la dreta per Carrer de Padilla · 49 m",
+                  "Gira a la dreta per Carrer de Mallorca · 86 m",
+                  "Gira lleugerament a la dreta per Carrer de Lepant · 67 m",
+                  "Gira lleugerament a la dreta per Carrer de Mallorca · 17 m",
+                  "Gira a la dreta · 104 m"
+                ]
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap",
+            "fetchedAt": "2026-12-07T15:03:48.851Z",
+            "realtime": false
+          }
+        ],
+        "fetchedAt": "2026-12-07T15:03:48.851Z",
+        "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap",
+        "message": "Actualitzacions FGC consultades: 2026-12-07T15:02:02.000Z. Només els trams amb una estimació retornada pel motor s’indiquen en temps real."
+      }
+    },
+    {
+      "name": "Sarrià FGC → Sagrada Família",
+      "request": {
+        "from": {
+          "id": "fgc:SR",
+          "name": "Sarrià",
+          "lon": 2.125574875,
+          "lat": 41.39849938,
+          "municipality": "Barcelona",
+          "source": "https://dadesobertes.fgc.cat/api/explore/v2.1/catalog/datasets/gtfs_stops/records",
+          "kind": "Estació"
+        },
+        "to": {
+          "id": "tmb:1.216",
+          "name": "Sagrada Família",
+          "lat": 41.403985,
+          "lon": 2.175106
+        },
+        "dateTime": "2026-12-08T09:00:00+01:00"
+      },
+      "status": 200,
+      "result": {
+        "itineraries": [
+          {
+            "id": "d94e8372d1f206cca274e264",
+            "from": {
+              "id": "fgc:SR",
+              "name": "Sarrià",
+              "lon": 2.125574875,
+              "lat": 41.39849938,
+              "municipality": "Barcelona",
+              "source": "https://dadesobertes.fgc.cat/api/explore/v2.1/catalog/datasets/gtfs_stops/records",
+              "kind": "Estació"
+            },
+            "to": {
+              "id": "tmb:1.216",
+              "name": "Sagrada Família",
+              "lat": 41.403985,
+              "lon": 2.175106
+            },
+            "startTime": "2026-12-08T09:03:00+01:00",
+            "endTime": "2026-12-08T09:29:40+01:00",
+            "durationSeconds": 1600,
+            "walkSeconds": 537,
+            "transfers": 1,
+            "legs": [
+              {
+                "id": "rO0ABXdtABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAKWZnYzo2YzRiZGFlNjAyNzQzNTEwYTYwNzgwMTAxNnw2ODJkYzdlMjA2AAoyMDI2LTEyLTA4AAAAEAAAABYAB2ZnYzpTUjIAB2ZnYzpQUjIAAA==",
+                "mode": "RAIL",
+                "from": {
+                  "id": "fgc:SR2",
+                  "name": "Sarrià",
+                  "lat": 41.3984994,
+                  "lon": 2.1255749,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "fgc:PR2",
+                  "name": "Provença",
+                  "lat": 41.3928143,
+                  "lon": 2.1580309,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:03:00+01:00",
+                "endTime": "2026-12-08T09:11:15+01:00",
+                "durationSeconds": 495,
+                "distanceMeters": 3322,
+                "routeName": "S2",
+                "operator": "FGC",
+                "namespace": "fgc",
+                "agencyId": "fgc",
+                "routeId": "S2",
+                "tripId": "6c4bdae602743510a607801016|682dc7e206",
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "SR2",
+                  "TT2",
+                  "BN2",
+                  "MN2",
+                  "SG2",
+                  "GR2",
+                  "PR2"
+                ],
+                "realtime": false,
+                "headsign": "Barcelona - Plaça Catalunya",
+                "platform": "2",
+                "geometry": "itt{Fyd~K|A{Bh@sBRyCAmRCcb@C{To@cGuAyEy@qCeKkRo@mBQoAESKgBB{FNqBZmBt@gCl@qAt@iA|E{E|CaDpGyFrEeCbBq@dAM|@YrA{@bH_K",
+                "instructions": []
+              },
+              {
+                "id": "1:2026-12-08T09:11:15+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "fgc:PR2",
+                  "name": "Provença",
+                  "lat": 41.3928143,
+                  "lon": 2.1580309,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:1.521",
+                  "name": "Diagonal",
+                  "lat": 41.394435,
+                  "lon": 2.15883,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:11:15+01:00",
+                "endTime": "2026-12-08T09:17:43+01:00",
+                "durationSeconds": 388,
+                "distanceMeters": 261.05,
+                "serviceDate": null,
+                "stopIds": [
+                  "fgc:PR2",
+                  "tmb:1.521"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": "2",
+                "geometry": "aps{FundL@BgA|AIOUZW]GM_@i@CCm@}@g@w@U[AC?a@E??Ae@D",
+                "instructions": [
+                  "Comença per Carrer de Balmes · 82 m",
+                  "Gira a la dreta per Carrer del Rosselló · 158 m",
+                  "Continua per Rosselló / FGC · 0 m",
+                  "Continua per Accés per Rosselló / FGC · 21 m"
+                ]
+              },
+              {
+                "id": "rO0ABXdYABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAEHRtYjoxLjUuMTE5NDA0MTUACjIwMjYtMTItMDgAAAANAAAADwAJdG1iOjEuNTIxAAl0bWI6MS41MjMAAA==",
+                "mode": "SUBWAY",
+                "from": {
+                  "id": "tmb:1.521",
+                  "name": "Diagonal",
+                  "lat": 41.394435,
+                  "lon": 2.15883,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:1.523",
+                  "name": "Sagrada Família",
+                  "lat": 41.403835,
+                  "lon": 2.173618,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:24:13+01:00",
+                "endTime": "2026-12-08T09:27:11+01:00",
+                "durationSeconds": 178,
+                "distanceMeters": 1638,
+                "routeName": "L5",
+                "operator": "TMB",
+                "agencyId": "tmb:tmb",
+                "routeId": "tmb:1.5.1",
+                "tripId": "tmb:1.5.11940415",
+                "directionId": 0,
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "tmb:1.521",
+                  "tmb:1.522",
+                  "tmb:1.523"
+                ],
+                "realtime": false,
+                "headsign": "Vall d'Hebron",
+                "platform": null,
+                "geometry": "ezs{FusdL_DoEi@w@o@eAWa@k@u@_@g@_@g@wAsB]i@_@s@]u@[y@Yy@U{@S}@Mo@EUoAcIKi@IWM_@GMKSIOoAgBo]yg@",
+                "instructions": []
+              },
+              {
+                "id": "3:2026-12-08T09:27:11+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "tmb:1.523",
+                  "name": "Sagrada Família",
+                  "lat": 41.403835,
+                  "lon": 2.173618,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "Destinació 4",
+                  "name": "Sagrada Família",
+                  "lat": 41.403985,
+                  "lon": 2.175106,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:27:11+01:00",
+                "endTime": "2026-12-08T09:29:40+01:00",
+                "durationSeconds": 149,
+                "distanceMeters": 209.81,
+                "serviceDate": null,
+                "stopIds": [
+                  "tmb:1.523"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "}tu{FapgL]iHRqA@?HLIBGBIDGF@F@N?@BP",
+                "instructions": [
+                  "Continua per Correspondència L5 - L2 · 125 m",
+                  "Continua per Sortida per Mallorca - Marina · 36 m",
+                  "Continua per Ascensor - Mallorca - Marina · 0 m",
+                  "Gira a la dreta · 49 m"
+                ]
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap",
+            "fetchedAt": "2026-12-07T15:03:49.532Z",
+            "realtime": false
+          },
+          {
+            "id": "acc1d48539d924f89733e2fb",
+            "from": {
+              "id": "fgc:SR",
+              "name": "Sarrià",
+              "lon": 2.125574875,
+              "lat": 41.39849938,
+              "municipality": "Barcelona",
+              "source": "https://dadesobertes.fgc.cat/api/explore/v2.1/catalog/datasets/gtfs_stops/records",
+              "kind": "Estació"
+            },
+            "to": {
+              "id": "tmb:1.216",
+              "name": "Sagrada Família",
+              "lat": 41.403985,
+              "lon": 2.175106
+            },
+            "startTime": "2026-12-08T09:15:00+01:00",
+            "endTime": "2026-12-08T09:38:05+01:00",
+            "durationSeconds": 1385,
+            "walkSeconds": 537,
+            "transfers": 1,
+            "legs": [
+              {
+                "id": "rO0ABXdtABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAKWZnYzo2YzRiZGFlNjAyNzQzNTEwYTYwNzgwMTAxNnw2ZjJkYzdlMDAyAAoyMDI2LTEyLTA4AAAAAAAAAAYAB2ZnYzpTUjIAB2ZnYzpQUjIAAA==",
+                "mode": "SUBWAY",
+                "from": {
+                  "id": "fgc:SR2",
+                  "name": "Sarrià",
+                  "lat": 41.3984994,
+                  "lon": 2.1255749,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "fgc:PR2",
+                  "name": "Provença",
+                  "lat": 41.3928143,
+                  "lon": 2.1580309,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:15:00+01:00",
+                "endTime": "2026-12-08T09:23:15+01:00",
+                "durationSeconds": 495,
+                "distanceMeters": 3321,
+                "routeName": "L6",
+                "operator": "FGC",
+                "namespace": "fgc",
+                "agencyId": "fgc",
+                "routeId": "L6",
+                "tripId": "6c4bdae602743510a607801016|6f2dc7e002",
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "SR2",
+                  "TT2",
+                  "BN2",
+                  "MN2",
+                  "SG2",
+                  "GR2",
+                  "PR2"
+                ],
+                "realtime": false,
+                "headsign": "Barcelona - Plaça Catalunya",
+                "platform": "2",
+                "geometry": "ktt{F{d~K~AyBRi@TiAH_AFyAAcO@iB?qH?yCA{L?gD?s@A_EAqG@sAEuCGo@Ea@_@qD_AmDQm@}@oCS[}C{FsEsI_@{@Oq@SoACSEm@Ey@B{FNqBZmBt@gCl@qAt@iA|E{E|CaDpGyFrEeCbBq@dAM|@YrA{@bH_K",
+                "instructions": []
+              },
+              {
+                "id": "1:2026-12-08T09:23:15+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "fgc:PR2",
+                  "name": "Provença",
+                  "lat": 41.3928143,
+                  "lon": 2.1580309,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:1.521",
+                  "name": "Diagonal",
+                  "lat": 41.394435,
+                  "lon": 2.15883,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:23:15+01:00",
+                "endTime": "2026-12-08T09:29:43+01:00",
+                "durationSeconds": 388,
+                "distanceMeters": 261.05,
+                "serviceDate": null,
+                "stopIds": [
+                  "fgc:PR2",
+                  "tmb:1.521"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": "2",
+                "geometry": "aps{FundL@BgA|AIOUZW]GM_@i@CCm@}@g@w@U[AC?a@E??Ae@D",
+                "instructions": [
+                  "Comença per Carrer de Balmes · 82 m",
+                  "Gira a la dreta per Carrer del Rosselló · 158 m",
+                  "Continua per Rosselló / FGC · 0 m",
+                  "Continua per Accés per Rosselló / FGC · 21 m"
+                ]
+              },
+              {
+                "id": "rO0ABXdYABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAEHRtYjoxLjUuMTE5NDA0NDAACjIwMjYtMTItMDgAAAANAAAADwAJdG1iOjEuNTIxAAl0bWI6MS41MjMAAA==",
+                "mode": "SUBWAY",
+                "from": {
+                  "id": "tmb:1.521",
+                  "name": "Diagonal",
+                  "lat": 41.394435,
+                  "lon": 2.15883,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:1.523",
+                  "name": "Sagrada Família",
+                  "lat": 41.403835,
+                  "lon": 2.173618,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:32:38+01:00",
+                "endTime": "2026-12-08T09:35:36+01:00",
+                "durationSeconds": 178,
+                "distanceMeters": 1638,
+                "routeName": "L5",
+                "operator": "TMB",
+                "agencyId": "tmb:tmb",
+                "routeId": "tmb:1.5.1",
+                "tripId": "tmb:1.5.11940440",
+                "directionId": 0,
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "tmb:1.521",
+                  "tmb:1.522",
+                  "tmb:1.523"
+                ],
+                "realtime": false,
+                "headsign": "Vall d'Hebron",
+                "platform": null,
+                "geometry": "ezs{FusdL_DoEi@w@o@eAWa@k@u@_@g@_@g@wAsB]i@_@s@]u@[y@Yy@U{@S}@Mo@EUoAcIKi@IWM_@GMKSIOoAgBo]yg@",
+                "instructions": []
+              },
+              {
+                "id": "3:2026-12-08T09:35:36+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "tmb:1.523",
+                  "name": "Sagrada Família",
+                  "lat": 41.403835,
+                  "lon": 2.173618,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "Destinació 4",
+                  "name": "Sagrada Família",
+                  "lat": 41.403985,
+                  "lon": 2.175106,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:35:36+01:00",
+                "endTime": "2026-12-08T09:38:05+01:00",
+                "durationSeconds": 149,
+                "distanceMeters": 209.81,
+                "serviceDate": null,
+                "stopIds": [
+                  "tmb:1.523"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "}tu{FapgL]iHRqA@?HLIBGBIDGF@F@N?@BP",
+                "instructions": [
+                  "Continua per Correspondència L5 - L2 · 125 m",
+                  "Continua per Sortida per Mallorca - Marina · 36 m",
+                  "Continua per Ascensor - Mallorca - Marina · 0 m",
+                  "Gira a la dreta · 49 m"
+                ]
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap",
+            "fetchedAt": "2026-12-07T15:03:49.532Z",
+            "realtime": false
+          },
+          {
+            "id": "b4f41e77991237dd40dc720e",
+            "from": {
+              "id": "fgc:SR",
+              "name": "Sarrià",
+              "lon": 2.125574875,
+              "lat": 41.39849938,
+              "municipality": "Barcelona",
+              "source": "https://dadesobertes.fgc.cat/api/explore/v2.1/catalog/datasets/gtfs_stops/records",
+              "kind": "Estació"
+            },
+            "to": {
+              "id": "tmb:1.216",
+              "name": "Sagrada Família",
+              "lat": 41.403985,
+              "lon": 2.175106
+            },
+            "startTime": "2026-12-08T09:23:00+01:00",
+            "endTime": "2026-12-08T09:46:30+01:00",
+            "durationSeconds": 1410,
+            "walkSeconds": 537,
+            "transfers": 1,
+            "legs": [
+              {
+                "id": "rO0ABXdtABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAKWZnYzo2YzRiZGFlNjAyNzQzNTEwYTYwNzgwMTAxNnw2ODJkYzdlMjA0AAoyMDI2LTEyLTA4AAAAEAAAABYAB2ZnYzpTUjIAB2ZnYzpQUjIAAA==",
+                "mode": "RAIL",
+                "from": {
+                  "id": "fgc:SR2",
+                  "name": "Sarrià",
+                  "lat": 41.3984994,
+                  "lon": 2.1255749,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "fgc:PR2",
+                  "name": "Provença",
+                  "lat": 41.3928143,
+                  "lon": 2.1580309,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:23:00+01:00",
+                "endTime": "2026-12-08T09:31:15+01:00",
+                "durationSeconds": 495,
+                "distanceMeters": 3322,
+                "routeName": "S2",
+                "operator": "FGC",
+                "namespace": "fgc",
+                "agencyId": "fgc",
+                "routeId": "S2",
+                "tripId": "6c4bdae602743510a607801016|682dc7e204",
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "SR2",
+                  "TT2",
+                  "BN2",
+                  "MN2",
+                  "SG2",
+                  "GR2",
+                  "PR2"
+                ],
+                "realtime": false,
+                "headsign": "Barcelona - Plaça Catalunya",
+                "platform": "2",
+                "geometry": "itt{Fyd~K|A{Bh@sBRyCAmRCcb@C{To@cGuAyEy@qCeKkRo@mBQoAESKgBB{FNqBZmBt@gCl@qAt@iA|E{E|CaDpGyFrEeCbBq@dAM|@YrA{@bH_K",
+                "instructions": []
+              },
+              {
+                "id": "1:2026-12-08T09:31:15+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "fgc:PR2",
+                  "name": "Provença",
+                  "lat": 41.3928143,
+                  "lon": 2.1580309,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:1.521",
+                  "name": "Diagonal",
+                  "lat": 41.394435,
+                  "lon": 2.15883,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:31:15+01:00",
+                "endTime": "2026-12-08T09:37:43+01:00",
+                "durationSeconds": 388,
+                "distanceMeters": 261.05,
+                "serviceDate": null,
+                "stopIds": [
+                  "fgc:PR2",
+                  "tmb:1.521"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": "2",
+                "geometry": "aps{FundL@BgA|AIOUZW]GM_@i@CCm@}@g@w@U[AC?a@E??Ae@D",
+                "instructions": [
+                  "Comença per Carrer de Balmes · 82 m",
+                  "Gira a la dreta per Carrer del Rosselló · 158 m",
+                  "Continua per Rosselló / FGC · 0 m",
+                  "Continua per Accés per Rosselló / FGC · 21 m"
+                ]
+              },
+              {
+                "id": "rO0ABXdYABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAEHRtYjoxLjUuMTE5NDA0NjYACjIwMjYtMTItMDgAAAANAAAADwAJdG1iOjEuNTIxAAl0bWI6MS41MjMAAA==",
+                "mode": "SUBWAY",
+                "from": {
+                  "id": "tmb:1.521",
+                  "name": "Diagonal",
+                  "lat": 41.394435,
+                  "lon": 2.15883,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:1.523",
+                  "name": "Sagrada Família",
+                  "lat": 41.403835,
+                  "lon": 2.173618,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:41:03+01:00",
+                "endTime": "2026-12-08T09:44:01+01:00",
+                "durationSeconds": 178,
+                "distanceMeters": 1638,
+                "routeName": "L5",
+                "operator": "TMB",
+                "agencyId": "tmb:tmb",
+                "routeId": "tmb:1.5.1",
+                "tripId": "tmb:1.5.11940466",
+                "directionId": 0,
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "tmb:1.521",
+                  "tmb:1.522",
+                  "tmb:1.523"
+                ],
+                "realtime": false,
+                "headsign": "Vall d'Hebron",
+                "platform": null,
+                "geometry": "ezs{FusdL_DoEi@w@o@eAWa@k@u@_@g@_@g@wAsB]i@_@s@]u@[y@Yy@U{@S}@Mo@EUoAcIKi@IWM_@GMKSIOoAgBo]yg@",
+                "instructions": []
+              },
+              {
+                "id": "3:2026-12-08T09:44:01+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "tmb:1.523",
+                  "name": "Sagrada Família",
+                  "lat": 41.403835,
+                  "lon": 2.173618,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "Destinació 4",
+                  "name": "Sagrada Família",
+                  "lat": 41.403985,
+                  "lon": 2.175106,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:44:01+01:00",
+                "endTime": "2026-12-08T09:46:30+01:00",
+                "durationSeconds": 149,
+                "distanceMeters": 209.81,
+                "serviceDate": null,
+                "stopIds": [
+                  "tmb:1.523"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "}tu{FapgL]iHRqA@?HLIBGBIDGF@F@N?@BP",
+                "instructions": [
+                  "Continua per Correspondència L5 - L2 · 125 m",
+                  "Continua per Sortida per Mallorca - Marina · 36 m",
+                  "Continua per Ascensor - Mallorca - Marina · 0 m",
+                  "Gira a la dreta · 49 m"
+                ]
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap",
+            "fetchedAt": "2026-12-07T15:03:49.532Z",
+            "realtime": false
+          },
+          {
+            "id": "c647642f075eb71f1c856cd5",
+            "from": {
+              "id": "fgc:SR",
+              "name": "Sarrià",
+              "lon": 2.125574875,
+              "lat": 41.39849938,
+              "municipality": "Barcelona",
+              "source": "https://dadesobertes.fgc.cat/api/explore/v2.1/catalog/datasets/gtfs_stops/records",
+              "kind": "Estació"
+            },
+            "to": {
+              "id": "tmb:1.216",
+              "name": "Sagrada Família",
+              "lat": 41.403985,
+              "lon": 2.175106
+            },
+            "startTime": "2026-12-08T09:03:00+01:00",
+            "endTime": "2026-12-08T09:46:31+01:00",
+            "durationSeconds": 2611,
+            "walkSeconds": 2116,
+            "transfers": 0,
+            "legs": [
+              {
+                "id": "rO0ABXdtABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAKWZnYzo2YzRiZGFlNjAyNzQzNTEwYTYwNzgwMTAxNnw2ODJkYzdlMjA2AAoyMDI2LTEyLTA4AAAAEAAAABYAB2ZnYzpTUjIAB2ZnYzpQUjIAAA==",
+                "mode": "RAIL",
+                "from": {
+                  "id": "fgc:SR2",
+                  "name": "Sarrià",
+                  "lat": 41.3984994,
+                  "lon": 2.1255749,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "fgc:PR2",
+                  "name": "Provença",
+                  "lat": 41.3928143,
+                  "lon": 2.1580309,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:03:00+01:00",
+                "endTime": "2026-12-08T09:11:15+01:00",
+                "durationSeconds": 495,
+                "distanceMeters": 3322,
+                "routeName": "S2",
+                "operator": "FGC",
+                "namespace": "fgc",
+                "agencyId": "fgc",
+                "routeId": "S2",
+                "tripId": "6c4bdae602743510a607801016|682dc7e206",
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "SR2",
+                  "TT2",
+                  "BN2",
+                  "MN2",
+                  "SG2",
+                  "GR2",
+                  "PR2"
+                ],
+                "realtime": false,
+                "headsign": "Barcelona - Plaça Catalunya",
+                "platform": "2",
+                "geometry": "itt{Fyd~K|A{Bh@sBRyCAmRCcb@C{To@cGuAyEy@qCeKkRo@mBQoAESKgBB{FNqBZmBt@gCl@qAt@iA|E{E|CaDpGyFrEeCbBq@dAM|@YrA{@bH_K",
+                "instructions": []
+              },
+              {
+                "id": "1:2026-12-08T09:11:15+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "fgc:PR2",
+                  "name": "Provença",
+                  "lat": 41.3928143,
+                  "lon": 2.1580309,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "Destinació 2",
+                  "name": "Sagrada Família",
+                  "lat": 41.403985,
+                  "lon": 2.175106,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:11:15+01:00",
+                "endTime": "2026-12-08T09:46:31+01:00",
+                "durationSeconds": 2116,
+                "distanceMeters": 2305.18,
+                "serviceDate": null,
+                "stopIds": [
+                  "fgc:PR2"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": "2",
+                "geometry": "aps{FundL@BgA|AIOUZW]GM_@i@CCm@}@g@w@U[AC?a@AE?GEAKOIMEIG?K?O?OSk@{@GI]g@a@m@c@k@MS@IEICCS_@W]IOGDOSKMKOi@w@o@_AWc@CC?AGGCGAACCA?GIw@iAG]E?C?A?E@]sBCKACAICMEYGBA?A@C@I@GBG@G@A?C@E@i@qDKk@G?AKAEEWDE@CCIy@oFKc@CICCAB??aBqDyGcE|AgC???AIOQWAACCACCEr@cAACa@u@k@}@ACi@y@EGp@_ACAEICECE?w@AEiA_BCE_@k@]?CEEEEGAAAC?k@OMMS_@k@u@gAAAg@@AA?AGGEGCE?y@e@o@aAyACEe@@A@EECEEGAE@C@q@CEi@u@uAsBCEU[CEMBGJEDA?GF]\\BP",
+                "instructions": [
+                  "Comença per Carrer de Balmes · 82 m",
+                  "Gira a la dreta per Carrer del Rosselló · 141 m",
+                  "Gira a la dreta per Rambla de Catalunya · 66 m",
+                  "Gira a la dreta per Carrer del Rosselló · 143 m",
+                  "Gira a la dreta per Passeig de Gràcia · 63 m",
+                  "Gira a la dreta per Passeig de Gràcia · 21 m",
+                  "Continua per Carrer del Rosselló · 168 m",
+                  "Gira lleugerament a la dreta per Avinguda Diagonal · 398 m",
+                  "Gira a l’esquerra · 2 m",
+                  "Continua per Avinguda Diagonal · 0 m",
+                  "Continua per Accés per Avinguda Diagonal · 93 m",
+                  "Continua per Correspondència L5 - L4 · 177 m",
+                  "Continua per Sortida per Passeig Sant Joan · 77 m",
+                  "Continua per Passeig Sant Joan · 0 m",
+                  "Gira a la dreta · 1 m",
+                  "Gira a l’esquerra per Passeig de Sant Joan · 73 m",
+                  "Gira a l’esquerra · 107 m",
+                  "Gira a la dreta per Carrer de Roger de Flor · 78 m",
+                  "Gira a l’esquerra per Carrer de Mallorca · 87 m",
+                  "Gira a l’esquerra per Carrer de Mallorca · 17 m",
+                  "Gira a la dreta per Carrer de Nàpols · 34 m",
+                  "Gira a l’esquerra per Carrer de Nàpols · 47 m",
+                  "Continua per Carrer de Mallorca · 66 m",
+                  "Continua per Carrer de Mallorca · 314 m",
+                  "Gira a l’esquerra per Carrer de la Marina · 45 m",
+                  "Gira a l’esquerra · 8 m"
+                ]
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap",
+            "fetchedAt": "2026-12-07T15:03:49.532Z",
+            "realtime": false
+          },
+          {
+            "id": "602526ef174642f6efa0aec1",
+            "from": {
+              "id": "fgc:SR",
+              "name": "Sarrià",
+              "lon": 2.125574875,
+              "lat": 41.39849938,
+              "municipality": "Barcelona",
+              "source": "https://dadesobertes.fgc.cat/api/explore/v2.1/catalog/datasets/gtfs_stops/records",
+              "kind": "Estació"
+            },
+            "to": {
+              "id": "tmb:1.216",
+              "name": "Sagrada Família",
+              "lat": 41.403985,
+              "lon": 2.175106
+            },
+            "startTime": "2026-12-08T09:15:46+01:00",
+            "endTime": "2026-12-08T09:56:26+01:00",
+            "durationSeconds": 2440,
+            "walkSeconds": 1096,
+            "transfers": 0,
+            "legs": [
+              {
+                "id": "0:2026-12-08T09:15:46+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "Origen 1",
+                  "name": "Sarrià",
+                  "lat": 41.3984994,
+                  "lon": 2.1255749,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:2.3933.700098",
+                  "name": "Capità Arenas - Final de trajecte",
+                  "lat": 41.391972,
+                  "lon": 2.125243,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:15:46+01:00",
+                "endTime": "2026-12-08T09:30:00+01:00",
+                "durationSeconds": 854,
+                "distanceMeters": 1023.68,
+                "serviceDate": null,
+                "stopIds": [
+                  "tmb:2.3933.700098"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "geometry": "sst{Fyc~Ku@nA@@CDLPQVNREF??FLJId@c@BCLMZ]Z_@LQJMT[b@q@LO\\i@NSdAsABG@DBB@B@@BDf@z@PZRZHDBBDBHBVV@@@@@@BB@AHFLHPJPHHDD@@HD@HBH@@GBARBP@R@RCZGD?Xj@p@lANVR\\ADNXNG\\GDR\\KfASTETI@FJAJ?BGb@IXE\\Gd@KLEDHPGNGBGLGfA_@AE",
+                "instructions": [
+                  "Comença per Vies 2-4 · 47 m",
+                  "Continua per escalator · 4 m",
+                  "Gira a l’esquerra · 41 m",
+                  "Gira a l’esquerra · 0 m",
+                  "Gira a la dreta · 8 m",
+                  "Gira a l’esquerra per Carrer del Cardenal Sentmenat · 255 m",
+                  "Gira a la dreta per Carrer del Cardenal Sentmenat · 12 m",
+                  "Continua per Carrer dels Vergós · 100 m",
+                  "Continua per Carrer de l'Abat Samsó · 7 m",
+                  "Continua per Carrer dels Vergós · 53 m",
+                  "Gira lleugerament a l’esquerra per Carrer de Bonaplata · 14 m",
+                  "Gira a l’esquerra per Plaça d'Artós · 70 m",
+                  "Gira a la dreta per Carrer de Santa Amèlia · 100 m",
+                  "Gira a l’esquerra per Carrer de Fontcoberta · 23 m",
+                  "Continua per Carrer del Capità Arenas · 112 m",
+                  "Continua per Carrer de Manuel de Falla · 17 m",
+                  "Gira lleugerament a la dreta per Carrer del Capità Arenas · 87 m",
+                  "Gira lleugerament a l’esquerra per Carrer de Francesc Carbonell · 24 m",
+                  "Gira a la dreta per Carrer del Capità Arenas · 50 m"
+                ]
+              },
+              {
+                "id": "rO0ABXdvABhTQ0hFRFVMRURfVFJBTlNJVF9MRUdfVjMAGHRtYjoyLjM0LjkzLjM0NjE4MjAuMjg0NwAKMjAyNi0xMi0wOAAAAAAAAAAMABF0bWI6Mi4zOTMzLjcwMDA5OAAQdG1iOjIuNzg0LjY3NDM4MQAA",
+                "mode": "BUS",
+                "from": {
+                  "id": "tmb:2.3933.700098",
+                  "name": "Capità Arenas - Final de trajecte",
+                  "lat": 41.391972,
+                  "lon": 2.125243,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "tmb:2.784.674381",
+                  "name": "València - Lepant",
+                  "lat": 41.403208,
+                  "lon": 2.177417,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:30:00+01:00",
+                "endTime": "2026-12-08T09:52:24+01:00",
+                "durationSeconds": 1344,
+                "distanceMeters": 5173,
+                "routeName": "34",
+                "operator": "TMB",
+                "agencyId": "tmb:tmb",
+                "routeId": "tmb:2.34.2847",
+                "tripId": "tmb:2.34.93.3461820.2847",
+                "directionId": 0,
+                "serviceDate": "2026-12-08",
+                "stopIds": [
+                  "tmb:2.3933.700098",
+                  "tmb:2.494.674437",
+                  "tmb:2.42.676832",
+                  "tmb:2.373.676779",
+                  "tmb:2.822.674438",
+                  "tmb:2.168.691340",
+                  "tmb:2.929.691353",
+                  "tmb:2.94.691306",
+                  "tmb:2.1080.690454",
+                  "tmb:2.3874.699241",
+                  "tmb:2.1228.696966",
+                  "tmb:2.1318.674380",
+                  "tmb:2.784.674381"
+                ],
+                "realtime": false,
+                "headsign": "Pl. Virrei Amat",
+                "platform": null,
+                "geometry": "{js{F}a~K~Ak@ZOhBo@rLcElBq@BABEBE@G?E?GAEsAmI??uDiUm@oDIg@mCsPgEkW??gCyNs@iEE]A[A]?SA_@AOCMCMEMGKCEGGGEECYIGCCEEGCIACw@aFCQmCkPaAaG_EwVs@uE]wBaC_Oc@iCAK?I?E@E?E?C@I?CAE?EAGAEc@qAEOYcBgBgLcBgK?GAE?C?G@E@E@G?A@M@K?EAEU}A?Ag@}C_BaK?E?E@Cx@iApBwCBGBGBI?K?IAIAIEGaEcGs@gAiJeN?AyN}S",
+                "instructions": []
+              },
+              {
+                "id": "2:2026-12-08T09:52:24+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "tmb:2.784.674381",
+                  "name": "València - Lepant",
+                  "lat": 41.403208,
+                  "lon": 2.177417,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "Destinació 3",
+                  "name": "Sagrada Família",
+                  "lat": 41.403985,
+                  "lon": 2.175106,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:52:24+01:00",
+                "endTime": "2026-12-08T09:56:26+01:00",
+                "durationSeconds": 242,
+                "distanceMeters": 268.4,
+                "serviceDate": null,
+                "stopIds": [
+                  "tmb:2.784.674381"
+                ],
+                "realtime": false,
+                "headsign": null,
+                "platform": null,
+                "geometry": "_qu{FyghL?A`@h@`@l@IJEHCBBt@CDFJkBhCY`@EDILGHGJEDA?GF]\\BP",
+                "instructions": [
+                  "Comença per Carrer de València · 94 m",
+                  "Gira a l’esquerra per Carrer de la Marina · 167 m",
+                  "Gira a l’esquerra · 8 m"
+                ]
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap",
+            "fetchedAt": "2026-12-07T15:03:49.532Z",
+            "realtime": false
+          },
+          {
+            "id": "a03a2c8ffb44c1357cd1e4be",
+            "from": {
+              "id": "fgc:SR",
+              "name": "Sarrià",
+              "lon": 2.125574875,
+              "lat": 41.39849938,
+              "municipality": "Barcelona",
+              "source": "https://dadesobertes.fgc.cat/api/explore/v2.1/catalog/datasets/gtfs_stops/records",
+              "kind": "Estació"
+            },
+            "to": {
+              "id": "tmb:1.216",
+              "name": "Sagrada Família",
+              "lat": 41.403985,
+              "lon": 2.175106
+            },
+            "startTime": "2026-12-08T09:00:00+01:00",
+            "endTime": "2026-12-08T10:15:18+01:00",
+            "durationSeconds": 4518,
+            "walkSeconds": 4518,
+            "transfers": 0,
+            "legs": [
+              {
+                "id": "0:2026-12-08T09:00:00+01:00",
+                "mode": "WALK",
+                "from": {
+                  "id": "Origen 1",
+                  "name": "Sarrià",
+                  "lat": 41.3984994,
+                  "lon": 2.1255749,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "to": {
+                  "id": "Destinació 1",
+                  "name": "Sagrada Família",
+                  "lat": 41.403985,
+                  "lon": 2.175106,
+                  "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap"
+                },
+                "startTime": "2026-12-08T09:00:00+01:00",
+                "endTime": "2026-12-08T10:15:18+01:00",
+                "durationSeconds": 4518,
+                "distanceMeters": 5338.95,
+                "serviceDate": null,
+                "stopIds": [],
+                "realtime": false,
+                "headsign": null,
+                "geometry": "sst{Fyc~Ku@nA@@CDLPQVNREF??FLJId@c@BCLMZ]Z_@LQJMT[b@q@LO\\i@NSdAsABGCEIQa@u@i@_ABEDCDGHI?EAECEEGCCIEQ]GKQ]AmA@aA?UDOAI?I?C?o@?W?KCKAYBsA@M?M?G?GAKAU?m@?W@K?u@AEAE?E?QAM?G@C@??M?Q?cA?e@?m@CMFM?W?]?QCEAE?M?oB?I?q@?u@?S?E?M?M?mC?CFUDG?CCMCOACEG?S?W?yBAuC?EDQAO?O?GAuD?[@S?I?KCU?e@?KCq@Ai@A_@AS?CAU?OCIIw@Ca@Ge@G_@AIBENS^g@@BDEDG@I~@qA^k@BADIBE@Ax@kAh@s@DCDEDG@Gp@aAPUBEBBDGDGACBE~@qA@?DGDE@Cf@u@Ze@B?BEDG@EPUT]\\e@BCBEDEBErC{DGKGIc@w@Sa@EIJKQ[NSGK|@oAv@iA?GAU[iBCOAI_@}BGKEUEQ?[?A]wBAG_@aCCOCSCMAEEWCMmAqHCOAKCIAIAIKo@m@oDCECCCKAGAKAG?ICQa@iCCGAAA@AA?EAGAGAGAEAIAC?ABC?A?AAIGa@c@oCEUCOkAkHAICKM_AEMEAE?MSKMQ[CCEGCEAAGKJM?k@?GIO@EDGFG@ABCIm@m@wDGAAGAMCMACBEAKk@mDM}@Mi@SLCGCGGIFKCa@S[HKFKBCi@qDKk@G?AKAEEWDE@CCIy@oFKc@CICCAB??aBqDyGcE|AgC???AIOQWAACCACCECBc@?EAEKkAeBIKAm@BIIMGGABe@AcBcCEGCE?w@@AIKEGCECBe@?EG{@qAg@s@EG?q@AEEGGOU?SAs@iAs@cACE?m@@CEECEEGCEE??D?@qAi@]iHRqA@?HLDHGF]\\BP",
+                "instructions": [
+                  "Comença per Vies 2-4 · 47 m",
+                  "Continua per escalator · 4 m",
+                  "Gira a l’esquerra · 41 m",
+                  "Gira a l’esquerra · 0 m",
+                  "Gira a la dreta · 8 m",
+                  "Gira a l’esquerra per Carrer del Cardenal Sentmenat · 255 m",
+                  "Gira a l’esquerra per Carrer dels Vergós · 78 m",
+                  "Gira a la dreta per Carrer dels Vergós · 64 m",
+                  "Continua per Via Augusta · 92 m",
+                  "Gira lleugerament a l’esquerra per Carrer de la Nena Casas · 10 m",
+                  "Continua per Plaça del Carril · 20 m",
+                  "Continua per Carrer del Milanesat · 15 m",
+                  "Continua per Via Augusta · 52 m",
+                  "Continua per Carrer del Doctor Roux · 12 m",
+                  "Continua per Via Augusta · 105 m",
+                  "Gira lleugerament a l’esquerra per Carrer del Rosari · 13 m",
+                  "Continua per Via Augusta · 69 m",
+                  "Gira lleugerament a la dreta per Ronda del General Mitre · 49 m",
+                  "Gira lleugerament a la dreta per Via Augusta · 193 m",
+                  "Gira lleugerament a l’esquerra per Carrer de Ganduxer · 17 m",
+                  "Gira lleugerament a la dreta per Via Augusta · 147 m",
+                  "Continua per Carrer del Modolell · 14 m",
+                  "Continua per Via Augusta · 99 m",
+                  "Continua per Carrer de Vallmajor · 9 m",
+                  "Continua per Via Augusta · 93 m",
+                  "Continua per Carrer de Calvet · 16 m",
+                  "Gira lleugerament a l’esquerra per Via Augusta · 81 m",
+                  "Gira lleugerament a la dreta per Carrer d'Amigó · 38 m",
+                  "Continua per Carrer de la Reina Victòria · 9 m",
+                  "Gira a l’esquerra per Carrer d'Amigó · 376 m",
+                  "Gira lleugerament a l’esquerra per Carrer de Marià Cubí · 10 m",
+                  "Gira lleugerament a la dreta per Carrer d'Amigó · 57 m",
+                  "Continua per Carrer de l'Avenir · 8 m",
+                  "Continua per Carrer d'Amigó · 116 m",
+                  "Gira a l’esquerra per Carrer d'Amigó · 13 m",
+                  "Continua per Travessera de Gràcia · 78 m",
+                  "Gira a la dreta per Carrer de Casanova · 19 m",
+                  "Gira a la dreta per Carrer de Casanova · 91 m",
+                  "Gira a l’esquerra per Avinguda Diagonal · 60 m",
+                  "Continua per Passatge de Marimon · 11 m",
+                  "Continua per Avinguda Diagonal · 63 m",
+                  "Continua per Carrer de Muntaner · 17 m",
+                  "Continua per Avinguda Diagonal · 12 m",
+                  "Gira a la dreta per Avinguda Diagonal · 298 m",
+                  "Continua per Carrer de Tuset · 18 m",
+                  "Continua per Avinguda Diagonal · 105 m",
+                  "Gira lleugerament a la dreta per Carrer de Balmes · 17 m",
+                  "Continua per Avinguda Diagonal · 80 m",
+                  "Gira lleugerament a la dreta per Via Augusta · 24 m",
+                  "Gira lleugerament a la dreta per Avinguda Diagonal · 280 m",
+                  "Gira a l’esquerra per Passeig de Gràcia · 6 m",
+                  "Gira lleugerament a la dreta per Plaça del Cinc d'Oros · 36 m",
+                  "Continua per Passeig de Gràcia · 28 m",
+                  "Gira a l’esquerra per Plaça del Cinc d'Oros · 22 m",
+                  "Gira a l’esquerra per Avinguda Diagonal · 293 m",
+                  "Gira a la dreta per Carrer de Roger de Llúria · 14 m",
+                  "Gira a la dreta per Avinguda Diagonal · 37 m",
+                  "Gira a la dreta per Carrer del Rosselló · 14 m",
+                  "Continua per Avinguda Diagonal · 262 m",
+                  "Gira a l’esquerra · 2 m",
+                  "Continua per Avinguda Diagonal · 0 m",
+                  "Continua per Accés per Avinguda Diagonal · 93 m",
+                  "Continua per Correspondència L5 - L4 · 177 m",
+                  "Continua per Sortida per Passeig Sant Joan · 77 m",
+                  "Continua per Passeig Sant Joan · 0 m",
+                  "Gira a la dreta · 1 m",
+                  "Gira a l’esquerra per Passeig de Sant Joan · 59 m",
+                  "Gira a la dreta per Carrer de Provença · 66 m",
+                  "Gira lleugerament a la dreta per Carrer de Roger de Flor · 68 m",
+                  "Gira a la dreta per Carrer de Provença · 83 m",
+                  "Gira lleugerament a la dreta per Carrer de Nàpols · 72 m",
+                  "Gira lleugerament a la dreta per Carrer de Provença · 105 m",
+                  "Gira lleugerament a l’esquerra per Carrer de Sicília · 16 m",
+                  "Gira a l’esquerra per Carrer de Provença · 23 m",
+                  "Gira lleugerament a la dreta per Carrer de Provença · 82 m",
+                  "Gira lleugerament a la dreta per Carrer de Sardenya · 44 m",
+                  "Gira a l’esquerra · 3 m",
+                  "Continua per Plaça de la Sagrada Família · 0 m",
+                  "Continua per Accés per Plaça de la Sagrada Família · 48 m",
+                  "Continua per Correspondència L5 - L2 · 125 m",
+                  "Continua per Sortida per Mallorca - Marina · 36 m",
+                  "Continua per Ascensor - Mallorca - Marina · 0 m",
+                  "Gira a la dreta · 48 m"
+                ]
+              }
+            ],
+            "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap",
+            "fetchedAt": "2026-12-07T15:03:49.532Z",
+            "realtime": false
+          }
+        ],
+        "fetchedAt": "2026-12-07T15:03:49.532Z",
+        "source": "OpenTripPlanner 2 · GTFS + OpenStreetMap",
+        "message": "Actualitzacions FGC consultades: 2026-12-07T15:02:02.000Z. Només els trams amb una estimació retornada pel motor s’indiquen en temps real."
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  email {$ACME_EMAIL}
+}
+{$DOMAIN} {
+  encode zstd gzip
+  header {
+    X-Content-Type-Options nosniff
+    Referrer-Policy strict-origin-when-cross-origin
+    -Server
+  }
+  request_body {
+    max_size 1MB
+  }
+  @api path /api/health /api/places /api/coverage /api/incidents /api/plan /api/impacts /api/alternatives
+  handle @api {
+    reverse_proxy api:3001 {
+      transport http {
+        dial_timeout 5s
+        response_header_timeout 35s
+      }
+    }
+  }
+  @private path /api /api/* /internal /internal/* /otp /otp/* /.* /*.env /*.jar /*.obj
+  handle @private {
+    respond 404
+  }
+  handle {
+    root * /srv
+    try_files {path} /index.html
+    file_server
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-08",
+  "historyBeforeWork": "No previous commits or remotes",
+  "indexFilesReviewed": 239,
+  "indexBytesReviewed": 3191596,
+  "knownSecretPatternMatches": 0,
+  "excludedFilesFound": 0,
+  "apkSha256": "2a9f39088389614eca663eb7174b29ca1075768e395dab8bd9d3b6c4a66936cc",
+  "githubAuthentication": "none",
+  "publicPublication": "Authorized by user on 2026-12-08; pending GitHub authentication",
+  "note": "Pattern scan and filename/manual review, not a guarantee of absence of every possible secret. Three pre-existing whitespace warnings were left untouched to avoid cosmetic changes."
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "image": "eclipse-temurin:25-jre",
+    "digest": "sha256:9d77fb5aea608a432ba5d27f56955e785b8f7f2f646672f702d1c662d4de556c",
+    "platforms": [
+      "linux/amd64",
+      "linux/ppc64le",
+      "linux/s390x",
+      "linux/arm64",
+      "unknown/unknown",
+      "unknown/unknown",
+      "unknown/unknown",
+      "unknown/unknown",
+      "windows/amd64",
+      "windows/amd64"
+    ]
+  },
+  {
+    "image": "node:24.22.3-bookworm-slim",
+    "digest": "sha256:873f586f3794f52281bd039bf02c048a0be08fde619338f9941bad1eb6b34530",
+    "platforms": [
+      "linux/amd64",
+      "linux/ppc64le",
+      "linux/arm64",
+      "unknown/unknown",
+      "unknown/unknown",
+      "unknown/unknown"
+    ]
+  },
+  {
+    "image": "caddy:2-alpine",
+    "digest": "sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0",
+    "platforms": [
+      "linux/amd64",
+      "linux/ppc64le",
+      "linux/s390x",
+      "linux/arm",
+      "linux/arm64",
+      "linux/arm",
+      "linux/riscv64",
+      "unknown/unknown",
+      "unknown/unknown",
+      "unknown/unknown",
+      "unknown/unknown",
+      "unknown/unknown",
+      "unknown/unknown",
+      "unknown/unknown"
+    ]
+  }
+]

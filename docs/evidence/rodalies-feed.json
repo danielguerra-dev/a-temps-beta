@@ -1,0 +1,120 @@
+{
+  "downloadUrl": "https://ssl.renfe.com/ftransit/Fichero_CER_FOMENTO/fomento_transit.zip",
+  "license": "CC BY 4.0",
+  "preparedAt": "2026-12-08T11:42:33.840189+00:00",
+  "sourceSha256": "d004021d5afa2292641f79811bcdcc842f8cc7c0a5cc46cefa4d31cd8320df26",
+  "derivedSha256": "fe6dbebbd5f0e1cfa01d09c75c7181f33426c4a86c06927fa7189c78ade24b07",
+  "counts": {
+    "agency.txt": 1,
+    "routes.txt": 57,
+    "trips.txt": 34263,
+    "calendar.txt": 30,
+    "stop_times.txt": 418449,
+    "stops.txt": 143,
+    "shapes.txt": 9696,
+    "transfers.txt": 2
+  },
+  "routeTypes": {
+    "2": 33,
+    "3": 24
+  },
+  "lines": [
+    "R1",
+    "R2",
+    "R2N",
+    "R2S",
+    "R3",
+    "R4",
+    "R7",
+    "R8"
+  ],
+  "calendarStart": "20261208",
+  "calendarEnd": "20270106",
+  "activeDate": "20261208",
+  "activeTrips": 1003,
+  "transformation": "Only Barcelona Rodalies R1/R2/R2N/R2S/R3/R4/R7/R8; consistent whitespace trimming; related rows retained; no invented schedules or geometry",
+  "stations": [
+    {
+      "stop_id": "71704",
+      "stop_name": "Platja de Castelldefels",
+      "stop_lat": "41.2669823",
+      "stop_lon": "1.95713579",
+      "wheelchair_boarding": "1"
+    },
+    {
+      "stop_id": "71705",
+      "stop_name": "Castelldefels",
+      "stop_lat": "41.2790474",
+      "stop_lon": "1.97915126",
+      "wheelchair_boarding": "1"
+    },
+    {
+      "stop_id": "71801",
+      "stop_name": "Barcelona-Sants",
+      "stop_lat": "41.3798632",
+      "stop_lon": "2.14101688",
+      "wheelchair_boarding": "1"
+    },
+    {
+      "stop_id": "72301",
+      "stop_name": "Sant Feliu de Llobregat",
+      "stop_lat": "41.3830018",
+      "stop_lon": "2.04791970",
+      "wheelchair_boarding": "1"
+    },
+    {
+      "stop_id": "79404",
+      "stop_name": "Badalona",
+      "stop_lat": "41.4458838",
+      "stop_lon": "2.24892096",
+      "wheelchair_boarding": "1"
+    }
+  ],
+  "existingFeedAgencyCheck": [
+    {
+      "feed": "fgc",
+      "agencies": [
+        "FGC"
+      ]
+    },
+    {
+      "feed": "tmb",
+      "agencies": [
+        "TMB"
+      ]
+    },
+    {
+      "feed": "trambaix",
+      "agencies": [
+        "TRAMBAIX"
+      ]
+    },
+    {
+      "feed": "trambesos",
+      "agencies": [
+        "TRAMBESÒS"
+      ]
+    },
+    {
+      "feed": "ambbus",
+      "agencies": [
+        "Soler i Sauret",
+        "DIREXIS TGO",
+        "DIREXIS TUSGSAL",
+        "Avanza",
+        "Monbus i Julià",
+        "Moventis",
+        "Monbus (Papiol)",
+        "Monbus (Aerobús)",
+        "Monbus (Horta)",
+        "Moventis (Port)",
+        "Moventis (Cerdanyola)"
+      ]
+    }
+  ],
+  "memoryBeforeBuildGiB": {
+    "total": 31.02,
+    "free": 16.18,
+    "buildHeap": 8
+  }
+}

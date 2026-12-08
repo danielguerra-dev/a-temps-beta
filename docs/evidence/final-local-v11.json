@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-08",
+  "demoTests": 13,
+  "backendTests": 42,
+  "failedTests": 0,
+  "clientTypecheck": "pass",
+  "serverTypecheck": "pass",
+  "viteBuild": "pass",
+  "powerShellSyntax": "pass",
+  "jsSyntax": "pass",
+  "localDocumentationLinks": "pass",
+  "realOtp": [
+    "R4 Sant Feliu-Sants",
+    "R2S Castelldefels-Sants",
+    "R1 Badalona-Sants",
+    "R2S+L5 Castelldefels-Sagrada Familia",
+    "TRAM/FGC/TMB regression",
+    "AMB regression"
+  ],
+  "browser": "Chrome 390px actual saved OTP R2S+L5, tiles/geometry/source, no JS errors/overflow",
+  "androidPhysical": "not tested",
+  "githubAuth": "not authenticated",
+  "cloud": "definitively discarded"
+}

@@ -1,0 +1,42 @@
+{
+  "transitModelTimeZone": "Europe/Madrid",
+  "osm": [
+    {
+      "source": "cataluna.osm.pbf",
+      "timeZone": "Europe/Madrid"
+    }
+  ],
+  "transitFeeds": [
+    {
+      "type": "gtfs",
+      "feedId": "fgc",
+      "source": "fgc.gtfs.zip"
+    },
+    {
+      "type": "gtfs",
+      "feedId": "tmb",
+      "source": "tmb.gtfs.zip"
+    },
+    {
+      "type": "gtfs",
+      "feedId": "trambaix",
+      "source": "trambaix.gtfs.zip"
+    },
+    {
+      "type": "gtfs",
+      "feedId": "trambesos",
+      "source": "trambesos.gtfs.zip"
+    },
+    {
+      "type": "gtfs",
+      "feedId": "ambbus",
+      "source": "ambbus.gtfs.zip"
+    },
+    {
+      "type": "gtfs",
+      "feedId": "rodalies",
+      "source": "rodalies.gtfs.zip"
+    }
+  ],
+  "dataImportReport": true
+}

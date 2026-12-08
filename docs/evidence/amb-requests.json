@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Corredor AMB L96",
+    "from": {
+      "id": "ambbus:110506",
+      "name": "Av. Eucaliptus - Av. Bellamar",
+      "lat": 41.26802611,
+      "lon": 1.95230972
+    },
+    "to": {
+      "id": "ambbus:100774",
+      "name": "Av. Maria Girona - Hospital",
+      "lat": 41.34702255,
+      "lon": 2.04691556
+    }
+  },
+  {
+    "name": "Corredor AMB L95",
+    "from": {
+      "id": "ambbus:108935",
+      "name": "Rda. Universitat - Plaça Catalunya",
+      "lat": 41.38717523,
+      "lon": 2.16767347
+    },
+    "to": {
+      "id": "ambbus:112580",
+      "name": "La Muntanyeta",
+      "lat": 41.28158075,
+      "lon": 1.97199179
+    }
+  }
+]
